@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-11-27 17:41:00+08:00",
-  "trade_date": "2026-11-27",
+  "generated_at": "2026-11-30 18:34:02+08:00",
+  "trade_date": "2026-11-30",
   "code": "300124",
   "name": "汇川技术",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 71.1,
-    "risk": 22.7,
-    "technical": 81.0,
-    "industry": 57.0,
+    "risk_adjusted": 70.4,
+    "risk": 26.2,
+    "technical": 93.0,
+    "industry": 55.0,
     "leading": 50.0
   },
   "leading": {
@@ -42,20 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-11-27 17:39:43"
+    "updated_at": "2026-11-30 18:32:37"
   },
   "nale_network": {
     "sector_name": "工业自动化/工控",
     "sector_breadth_pct": 100.0,
-    "tier_role": "leader",
-    "leader_stock": {
-      "code": "300124",
-      "name": "汇川技术",
-      "change_pct": 6.5637065637065755,
-      "is_limit_up": false
-    },
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "tier_role": "core_mid",
+    "leader_stock": null,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -65,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -75,34 +70,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 38.23,
-    "max_drawdown_60d_pct": -20.5,
-    "atr14_pct": 3.55,
+    "annualized_volatility_20d_pct": 38.91,
+    "max_drawdown_60d_pct": -20.27,
+    "atr14_pct": 3.65,
     "factors": [
       {
         "name": "20日波动率",
         "score": 27.2,
-        "value": 38.23
+        "value": 38.91
       },
       {
         "name": "60日最大回撤",
         "score": 31.2,
-        "value": -20.5
+        "value": -20.27
       },
       {
         "name": "ATR百分比",
-        "score": 28.3,
-        "value": 3.55
+        "score": 29.5,
+        "value": 3.65
       },
       {
         "name": "量价异常",
-        "score": 8.7,
-        "value": 0.99
+        "score": 38.2,
+        "value": 1.09
       },
       {
         "name": "行业波动",
-        "score": 1.7,
-        "value": 29.49
+        "score": 3.5,
+        "value": 40.69
       }
     ]
   },
@@ -117,52 +112,52 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "uptrend",
-    "ma5": 53.49400000000001,
-    "ma10": 53.278999999999996,
-    "ma20": 54.592499999999994,
-    "ma60": 54.11633333333334,
-    "rsi14": 54.3,
-    "macd_dif": -0.23975329462264483,
-    "macd_dea": -0.13154199323040067,
-    "macd_hist": -0.21642260278448833,
-    "atr14_pct": 3.546676427563053,
-    "boll_position": 0.5809921243487607,
-    "return_5d_pct": 4.823395366502092,
-    "return_20d_pct": -0.3430222061743926,
-    "volume_ratio_5d": 0.99
+    "ma5": 53.848,
+    "ma10": 53.623000000000005,
+    "ma20": 54.654500000000006,
+    "ma60": 54.022166666666664,
+    "rsi14": 57.8,
+    "macd_dif": -0.0046930023342639515,
+    "macd_dea": -0.10617219366586071,
+    "macd_hist": 0.20295838266319352,
+    "atr14_pct": 3.650069653325414,
+    "boll_position": 0.7281057556117659,
+    "return_5d_pct": 3.2399780340472084,
+    "return_20d_pct": 2.2480058013053084,
+    "volume_ratio_5d": 1.09
   },
   "industry": {
     "name": "工业自动化/工控",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -4.72,
-    "return_20d_pct": -9.46,
-    "return_60d_pct": -27.15,
-    "relative_strength_20d_pct": 6.58
+    "return_5d_pct": 6.69,
+    "return_20d_pct": 1.3,
+    "return_60d_pct": -20.06,
+    "relative_strength_20d_pct": 0.95
   },
   "similarity": {
     "method": "standardized_knn_v1",
-    "sample_size": 30,
+    "sample_size": 29,
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 30.0,
-      "average_return_pct": -1.69,
-      "median_return_pct": -1.77,
-      "best_return_pct": 7.77,
+      "up_probability_pct": 24.1,
+      "average_return_pct": -1.97,
+      "median_return_pct": -2.34,
+      "best_return_pct": 9.4,
       "worst_return_pct": -12.4
     },
     "horizon_5d": {
-      "up_probability_pct": 33.3,
-      "average_return_pct": -1.33,
-      "median_return_pct": -1.37,
-      "best_return_pct": 15.04,
+      "up_probability_pct": 31.0,
+      "average_return_pct": -2.21,
+      "median_return_pct": -3.09,
+      "best_return_pct": 14.02,
       "worst_return_pct": -12.09
     }
   },
@@ -297,13 +292,13 @@
     {
       "type": "negative",
       "title": "近期回撤较大",
-      "detail": "近60日最大回撤 20.5%，风险偏高。",
+      "detail": "近60日最大回撤 20.3%，风险偏高。",
       "contribution": -7.0
     },
     {
       "type": "negative",
       "title": "回撤风险",
-      "detail": "近60日最大回撤 20.5%，风险扣分。",
+      "detail": "近60日最大回撤 20.3%，风险扣分。",
       "contribution": -7.0
     }
   ],

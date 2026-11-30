@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-11-27 17:41:00+08:00",
-  "trade_date": "2026-11-27",
+  "generated_at": "2026-11-30 18:34:02+08:00",
+  "trade_date": "2026-11-30",
   "code": "515030",
   "name": "新能源车ETF",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 50.1,
-    "risk": 43.5,
-    "technical": 66.0,
-    "industry": 47.0,
+    "risk_adjusted": 57.8,
+    "risk": 32.3,
+    "technical": 71.0,
+    "industry": 46.2,
     "leading": 50.0
   },
   "leading": {
@@ -42,56 +42,56 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-11-27 17:39:30"
+    "updated_at": "2026-11-30 18:32:22"
   },
   "nale_network": {
     "sector_name": "通用",
-    "sector_breadth_pct": 95.2,
+    "sector_breadth_pct": 81.0,
     "tier_role": "follower_catchup",
     "leader_stock": {
-      "code": "159915",
-      "name": "创业板ETF",
-      "change_pct": 11.26126126126126,
+      "code": "512760",
+      "name": "芯片ETF",
+      "change_pct": 9.63855421686748,
       "is_limit_up": true
     },
-    "spillover_return_5d_pct": 2.22,
-    "spillover_prob_5d_pct": 7.9,
+    "spillover_return_5d_pct": 1.64,
+    "spillover_prob_5d_pct": 6.8,
     "has_limit_up_resonance": true,
     "co_movement_peers": [
+      {
+        "code": "510300",
+        "name": "沪深300ETF",
+        "corr": 0.82
+      },
       {
         "code": "159919",
         "name": "沪深300ETF易方达",
         "corr": 0.82
       },
       {
-        "code": "510300",
-        "name": "沪深300ETF",
-        "corr": 0.81
-      },
-      {
         "code": "510500",
         "name": "中证500ETF",
-        "corr": 0.81
+        "corr": 0.82
       },
       {
         "code": "159915",
         "name": "创业板ETF",
-        "corr": 0.79
+        "corr": 0.8
       },
       {
         "code": "513180",
         "name": "恒生科技ETF",
-        "corr": 0.68
+        "corr": 0.69
       }
     ],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": 0.79,
+    "leader_corr_with_stock": 0.68,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 1.91,
+      "peak_spillover_return_pct": 1.41,
       "optimal_holding_days": 14,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.557,
@@ -99,21 +99,21 @@
     }
   },
   "risk": {
-    "level": "medium",
-    "label": "中等风险",
-    "annualized_volatility_20d_pct": 42.41,
-    "max_drawdown_60d_pct": -29.45,
+    "level": "low",
+    "label": "低风险",
+    "annualized_volatility_20d_pct": 42.97,
+    "max_drawdown_60d_pct": -28.57,
     "atr14_pct": 3.64,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 30.6,
-        "value": 42.41
+        "score": 31.8,
+        "value": 42.97
       },
       {
         "name": "60日最大回撤",
-        "score": 47.4,
-        "value": -29.45
+        "score": 49.1,
+        "value": -28.57
       },
       {
         "name": "ATR百分比",
@@ -122,55 +122,55 @@
       },
       {
         "name": "量价异常",
-        "score": 40.5,
-        "value": 1.08
+        "score": 41.6,
+        "value": 1.1
       },
       {
         "name": "行业波动",
-        "score": 84.4,
-        "value": 63.78
+        "score": 3.5,
+        "value": 40.69
       }
     ]
   },
   "forecast": {
     "return_3d_pct": -0.29,
-    "return_5d_pct": 2.2,
+    "return_5d_pct": 3.84,
     "up_probability_3d_pct": 53.3,
-    "up_probability_5d_pct": 47.9,
+    "up_probability_5d_pct": 54.7,
     "confidence": "medium",
     "sample_size": 30,
     "source": "knn_fallback",
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 1.91,
+    "peak_spillover_return_pct": 1.41,
     "optimal_holding_days": 14,
     "dynamic_alpha_peak": 0.564
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 1.202,
-    "ma10": 1.229,
-    "ma20": 1.285,
-    "ma60": 1.3926666666666667,
-    "rsi14": 41.6,
-    "macd_dif": -0.04842226360153967,
-    "macd_dea": -0.04216191468101893,
-    "macd_hist": -0.012520697841041484,
-    "atr14_pct": 3.643570790618658,
-    "boll_position": 0.2958195989739207,
-    "return_5d_pct": 1.6528925619834656,
-    "return_20d_pct": -3.90625,
-    "volume_ratio_5d": 1.08
+    "ma5": 1.206,
+    "ma10": 1.2269999999999999,
+    "ma20": 1.283,
+    "ma60": 1.3865000000000003,
+    "rsi14": 46.2,
+    "macd_dif": -0.04302102023954424,
+    "macd_dea": -0.04233373586501566,
+    "macd_hist": -0.0013745687490571562,
+    "atr14_pct": 3.642896654064889,
+    "boll_position": 0.4147656944765977,
+    "return_5d_pct": 1.6129032258064502,
+    "return_20d_pct": -3.076923076923077,
+    "volume_ratio_5d": 1.1
   },
   "industry": {
     "name": "通用",
-    "reference_type": "industry",
-    "benchmark_code": "BK1448",
-    "return_5d_pct": 8.39,
-    "return_20d_pct": -3.02,
-    "return_60d_pct": -11.57,
-    "relative_strength_20d_pct": -0.88
+    "reference_type": "index",
+    "benchmark_code": "399001",
+    "return_5d_pct": 6.69,
+    "return_20d_pct": 1.3,
+    "return_60d_pct": -20.06,
+    "relative_strength_20d_pct": -4.38
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -178,17 +178,17 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 23.3,
-      "average_return_pct": -1.67,
-      "median_return_pct": -1.73,
-      "best_return_pct": 8.37,
+      "up_probability_pct": 20.0,
+      "average_return_pct": -2.11,
+      "median_return_pct": -2.17,
+      "best_return_pct": 2.6,
       "worst_return_pct": -8.51
     },
     "horizon_5d": {
-      "up_probability_pct": 30.0,
-      "average_return_pct": -1.94,
-      "median_return_pct": -2.5,
-      "best_return_pct": 5.21,
+      "up_probability_pct": 26.7,
+      "average_return_pct": -2.01,
+      "median_return_pct": -2.95,
+      "best_return_pct": 5.52,
       "worst_return_pct": -11.17
     }
   },
@@ -196,7 +196,7 @@
   "reasons": [
     {
       "title": "T-NALE·通用时空时滞共振",
-      "detail": "同板块龙头【创业板ETF】封板催化，经产业链物理传导（时滞τ≈14天），注入 +2.22% 溢出预期及 +7.9% 看涨胜率（波峰前瞻+1.91%）",
+      "detail": "同板块龙头【芯片ETF】封板催化，经产业链物理传导（时滞τ≈14天），注入 +1.64% 溢出预期及 +6.8% 看涨胜率（波峰前瞻+1.41%）",
       "impact": "positive",
       "score_delta": 4.5
     },
@@ -209,19 +209,19 @@
     {
       "type": "negative",
       "title": "近期回撤较大",
-      "detail": "近60日最大回撤 29.4%，风险偏高。",
+      "detail": "近60日最大回撤 28.6%，风险偏高。",
       "contribution": -7.0
     },
     {
       "type": "negative",
       "title": "回撤风险",
-      "detail": "近60日最大回撤 29.4%，风险扣分。",
+      "detail": "近60日最大回撤 28.6%，风险扣分。",
       "contribution": -7.0
     },
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 42.4%，波动偏高。",
+      "detail": "20日年化波动率 43.0%，波动偏高。",
       "contribution": -5.0
     }
   ],

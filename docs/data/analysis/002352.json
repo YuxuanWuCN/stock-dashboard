@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-11-27 17:41:00+08:00",
-  "trade_date": "2026-11-27",
+  "generated_at": "2026-11-30 18:34:02+08:00",
+  "trade_date": "2026-11-30",
   "code": "002352",
   "name": "顺丰控股",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 80.6,
-    "risk": 9.0,
+    "risk_adjusted": 79.2,
+    "risk": 6.3,
     "technical": 58.0,
-    "industry": 60.8,
+    "industry": 48.6,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-11-27 17:39:23"
+    "updated_at": "2026-11-30 18:32:17"
   },
   "nale_network": {
     "sector_name": "物流",
-    "sector_breadth_pct": 100.0,
-    "tier_role": "core_mid",
+    "sector_breadth_pct": 0.0,
+    "tier_role": "neutral",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.3,
-    "spillover_prob_5d_pct": 2.0,
+    "spillover_return_5d_pct": 0.0,
+    "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.26,
+      "peak_spillover_return_pct": 0.0,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,19 +70,19 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 22.12,
-    "max_drawdown_60d_pct": -8.8,
+    "annualized_volatility_20d_pct": 22.07,
+    "max_drawdown_60d_pct": -6.58,
     "atr14_pct": 2.16,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 4.0,
-        "value": 22.12
+        "score": 3.5,
+        "value": 22.07
       },
       {
         "name": "60日最大回撤",
-        "score": 4.6,
-        "value": -8.8
+        "score": 1.2,
+        "value": -6.58
       },
       {
         "name": "ATR百分比",
@@ -91,13 +91,13 @@
       },
       {
         "name": "量价异常",
-        "score": 45.1,
-        "value": 0.9
+        "score": 23.1,
+        "value": 0.95
       },
       {
         "name": "行业波动",
-        "score": 0.6,
-        "value": 28.04
+        "score": 3.5,
+        "value": 40.69
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.26,
+    "peak_spillover_return_pct": 0.0,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "rebound",
-    "ma5": 32.664,
-    "ma10": 33.206,
-    "ma20": 33.453,
-    "ma60": 31.965999999999998,
-    "rsi14": 48.0,
-    "macd_dif": 0.12858579815133453,
-    "macd_dea": 0.3387181608164744,
-    "macd_hist": -0.4202647253302797,
-    "atr14_pct": 2.164260651488659,
-    "boll_position": 0.2010000265448337,
-    "return_5d_pct": -2.6511766458147124,
-    "return_20d_pct": -0.4265691651432091,
-    "volume_ratio_5d": 0.9
+    "ma5": 32.541999999999994,
+    "ma10": 33.074,
+    "ma20": 33.4215,
+    "ma60": 31.953333333333333,
+    "rsi14": 45.7,
+    "macd_dif": 0.07289799939503894,
+    "macd_dea": 0.2855541275851109,
+    "macd_hist": -0.4253122563801439,
+    "atr14_pct": 2.1588525953902225,
+    "boll_position": 0.13849426039316506,
+    "return_5d_pct": -1.8456883509833544,
+    "return_20d_pct": -1.9050498941639016,
+    "volume_ratio_5d": 0.95
   },
   "industry": {
     "name": "物流",
-    "reference_type": "industry",
-    "benchmark_code": "BK0422",
-    "return_5d_pct": 1.6,
-    "return_20d_pct": -5.01,
-    "return_60d_pct": -12.55,
-    "relative_strength_20d_pct": 4.59
+    "reference_type": "index",
+    "benchmark_code": "399001",
+    "return_5d_pct": 6.69,
+    "return_20d_pct": 1.3,
+    "return_60d_pct": -20.06,
+    "relative_strength_20d_pct": -3.2
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,17 +147,17 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 43.3,
-      "average_return_pct": -0.28,
-      "median_return_pct": -1.06,
+      "up_probability_pct": 46.7,
+      "average_return_pct": 0.04,
+      "median_return_pct": -0.15,
       "best_return_pct": 4.83,
       "worst_return_pct": -6.37
     },
     "horizon_5d": {
-      "up_probability_pct": 43.3,
-      "average_return_pct": -0.03,
-      "median_return_pct": -0.84,
-      "best_return_pct": 6.41,
+      "up_probability_pct": 46.7,
+      "average_return_pct": -0.09,
+      "median_return_pct": -0.62,
+      "best_return_pct": 5.94,
       "worst_return_pct": -7.38
     }
   },

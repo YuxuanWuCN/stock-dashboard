@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-11-27 17:41:00+08:00",
-  "trade_date": "2026-11-27",
+  "generated_at": "2026-11-30 18:34:02+08:00",
+  "trade_date": "2026-11-30",
   "code": "515790",
   "name": "光伏ETF",
   "type": "etf",
@@ -17,11 +17,11 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 53.4,
-    "risk": 36.9,
-    "technical": 71.0,
-    "industry": 57.0,
-    "leading": 50.0
+    "risk_adjusted": 55.6,
+    "risk": 36.4,
+    "technical": 81.0,
+    "industry": 49.5,
+    "leading": 20.0
   },
   "leading": {
     "category": "new_energy",
@@ -850,29 +850,25 @@
       88940.0,
       82620.0,
       81520.0,
-      84220.0
+      84220.0,
+      83560.0
     ],
     "momentum_metrics": {
-      "slope_pct": -7.14,
-      "momentum": "flat",
-      "inflection_flag": "none",
-      "latest_value": 84220.0,
+      "slope_pct": -6.43,
+      "momentum": "decelerating",
+      "inflection_flag": "negative_reversal",
+      "latest_value": 83560.0,
       "confidence": "high"
     },
-    "updated_at": "2026-11-27 17:39:52"
+    "updated_at": "2026-11-30 18:32:48"
   },
   "nale_network": {
     "sector_name": "光伏绿电",
     "sector_breadth_pct": 100.0,
-    "tier_role": "leader",
-    "leader_stock": {
-      "code": "515790",
-      "name": "光伏ETF",
-      "change_pct": 6.451612903225811,
-      "is_limit_up": false
-    },
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "tier_role": "core_mid",
+    "leader_stock": null,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -882,7 +878,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -892,34 +888,34 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 44.38,
-    "max_drawdown_60d_pct": -27.06,
-    "atr14_pct": 3.93,
+    "annualized_volatility_20d_pct": 44.42,
+    "max_drawdown_60d_pct": -25.3,
+    "atr14_pct": 3.86,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 31.8,
-        "value": 44.38
+        "score": 32.9,
+        "value": 44.42
       },
       {
         "name": "60日最大回撤",
-        "score": 43.9,
-        "value": -27.06
+        "score": 41.0,
+        "value": -25.3
       },
       {
         "name": "ATR百分比",
-        "score": 32.9,
-        "value": 3.93
+        "score": 31.8,
+        "value": 3.86
       },
       {
         "name": "量价异常",
-        "score": 95.4,
-        "value": 0.62
+        "score": 93.6,
+        "value": 0.64
       },
       {
         "name": "行业波动",
-        "score": 1.7,
-        "value": 29.49
+        "score": 3.5,
+        "value": 40.69
       }
     ]
   },
@@ -934,34 +930,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 0.636,
+    "ma5": 0.6439999999999999,
     "ma10": 0.649,
-    "ma20": 0.6864999999999999,
-    "ma60": 0.7423333333333333,
-    "rsi14": 41.9,
-    "macd_dif": -0.027350572515441596,
-    "macd_dea": -0.024136192367560098,
-    "macd_hist": -0.006428760295762996,
-    "atr14_pct": 3.9305130427602273,
-    "boll_position": 0.3460862315526273,
-    "return_5d_pct": 3.125,
-    "return_20d_pct": -1.4925373134328401,
-    "volume_ratio_5d": 0.62
+    "ma20": 0.6859999999999999,
+    "ma60": 0.7395,
+    "rsi14": 48.1,
+    "macd_dif": -0.02358713077523611,
+    "macd_dea": -0.02402638007823618,
+    "macd_hist": 0.0008784986060001443,
+    "atr14_pct": 3.857542213069682,
+    "boll_position": 0.46516334928541303,
+    "return_5d_pct": 6.25,
+    "return_20d_pct": -1.4492753623188248,
+    "volume_ratio_5d": 0.64
   },
   "industry": {
     "name": "光伏绿电",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -4.72,
-    "return_20d_pct": -9.46,
-    "return_60d_pct": -27.15,
-    "relative_strength_20d_pct": 5.43
+    "return_5d_pct": 6.69,
+    "return_20d_pct": 1.3,
+    "return_60d_pct": -20.06,
+    "relative_strength_20d_pct": -2.75
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -969,22 +965,28 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 26.7,
-      "average_return_pct": -1.77,
-      "median_return_pct": -1.09,
-      "best_return_pct": 3.57,
+      "up_probability_pct": 16.7,
+      "average_return_pct": -2.53,
+      "median_return_pct": -2.83,
+      "best_return_pct": 3.0,
       "worst_return_pct": -7.69
     },
     "horizon_5d": {
-      "up_probability_pct": 26.7,
-      "average_return_pct": -2.44,
-      "median_return_pct": -1.8,
+      "up_probability_pct": 30.0,
+      "average_return_pct": -2.64,
+      "median_return_pct": -2.66,
       "best_return_pct": 5.5,
-      "worst_return_pct": -11.11
+      "worst_return_pct": -10.58
     }
   },
   "fundamental": null,
   "reasons": [
+    {
+      "type": "negative",
+      "title": "领先指标",
+      "detail": "领先指标见顶回落，供需拐点向下",
+      "contribution": -60.0
+    },
     {
       "type": "negative",
       "title": "趋势偏弱",
@@ -994,13 +996,13 @@
     {
       "type": "negative",
       "title": "近期回撤较大",
-      "detail": "近60日最大回撤 27.1%，风险偏高。",
+      "detail": "近60日最大回撤 25.3%，风险偏高。",
       "contribution": -7.0
     },
     {
       "type": "negative",
       "title": "回撤风险",
-      "detail": "近60日最大回撤 27.1%，风险扣分。",
+      "detail": "近60日最大回撤 25.3%，风险扣分。",
       "contribution": -7.0
     },
     {

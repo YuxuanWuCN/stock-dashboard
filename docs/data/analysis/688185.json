@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-11-27 17:41:00+08:00",
-  "trade_date": "2026-11-27",
+  "generated_at": "2026-11-30 18:34:02+08:00",
+  "trade_date": "2026-11-30",
   "code": "688185",
   "name": "康希诺",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 52.5,
-    "risk": 69.8,
-    "technical": 66.0,
-    "industry": 27.0,
+    "risk_adjusted": 56.6,
+    "risk": 68.5,
+    "technical": 71.0,
+    "industry": 40.0,
     "leading": 50.0
   },
   "leading": {
@@ -42,36 +42,36 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-11-27 17:39:53"
+    "updated_at": "2026-11-30 18:32:50"
   },
   "nale_network": {
     "sector_name": "热点龙头",
-    "sector_breadth_pct": 100.0,
-    "tier_role": "follower_catchup",
+    "sector_breadth_pct": 97.4,
+    "tier_role": "core_mid",
     "leader_stock": {
-      "code": "688419",
-      "name": "耐科装备",
-      "change_pct": 20.000000000000004,
-      "is_limit_up": true
+      "code": "688137",
+      "name": "近岸蛋白",
+      "change_pct": 12.53418413855971,
+      "is_limit_up": false
     },
-    "spillover_return_5d_pct": 2.0,
-    "spillover_prob_5d_pct": 5.0,
-    "has_limit_up_resonance": true,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
+    "has_limit_up_resonance": false,
     "co_movement_peers": [
       {
         "code": "688356",
         "name": "键凯科技",
-        "corr": 0.89
+        "corr": 0.9
       },
       {
         "code": "300016",
         "name": "北陆药业",
-        "corr": 0.74
+        "corr": 0.73
       },
       {
-        "code": "301177",
-        "name": "迪阿股份",
-        "corr": 0.62
+        "code": "300162",
+        "name": "雷曼光电",
+        "corr": 0.63
       },
       {
         "code": "688137",
@@ -79,36 +79,36 @@
         "corr": 0.6
       },
       {
-        "code": "300162",
-        "name": "雷曼光电",
-        "corr": 0.59
+        "code": "301177",
+        "name": "迪阿股份",
+        "corr": 0.6
       }
     ],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": 0.4,
+    "leader_corr_with_stock": 0.6,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 1.72,
-      "optimal_holding_days": 14,
+      "peak_spillover_return_pct": 0.26,
+      "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
-      "dynamic_alpha_sentiment_t0": 0.557,
-      "dynamic_alpha_physical_peak": 0.564
+      "dynamic_alpha_sentiment_t0": 0.2,
+      "dynamic_alpha_physical_peak": 0.2
     }
   },
   "risk": {
     "level": "high",
     "label": "高风险",
-    "annualized_volatility_20d_pct": 87.94,
+    "annualized_volatility_20d_pct": 90.01,
     "max_drawdown_60d_pct": -47.49,
-    "atr14_pct": 8.43,
+    "atr14_pct": 7.93,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 80.9,
-        "value": 87.94
+        "score": 78.0,
+        "value": 90.01
       },
       {
         "name": "60日最大回撤",
@@ -117,18 +117,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 85.0,
-        "value": 8.43
+        "score": 85.5,
+        "value": 7.93
       },
       {
         "name": "量价异常",
-        "score": 69.9,
-        "value": 0.83
+        "score": 62.4,
+        "value": 0.84
       },
       {
         "name": "行业波动",
-        "score": 1.7,
-        "value": 29.49
+        "score": 3.5,
+        "value": 40.69
       }
     ]
   },
@@ -143,34 +143,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 1.72,
-    "optimal_holding_days": 14,
-    "dynamic_alpha_peak": 0.564
+    "peak_spillover_return_pct": 0.26,
+    "optimal_holding_days": 5.0,
+    "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 57.260000000000005,
-    "ma10": 58.49400000000001,
-    "ma20": 65.8125,
-    "ma60": 73.527,
-    "rsi14": 40.6,
-    "macd_dif": -5.346668245113662,
-    "macd_dea": -4.506478915265216,
-    "macd_hist": -1.680378659696892,
-    "atr14_pct": 8.432204206198941,
-    "boll_position": 0.28505370538423774,
-    "return_5d_pct": 6.950998185117974,
-    "return_20d_pct": -18.99656357388316,
-    "volume_ratio_5d": 0.83
+    "ma5": 57.71,
+    "ma10": 58.21999999999999,
+    "ma20": 65.27550000000001,
+    "ma60": 73.17333333333335,
+    "rsi14": 44.4,
+    "macd_dif": -4.879088720829017,
+    "macd_dea": -4.581000877827726,
+    "macd_hist": -0.5961756860025833,
+    "atr14_pct": 7.927038957727528,
+    "boll_position": 0.38534548214083447,
+    "return_5d_pct": 3.7878787878787845,
+    "return_20d_pct": -14.836303356817238,
+    "volume_ratio_5d": 0.84
   },
   "industry": {
     "name": "热点龙头",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -4.72,
-    "return_20d_pct": -9.46,
-    "return_60d_pct": -27.15,
-    "relative_strength_20d_pct": -12.08
+    "return_5d_pct": 6.69,
+    "return_20d_pct": 1.3,
+    "return_60d_pct": -20.06,
+    "relative_strength_20d_pct": -16.14
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -178,18 +178,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 46.7,
-      "average_return_pct": 2.17,
-      "median_return_pct": -0.08,
+      "up_probability_pct": 36.7,
+      "average_return_pct": 1.16,
+      "median_return_pct": -0.89,
       "best_return_pct": 40.62,
-      "worst_return_pct": -12.82
+      "worst_return_pct": -7.6
     },
     "horizon_5d": {
-      "up_probability_pct": 46.7,
-      "average_return_pct": 1.85,
-      "median_return_pct": -0.94,
+      "up_probability_pct": 40.0,
+      "average_return_pct": 0.95,
+      "median_return_pct": -2.08,
       "best_return_pct": 59.47,
-      "worst_return_pct": -16.82
+      "worst_return_pct": -14.52
     }
   },
   "fundamental": {
@@ -321,12 +321,6 @@
   },
   "reasons": [
     {
-      "title": "T-NALE·热点龙头时空时滞共振",
-      "detail": "同板块龙头【耐科装备】封板催化，经产业链物理传导（时滞τ≈14天），注入 +2.0% 溢出预期及 +5.0% 看涨胜率（波峰前瞻+1.72%）",
-      "impact": "positive",
-      "score_delta": 4.5
-    },
-    {
       "type": "negative",
       "title": "趋势偏弱",
       "detail": "价格低于主要均线，短期承压。",
@@ -347,7 +341,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 87.9%，波动偏高。",
+      "detail": "20日年化波动率 90.0%，波动偏高。",
       "contribution": -5.0
     }
   ],

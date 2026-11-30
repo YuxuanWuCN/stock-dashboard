@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-30T18:39:31",
+  "rotation_trade_date": "2026-11-30",
+  "calendar_last_date": "2026-11-30",
+  "history_days_recorded": 33,
+  "has_critical": true,
+  "summary": {
+    "info": 0,
+    "warning": 3,
+    "critical": 1
+  },
+  "alerts": [
+    {
+      "check": "validity.sample_size",
+      "severity": "warning",
+      "message": "板块 green 样本数 5 低于预期 6",
+      "detail": {
+        "sector": "green",
+        "stock_count": 5,
+        "expected": 6
+      }
+    },
+    {
+      "check": "validity.sample_size",
+      "severity": "warning",
+      "message": "板块 gold 样本数 1 低于预期 6",
+      "detail": {
+        "sector": "gold",
+        "stock_count": 1,
+        "expected": 6
+      }
+    },
+    {
+      "check": "freshness.components",
+      "severity": "warning",
+      "message": "板块 storage 成分股数据不完整（市场日历末日 2026-11-30）：缺失 K 线 2 只: 688123, 002049",
+      "detail": {
+        "sector": "storage",
+        "calendar_last": "2026-11-30",
+        "stale": [],
+        "missing": [
+          "688123",
+          "002049"
+        ],
+        "worst_lag": null
+      }
+    },
+    {
+      "check": "freshness.components",
+      "severity": "critical",
+      "message": "板块 gold 成分股数据不完整（市场日历末日 2026-11-30）：陈旧成分股 6 只: 600547(2026-08-27, 滞后61日), 601899(2026-08-27, 滞后61日), 600489(2026-08-27, 滞后61日), 002155(2026-08-27, 滞后61日), 000975(2026-08-27, 滞后61日), 600988(2026-08-27, 滞后61日)；缺失 K 线 1 只: 600362",
+      "detail": {
+        "sector": "gold",
+        "calendar_last": "2026-11-30",
+        "stale": [
+          {
+            "code": "600547",
+            "last_date": "2026-08-27",
+            "lag": 61
+          },
+          {
+            "code": "601899",
+            "last_date": "2026-08-27",
+            "lag": 61
+          },
+          {
+            "code": "600489",
+            "last_date": "2026-08-27",
+            "lag": 61
+          },
+          {
+            "code": "002155",
+            "last_date": "2026-08-27",
+            "lag": 61
+          },
+          {
+            "code": "000975",
+            "last_date": "2026-08-27",
+            "lag": 61
+          },
+          {
+            "code": "600988",
+            "last_date": "2026-08-27",
+            "lag": 61
+          }
+        ],
+        "missing": [
+          "600362"
+        ],
+        "worst_lag": 61
+      }
+    }
+  ]
+}

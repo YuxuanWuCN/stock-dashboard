@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-11-27 17:41:00+08:00",
-  "trade_date": "2026-11-27",
+  "generated_at": "2026-11-30 18:34:02+08:00",
+  "trade_date": "2026-11-30",
   "code": "600030",
   "name": "中信证券",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 78.2,
-    "risk": 13.4,
+    "risk_adjusted": 87.6,
+    "risk": 15.9,
     "technical": 93.0,
-    "industry": 57.0,
+    "industry": 59.6,
     "leading": 50.0
   },
   "leading": {
@@ -42,20 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-11-27 17:38:53"
+    "updated_at": "2026-11-30 18:31:47"
   },
   "nale_network": {
     "sector_name": "券商",
-    "sector_breadth_pct": 100.0,
-    "tier_role": "core_mid",
-    "leader_stock": {
-      "code": "300059",
-      "name": "东方财富",
-      "change_pct": 9.127210496292058,
-      "is_limit_up": false
-    },
-    "spillover_return_5d_pct": 0.3,
-    "spillover_prob_5d_pct": 2.0,
+    "sector_breadth_pct": 60.0,
+    "tier_role": "neutral",
+    "leader_stock": null,
+    "spillover_return_5d_pct": 0.0,
+    "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [
       {
@@ -80,13 +75,13 @@
       }
     ],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": 0.84,
+    "leader_corr_with_stock": null,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.26,
+      "peak_spillover_return_pct": 0.0,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -96,14 +91,14 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 29.89,
+    "annualized_volatility_20d_pct": 24.21,
     "max_drawdown_60d_pct": -13.28,
-    "atr14_pct": 1.98,
+    "atr14_pct": 1.99,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 16.8,
-        "value": 29.89
+        "score": 9.2,
+        "value": 24.21
       },
       {
         "name": "60日最大回撤",
@@ -112,18 +107,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 8.7,
-        "value": 1.98
+        "score": 8.1,
+        "value": 1.99
       },
       {
         "name": "量价异常",
-        "score": 30.1,
-        "value": 1.05
+        "score": 76.9,
+        "value": 1.21
       },
       {
         "name": "行业波动",
-        "score": 1.7,
-        "value": 29.49
+        "score": 3.5,
+        "value": 40.69
       }
     ]
   },
@@ -138,34 +133,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.26,
+    "peak_spillover_return_pct": 0.0,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "range",
-    "ma5": 25.214000000000002,
-    "ma10": 25.208,
-    "ma20": 25.392,
-    "ma60": 26.028000000000002,
-    "rsi14": 59.9,
-    "macd_dif": -0.12475727506713241,
-    "macd_dea": -0.19444621073603424,
-    "macd_hist": 0.13937787133780366,
-    "atr14_pct": 1.9812193388259587,
-    "boll_position": 0.9897774272103418,
-    "return_5d_pct": 3.150846790074846,
-    "return_20d_pct": 7.777777777777772,
-    "volume_ratio_5d": 1.05
+    "ma5": 25.418,
+    "ma10": 25.317,
+    "ma20": 25.428,
+    "ma60": 26.0005,
+    "rsi14": 60.8,
+    "macd_dif": -0.03577821223908373,
+    "macd_dea": -0.16271261170856527,
+    "macd_hist": 0.2538687989389631,
+    "atr14_pct": 1.9937642643705833,
+    "boll_position": 0.9731744668482677,
+    "return_5d_pct": 4.0380047505938155,
+    "return_20d_pct": 2.8169014084507227,
+    "volume_ratio_5d": 1.21
   },
   "industry": {
     "name": "券商",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -4.72,
-    "return_20d_pct": -9.46,
-    "return_60d_pct": -27.15,
-    "relative_strength_20d_pct": 14.7
+    "return_5d_pct": 6.69,
+    "return_20d_pct": 1.3,
+    "return_60d_pct": -20.06,
+    "relative_strength_20d_pct": 1.52
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -173,17 +168,17 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 20.0,
-      "average_return_pct": -1.34,
-      "median_return_pct": -1.73,
-      "best_return_pct": 4.11,
+      "up_probability_pct": 23.3,
+      "average_return_pct": -0.94,
+      "median_return_pct": -1.1,
+      "best_return_pct": 5.72,
       "worst_return_pct": -6.57
     },
     "horizon_5d": {
-      "up_probability_pct": 20.0,
-      "average_return_pct": -1.21,
-      "median_return_pct": -1.44,
-      "best_return_pct": 8.94,
+      "up_probability_pct": 30.0,
+      "average_return_pct": -0.73,
+      "median_return_pct": -1.25,
+      "best_return_pct": 6.66,
       "worst_return_pct": -5.85
     }
   },
