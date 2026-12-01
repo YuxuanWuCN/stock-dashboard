@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-11-30 18:34:02+08:00",
-  "trade_date": "2026-11-30",
+  "generated_at": "2026-12-01 19:01:03+08:00",
+  "trade_date": "2026-12-01",
   "code": "513520",
   "name": "日经ETF",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 82.8,
-    "risk": 22.3,
+    "risk_adjusted": 85.8,
+    "risk": 21.9,
     "technical": 91.0,
-    "industry": 40.0,
+    "industry": 42.4,
     "leading": 50.0
   },
   "leading": {
@@ -42,21 +42,16 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-11-30 18:32:20"
+    "updated_at": "2026-12-01 18:59:32"
   },
   "nale_network": {
     "sector_name": "通用",
-    "sector_breadth_pct": 81.0,
-    "tier_role": "follower_catchup",
-    "leader_stock": {
-      "code": "512760",
-      "name": "芯片ETF",
-      "change_pct": 9.63855421686748,
-      "is_limit_up": true
-    },
-    "spillover_return_5d_pct": 1.11,
-    "spillover_prob_5d_pct": 5.0,
-    "has_limit_up_resonance": true,
+    "sector_breadth_pct": 9.5,
+    "tier_role": "neutral",
+    "leader_stock": null,
+    "spillover_return_5d_pct": 0.0,
+    "spillover_prob_5d_pct": 0.0,
+    "has_limit_up_resonance": false,
     "co_movement_peers": [
       {
         "code": "513100",
@@ -85,50 +80,50 @@
       }
     ],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": 0.46,
+    "leader_corr_with_stock": null,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.96,
-      "optimal_holding_days": 14,
+      "peak_spillover_return_pct": 0.0,
+      "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
-      "dynamic_alpha_sentiment_t0": 0.557,
-      "dynamic_alpha_physical_peak": 0.564
+      "dynamic_alpha_sentiment_t0": 0.2,
+      "dynamic_alpha_physical_peak": 0.2
     }
   },
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 39.32,
+    "annualized_volatility_20d_pct": 38.92,
     "max_drawdown_60d_pct": -20.0,
-    "atr14_pct": 2.64,
+    "atr14_pct": 2.57,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 27.7,
-        "value": 39.32
+        "score": 27.2,
+        "value": 38.92
       },
       {
         "name": "60日最大回撤",
-        "score": 30.6,
+        "score": 31.8,
         "value": -20.0
       },
       {
         "name": "ATR百分比",
-        "score": 20.8,
-        "value": 2.64
+        "score": 17.9,
+        "value": 2.57
       },
       {
         "name": "量价异常",
-        "score": 16.2,
-        "value": 1.04
+        "score": 17.9,
+        "value": 1.03
       },
       {
         "name": "行业波动",
-        "score": 3.5,
-        "value": 40.69
+        "score": 2.9,
+        "value": 40.76
       }
     ]
   },
@@ -143,34 +138,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.96,
-    "optimal_holding_days": 14,
-    "dynamic_alpha_peak": 0.564
+    "peak_spillover_return_pct": 0.0,
+    "optimal_holding_days": 5.0,
+    "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "range",
-    "ma5": 1.982,
-    "ma10": 1.9829999999999999,
-    "ma20": 2.034,
-    "ma60": 2.1883333333333335,
-    "rsi14": 47.3,
-    "macd_dif": -0.05670990307098789,
-    "macd_dea": -0.06212269967630102,
-    "macd_hist": 0.010825593210626261,
-    "atr14_pct": 2.6373280054288712,
-    "boll_position": 0.5219170862069995,
-    "return_5d_pct": 6.25,
-    "return_20d_pct": -6.422018348623859,
-    "volume_ratio_5d": 1.04
+    "ma5": 1.988,
+    "ma10": 1.984,
+    "ma20": 2.0284999999999997,
+    "ma60": 2.1843333333333335,
+    "rsi14": 46.4,
+    "macd_dif": -0.05057910767035523,
+    "macd_dea": -0.059813981275111866,
+    "macd_hist": 0.018469747209513276,
+    "atr14_pct": 2.5665706792390464,
+    "boll_position": 0.5058617009654016,
+    "return_5d_pct": 1.4999999999999902,
+    "return_20d_pct": -5.140186915887868,
+    "volume_ratio_5d": 1.03
   },
   "industry": {
     "name": "通用",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": 6.69,
-    "return_20d_pct": 1.3,
-    "return_60d_pct": -20.06,
-    "relative_strength_20d_pct": -7.72
+    "return_5d_pct": 5.54,
+    "return_20d_pct": 1.14,
+    "return_60d_pct": -21.5,
+    "relative_strength_20d_pct": -6.28
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -178,28 +173,22 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 30.0,
-      "average_return_pct": -1.54,
-      "median_return_pct": -1.85,
+      "up_probability_pct": 40.0,
+      "average_return_pct": -0.71,
+      "median_return_pct": -1.5,
       "best_return_pct": 7.42,
       "worst_return_pct": -9.86
     },
     "horizon_5d": {
-      "up_probability_pct": 46.7,
-      "average_return_pct": -0.42,
-      "median_return_pct": -0.22,
+      "up_probability_pct": 50.0,
+      "average_return_pct": 0.41,
+      "median_return_pct": 0.22,
       "best_return_pct": 13.97,
       "worst_return_pct": -7.66
     }
   },
   "fundamental": null,
   "reasons": [
-    {
-      "title": "T-NALE·通用时空时滞共振",
-      "detail": "同板块龙头【芯片ETF】封板催化，经产业链物理传导（时滞τ≈14天），注入 +1.11% 溢出预期及 +5.0% 看涨胜率（波峰前瞻+0.96%）",
-      "impact": "positive",
-      "score_delta": 4.5
-    },
     {
       "type": "negative",
       "title": "近期回撤较大",

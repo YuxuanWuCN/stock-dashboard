@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-11-30 18:34:02+08:00",
-  "trade_date": "2026-11-27",
+  "generated_at": "2026-12-01 19:01:03+08:00",
+  "trade_date": "2026-11-30",
   "code": "001938",
   "name": "中欧时代先锋股票A",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 80.0,
-    "risk": 22.5,
-    "technical": 98.0,
-    "industry": 60.9,
+    "risk_adjusted": 76.1,
+    "risk": 22.9,
+    "technical": 93.0,
+    "industry": 61.6,
     "leading": 50.0
   },
   "leading": {
@@ -42,20 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-11-30 18:33:28"
+    "updated_at": "2026-12-01 19:00:32"
   },
   "nale_network": {
     "sector_name": "公募科技",
     "sector_breadth_pct": 100.0,
-    "tier_role": "leader",
-    "leader_stock": {
-      "code": "001938",
-      "name": "中欧时代先锋股票A",
-      "change_pct": 6.13496932515338,
-      "is_limit_up": false
-    },
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "tier_role": "core_mid",
+    "leader_stock": null,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -65,7 +60,7 @@
       "physical_lag_tau_days": 18.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 18,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.29,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -75,23 +70,23 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 35.89,
+    "annualized_volatility_20d_pct": 36.67,
     "max_drawdown_60d_pct": -24.3,
     "atr14_pct": 1.73,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 23.7,
-        "value": 35.89
+        "score": 24.3,
+        "value": 36.67
       },
       {
         "name": "60日最大回撤",
-        "score": 38.7,
+        "score": 39.3,
         "value": -24.3
       },
       {
         "name": "ATR百分比",
-        "score": 3.5,
+        "score": 4.0,
         "value": 1.73
       },
       {
@@ -102,7 +97,7 @@
       {
         "name": "行业波动",
         "score": 0.0,
-        "value": 39.58
+        "value": 40.69
       }
     ]
   },
@@ -117,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 18.0,
     "peak_horizon_days": 18,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.29,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "range",
-    "ma5": 1.6600000000000001,
-    "ma10": 1.657,
-    "ma20": 1.702,
-    "ma60": 1.877333333333333,
-    "rsi14": 50.1,
-    "macd_dif": -0.04693789584682828,
-    "macd_dea": -0.054245365458961706,
-    "macd_hist": 0.014614939224266849,
-    "atr14_pct": 1.7318036685752571,
-    "boll_position": 0.627887216667344,
-    "return_5d_pct": 6.790123456790109,
-    "return_20d_pct": 1.764705882352935,
+    "ma5": 1.684,
+    "ma10": 1.666,
+    "ma20": 1.7049999999999996,
+    "ma60": 1.8715000000000002,
+    "rsi14": 54.7,
+    "macd_dif": -0.03617608452837073,
+    "macd_dea": -0.05063150927284352,
+    "macd_hist": 0.028910849488945567,
+    "atr14_pct": 1.7331825870160424,
+    "boll_position": 0.7865912169990299,
+    "return_5d_pct": 7.272727272727275,
+    "return_20d_pct": 3.5087719298245723,
     "volume_ratio_5d": null
   },
   "industry": {
     "name": "公募科技",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": 5.44,
-    "return_20d_pct": -0.18,
-    "return_60d_pct": -23.03,
-    "relative_strength_20d_pct": 1.95
+    "return_5d_pct": 6.69,
+    "return_20d_pct": 1.3,
+    "return_60d_pct": -20.06,
+    "relative_strength_20d_pct": 2.21
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -152,16 +147,16 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 26.7,
-      "average_return_pct": -1.79,
-      "median_return_pct": -2.04,
-      "best_return_pct": 3.29,
+      "up_probability_pct": 23.3,
+      "average_return_pct": -1.65,
+      "median_return_pct": -1.5,
+      "best_return_pct": 3.43,
       "worst_return_pct": -6.67
     },
     "horizon_5d": {
       "up_probability_pct": 33.3,
-      "average_return_pct": -1.64,
-      "median_return_pct": -2.04,
+      "average_return_pct": -1.35,
+      "median_return_pct": -1.82,
       "best_return_pct": 6.57,
       "worst_return_pct": -7.78
     }

@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-11-30 18:34:02+08:00",
-  "trade_date": "2026-11-30",
+  "generated_at": "2026-12-01 19:01:03+08:00",
+  "trade_date": "2026-12-01",
   "code": "300475",
   "name": "香农芯创",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 49.6,
-    "risk": 73.2,
+    "risk_adjusted": 60.5,
+    "risk": 75.1,
     "technical": 100.0,
-    "industry": 55.0,
+    "industry": 70.0,
     "leading": 50.0
   },
   "leading": {
@@ -45,26 +45,21 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-11-30 18:31:45"
+    "updated_at": "2026-12-01 18:59:01"
   },
   "nale_network": {
     "sector_name": "存储",
-    "sector_breadth_pct": 100.0,
-    "tier_role": "follower_catchup",
-    "leader_stock": {
-      "code": "001309",
-      "name": "德明利",
-      "change_pct": 9.998270195467914,
-      "is_limit_up": true
-    },
-    "spillover_return_5d_pct": 2.15,
-    "spillover_prob_5d_pct": 8.6,
-    "has_limit_up_resonance": true,
+    "sector_breadth_pct": 42.9,
+    "tier_role": "neutral",
+    "leader_stock": null,
+    "spillover_return_5d_pct": 0.0,
+    "spillover_prob_5d_pct": 0.0,
+    "has_limit_up_resonance": false,
     "co_movement_peers": [
       {
         "code": "301308",
         "name": "江波龙",
-        "corr": 0.95
+        "corr": 0.94
       },
       {
         "code": "603986",
@@ -88,30 +83,30 @@
       }
     ],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": 0.86,
+    "leader_corr_with_stock": null,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 20.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 20,
-      "peak_spillover_return_pct": 2.18,
-      "optimal_holding_days": 20,
+      "peak_spillover_return_pct": 0.0,
+      "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
-      "dynamic_alpha_sentiment_t0": 0.55,
-      "dynamic_alpha_physical_peak": 0.553
+      "dynamic_alpha_sentiment_t0": 0.2,
+      "dynamic_alpha_physical_peak": 0.2
     }
   },
   "risk": {
     "level": "high",
     "label": "高风险",
-    "annualized_volatility_20d_pct": 105.43,
+    "annualized_volatility_20d_pct": 101.5,
     "max_drawdown_60d_pct": -59.67,
-    "atr14_pct": 7.55,
+    "atr14_pct": 7.48,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 88.4,
-        "value": 105.43
+        "score": 87.3,
+        "value": 101.5
       },
       {
         "name": "60日最大回撤",
@@ -120,18 +115,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 81.5,
-        "value": 7.55
+        "score": 80.9,
+        "value": 7.48
       },
       {
         "name": "量价异常",
-        "score": 55.5,
-        "value": 1.13
+        "score": 79.8,
+        "value": 1.23
       },
       {
         "name": "行业波动",
-        "score": 3.5,
-        "value": 40.69
+        "score": 2.9,
+        "value": 40.76
       }
     ]
   },
@@ -146,34 +141,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 20.0,
     "peak_horizon_days": 20,
-    "peak_spillover_return_pct": 2.18,
-    "optimal_holding_days": 20,
-    "dynamic_alpha_peak": 0.553
+    "peak_spillover_return_pct": 0.0,
+    "optimal_holding_days": 5.0,
+    "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "range",
-    "ma5": 81.838,
-    "ma10": 81.346,
-    "ma20": 86.59,
-    "ma60": 125.7165,
-    "rsi14": 50.6,
-    "macd_dif": -8.674493153739661,
-    "macd_dea": -11.205425460371874,
-    "macd_hist": 5.061864613264426,
-    "atr14_pct": 7.5488199104424085,
-    "boll_position": 0.7824853048886644,
-    "return_5d_pct": 19.062539165308934,
-    "return_20d_pct": 0.75299607593593,
-    "volume_ratio_5d": 1.13
+    "ma5": 85.124,
+    "ma10": 82.833,
+    "ma20": 87.02250000000001,
+    "ma60": 124.347,
+    "rsi14": 51.3,
+    "macd_dif": -7.151008252221104,
+    "macd_dea": -10.39454201874172,
+    "macd_hist": 6.487067533041234,
+    "atr14_pct": 7.481844776759719,
+    "boll_position": 0.7855471318908567,
+    "return_5d_pct": 20.692695214105772,
+    "return_20d_pct": 9.922000458820811,
+    "volume_ratio_5d": 1.23
   },
   "industry": {
     "name": "存储",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": 6.69,
-    "return_20d_pct": 1.3,
-    "return_60d_pct": -20.06,
-    "relative_strength_20d_pct": -0.55
+    "return_5d_pct": 5.54,
+    "return_20d_pct": 1.14,
+    "return_60d_pct": -21.5,
+    "relative_strength_20d_pct": 8.78
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -181,17 +176,17 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 26.7,
-      "average_return_pct": -3.77,
-      "median_return_pct": -4.84,
-      "best_return_pct": 18.08,
+      "up_probability_pct": 33.3,
+      "average_return_pct": -3.88,
+      "median_return_pct": -5.16,
+      "best_return_pct": 13.63,
       "worst_return_pct": -18.38
     },
     "horizon_5d": {
-      "up_probability_pct": 40.0,
-      "average_return_pct": -3.38,
-      "median_return_pct": -4.05,
-      "best_return_pct": 37.67,
+      "up_probability_pct": 50.0,
+      "average_return_pct": -1.23,
+      "median_return_pct": 0.34,
+      "best_return_pct": 39.93,
       "worst_return_pct": -35.74
     }
   },
@@ -336,12 +331,6 @@
   },
   "reasons": [
     {
-      "title": "T-NALE·存储时空时滞共振",
-      "detail": "同板块龙头【德明利】封板催化，经产业链物理传导（时滞τ≈20天），注入 +2.15% 溢出预期及 +8.6% 看涨胜率（波峰前瞻+2.18%）",
-      "impact": "positive",
-      "score_delta": 4.5
-    },
-    {
       "type": "negative",
       "title": "近期回撤较大",
       "detail": "近60日最大回撤 59.7%，风险偏高。",
@@ -356,7 +345,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 105.4%，波动偏高。",
+      "detail": "20日年化波动率 101.5%，波动偏高。",
       "contribution": -5.0
     }
   ],
