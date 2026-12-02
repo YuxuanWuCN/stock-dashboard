@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T19:08:20",
-  "trade_date": "2026-12-01",
-  "requested_trade_date": "2026-12-01",
+  "generated_at": "2026-12-02T17:37:35",
+  "trade_date": "2026-12-02",
+  "requested_trade_date": "2026-12-02",
   "sentiment_source": "llm_news_replay",
   "report_usable": true,
   "strategy_validated": false,
   "holding_sector": "gold",
   "portfolio_state": {
     "current_sector": "gold",
-    "holding_days": 33,
+    "holding_days": 34,
     "monthly_rotations": 0,
     "days_since_last_rotation": 10
   },
@@ -18,39 +18,59 @@
       "name": "新能源",
       "sector": "green",
       "sector_id": "green",
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.0623,
       "sentiment_trend": "stable",
-      "volatility": 0.0,
-      "stock_count": 0,
-      "confidence": 0.0,
-      "last_updated": "2026-12-01 (as-of 2026-11-30)",
-      "stock_sentiments": []
+      "volatility": 0.0957,
+      "stock_count": 6,
+      "confidence": 0.7617,
+      "last_updated": "2026-12-02 (as-of 2026-12-01)",
+      "stock_sentiments": [
+        0.0,
+        0.1333,
+        0.1773,
+        -0.0262,
+        0.0917,
+        -0.0625
+      ]
     },
     "storage": {
       "name": "存储芯片",
       "sector": "storage",
       "sector_id": "storage",
-      "sentiment_score": 0.1667,
+      "sentiment_score": 0.1944,
       "sentiment_trend": "stable",
-      "volatility": 0.0,
-      "stock_count": 1,
-      "confidence": 0.3266,
-      "last_updated": "2026-12-01 (as-of 2026-11-30)",
+      "volatility": 0.0793,
+      "stock_count": 6,
+      "confidence": 0.7683,
+      "last_updated": "2026-12-02 (as-of 2026-12-01)",
       "stock_sentiments": [
-        0.1667
+        0.15,
+        0.15,
+        0.25,
+        0.175,
+        0.3333,
+        0.125
       ]
     },
     "gold": {
       "name": "黄金避险",
       "sector": "gold",
       "sector_id": "gold",
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.2066,
       "sentiment_trend": "stable",
-      "volatility": 0.0,
-      "stock_count": 0,
-      "confidence": 0.0,
-      "last_updated": "2026-12-01 (as-of 2026-11-30)",
-      "stock_sentiments": []
+      "volatility": 0.1935,
+      "stock_count": 7,
+      "confidence": 0.7226,
+      "last_updated": "2026-12-02 (as-of 2026-12-01)",
+      "stock_sentiments": [
+        0.5,
+        0.2667,
+        0.235,
+        -0.04,
+        0.4857,
+        0.11,
+        0.2
+      ]
     }
   },
   "decision": {
@@ -59,30 +79,30 @@
     "target_sector": null,
     "from_sector": "gold",
     "to_sector": null,
-    "reason": "Current sector 'gold' is healthy (score=0.0000, trend='stable')",
-    "confidence": 0.0,
+    "reason": "Current sector 'gold' is healthy (score=0.2066, trend='stable')",
+    "confidence": 0.7226,
     "is_fallback": false,
     "llm_rationale": null,
-    "execution_time_ms": 0.006,
-    "timestamp": "2026-12-01 00:00:00",
+    "execution_time_ms": 0.003,
+    "timestamp": "2026-12-02 00:00:00",
     "metrics": {
-      "current_score": 0.0,
+      "current_score": 0.2066,
       "current_trend": "stable"
     },
     "llm_validation": null
   },
-  "reason": "Current sector 'gold' is healthy (score=0.0000, trend='stable')",
-  "confidence": 0.0,
+  "reason": "Current sector 'gold' is healthy (score=0.2066, trend='stable')",
+  "confidence": 0.7226,
   "llm_validation": null,
   "audit": {
     "engine": "SectorRotationEngine",
     "engine_version": "1.0",
-    "decision_path_ms": 0.006,
+    "decision_path_ms": 0.003,
     "python": "3.12.12",
-    "git_commit": "4b66b2a46c8f94efc54c53e991d91acae636d43e",
+    "git_commit": "928b5d18587fb5e050d58db7b50a831d45c5767a",
     "portfolio_state_used": {
       "current_sector": "gold",
-      "holding_days": 33,
+      "holding_days": 34,
       "monthly_rotations": 0,
       "days_since_last_rotation": 10
     },
@@ -94,26 +114,26 @@
     },
     "sector_inputs": {
       "green": {
-        "stock_count": 0,
-        "sentiment_score": 0.0,
+        "stock_count": 6,
+        "sentiment_score": 0.0623,
         "sentiment_trend": "stable",
-        "confidence": 0.0
+        "confidence": 0.7617
       },
       "storage": {
-        "stock_count": 1,
-        "sentiment_score": 0.1667,
+        "stock_count": 6,
+        "sentiment_score": 0.1944,
         "sentiment_trend": "stable",
-        "confidence": 0.3266
+        "confidence": 0.7683
       },
       "gold": {
-        "stock_count": 0,
-        "sentiment_score": 0.0,
+        "stock_count": 7,
+        "sentiment_score": 0.2066,
         "sentiment_trend": "stable",
-        "confidence": 0.0
+        "confidence": 0.7226
       }
     },
     "advisor_audit": null
   },
   "notes": [],
-  "history_days_recorded": 34
+  "history_days_recorded": 35
 }

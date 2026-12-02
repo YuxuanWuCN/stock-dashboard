@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-01 19:01:03+08:00",
-  "trade_date": "2026-12-01",
+  "generated_at": "2026-12-02 17:34:03+08:00",
+  "trade_date": "2026-12-02",
   "code": "300433",
   "name": "蓝思科技",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 61.9,
-    "risk": 54.9,
-    "technical": 81.0,
-    "industry": 51.3,
+    "risk_adjusted": 54.8,
+    "risk": 55.3,
+    "technical": 89.0,
+    "industry": 47.4,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-01 18:59:46"
+    "updated_at": "2026-12-02 17:32:31"
   },
   "nale_network": {
     "sector_name": "玻璃外观件",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,34 +70,34 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 75.29,
-    "max_drawdown_60d_pct": -40.62,
-    "atr14_pct": 6.23,
+    "annualized_volatility_20d_pct": 70.81,
+    "max_drawdown_60d_pct": -39.99,
+    "atr14_pct": 6.0,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 65.9,
-        "value": 75.29
+        "score": 65.3,
+        "value": 70.81
       },
       {
         "name": "60日最大回撤",
-        "score": 71.1,
-        "value": -40.62
+        "score": 69.9,
+        "value": -39.99
       },
       {
         "name": "ATR百分比",
         "score": 64.2,
-        "value": 6.23
+        "value": 6.0
       },
       {
         "name": "量价异常",
-        "score": 41.0,
-        "value": 1.1
+        "score": 53.2,
+        "value": 1.16
       },
       {
         "name": "行业波动",
-        "score": 2.9,
-        "value": 40.76
+        "score": 0.6,
+        "value": 37.85
       }
     ]
   },
@@ -112,25 +112,25 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 24.012,
-    "ma10": 23.921,
-    "ma20": 25.7305,
-    "ma60": 28.9065,
-    "rsi14": 47.1,
-    "macd_dif": -1.0621080874984763,
-    "macd_dea": -1.216584175400725,
-    "macd_hist": 0.3089521758044973,
-    "atr14_pct": 6.2257828738927845,
-    "boll_position": 0.43054512940652473,
-    "return_5d_pct": 4.7539616346955915,
-    "return_20d_pct": -0.7114624505928813,
-    "volume_ratio_5d": 1.1
+    "ma5": 24.612000000000002,
+    "ma10": 24.009999999999998,
+    "ma20": 25.639,
+    "ma60": 28.707666666666668,
+    "rsi14": 47.7,
+    "macd_dif": -0.9386704912307842,
+    "macd_dea": -1.161001438426638,
+    "macd_hist": 0.4446618943917078,
+    "atr14_pct": 5.995510367354218,
+    "boll_position": 0.45761622832174775,
+    "return_5d_pct": 13.471037269869779,
+    "return_20d_pct": -6.752767527675285,
+    "volume_ratio_5d": 1.16
   },
   "industry": {
     "name": "玻璃外观件",
@@ -139,7 +139,7 @@
     "return_5d_pct": 5.54,
     "return_20d_pct": 1.14,
     "return_60d_pct": -21.5,
-    "relative_strength_20d_pct": -1.86
+    "relative_strength_20d_pct": -3.8
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -148,15 +148,15 @@
     "confidence": "medium",
     "horizon_3d": {
       "up_probability_pct": 33.3,
-      "average_return_pct": -1.81,
-      "median_return_pct": -2.81,
-      "best_return_pct": 21.55,
+      "average_return_pct": -2.04,
+      "median_return_pct": -2.34,
+      "best_return_pct": 17.79,
       "worst_return_pct": -17.32
     },
     "horizon_5d": {
-      "up_probability_pct": 43.3,
-      "average_return_pct": -0.71,
-      "median_return_pct": -1.25,
+      "up_probability_pct": 40.0,
+      "average_return_pct": -1.77,
+      "median_return_pct": -2.63,
       "best_return_pct": 17.33,
       "worst_return_pct": -22.28
     }
@@ -298,19 +298,19 @@
     {
       "type": "negative",
       "title": "近期回撤较大",
-      "detail": "近60日最大回撤 40.6%，风险偏高。",
+      "detail": "近60日最大回撤 40.0%，风险偏高。",
       "contribution": -7.0
     },
     {
       "type": "negative",
       "title": "回撤风险",
-      "detail": "近60日最大回撤 40.6%，风险扣分。",
+      "detail": "近60日最大回撤 40.0%，风险扣分。",
       "contribution": -7.0
     },
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 75.3%，波动偏高。",
+      "detail": "20日年化波动率 70.8%，波动偏高。",
       "contribution": -5.0
     }
   ],

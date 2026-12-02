@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-01 19:01:03+08:00",
-  "trade_date": "2026-12-01",
+  "generated_at": "2026-12-02 17:34:03+08:00",
+  "trade_date": "2026-12-02",
   "code": "300660",
   "name": "江苏雷利",
   "type": "stock",
@@ -17,9 +17,9 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 39.8,
-    "risk": 57.5,
-    "technical": 63.0,
+    "risk_adjusted": 43.4,
+    "risk": 58.9,
+    "technical": 81.0,
     "industry": 40.0,
     "leading": 50.0
   },
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-01 18:59:56"
+    "updated_at": "2026-12-02 17:32:41"
   },
   "nale_network": {
     "sector_name": "微特电机/机器人",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,14 +70,14 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 95.93,
+    "annualized_volatility_20d_pct": 94.43,
     "max_drawdown_60d_pct": -32.33,
-    "atr14_pct": 8.06,
+    "atr14_pct": 7.67,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 84.4,
-        "value": 95.93
+        "score": 86.7,
+        "value": 94.43
       },
       {
         "name": "60日最大回撤",
@@ -87,17 +87,17 @@
       {
         "name": "ATR百分比",
         "score": 85.0,
-        "value": 8.06
+        "value": 7.67
       },
       {
         "name": "量价异常",
-        "score": 7.5,
-        "value": 1.01
+        "score": 17.9,
+        "value": 1.04
       },
       {
         "name": "行业波动",
-        "score": 2.9,
-        "value": 40.76
+        "score": 0.6,
+        "value": 37.85
       }
     ]
   },
@@ -112,25 +112,25 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 19.494000000000003,
-    "ma10": 19.589000000000002,
-    "ma20": 21.222,
-    "ma60": 22.8295,
-    "rsi14": 46.2,
-    "macd_dif": -0.9988837910322914,
-    "macd_dea": -0.9913019210607026,
-    "macd_hist": -0.015163739943177656,
-    "atr14_pct": 8.061876849047495,
-    "boll_position": 0.3833952418696545,
-    "return_5d_pct": -0.7823960880195657,
-    "return_20d_pct": -13.475479744136464,
-    "volume_ratio_5d": 1.01
+    "ma5": 19.778,
+    "ma10": 19.636,
+    "ma20": 21.0205,
+    "ma60": 22.75883333333333,
+    "rsi14": 46.7,
+    "macd_dif": -0.9144666039798643,
+    "macd_dea": -0.9759348586392437,
+    "macd_hist": 0.12293650931875866,
+    "atr14_pct": 7.665738264463295,
+    "boll_position": 0.4193316308115817,
+    "return_5d_pct": 7.473684210526321,
+    "return_20d_pct": -16.482617586912053,
+    "volume_ratio_5d": 1.04
   },
   "industry": {
     "name": "微特电机/机器人",
@@ -139,7 +139,7 @@
     "return_5d_pct": 5.54,
     "return_20d_pct": 1.14,
     "return_60d_pct": -21.5,
-    "relative_strength_20d_pct": -14.62
+    "relative_strength_20d_pct": -13.53
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,17 +147,17 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 40.0,
-      "average_return_pct": -1.46,
-      "median_return_pct": -1.1,
+      "up_probability_pct": 30.0,
+      "average_return_pct": -1.93,
+      "median_return_pct": -2.49,
       "best_return_pct": 8.93,
-      "worst_return_pct": -12.51
+      "worst_return_pct": -9.84
     },
     "horizon_5d": {
-      "up_probability_pct": 33.3,
-      "average_return_pct": -2.34,
-      "median_return_pct": -4.24,
-      "best_return_pct": 19.64,
+      "up_probability_pct": 30.0,
+      "average_return_pct": -3.04,
+      "median_return_pct": -4.6,
+      "best_return_pct": 8.9,
       "worst_return_pct": -14.79
     }
   },
@@ -310,7 +310,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 95.9%，波动偏高。",
+      "detail": "20日年化波动率 94.4%，波动偏高。",
       "contribution": -5.0
     }
   ],

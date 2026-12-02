@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-01 19:01:03+08:00",
-  "trade_date": "2026-12-01",
+  "generated_at": "2026-12-02 17:34:03+08:00",
+  "trade_date": "2026-12-02",
   "code": "161725",
   "name": "招商中证白酒指数A",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 71.2,
-    "risk": 15.8,
-    "technical": 71.0,
-    "industry": 45.9,
+    "risk_adjusted": 76.3,
+    "risk": 14.6,
+    "technical": 75.0,
+    "industry": 69.0,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-01 19:00:32"
+    "updated_at": "2026-12-02 17:33:27"
   },
   "nale_network": {
     "sector_name": "公募白酒",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,34 +70,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 24.7,
+    "annualized_volatility_20d_pct": 27.1,
     "max_drawdown_60d_pct": -7.14,
-    "atr14_pct": 2.13,
+    "atr14_pct": 2.16,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 11.6,
-        "value": 24.7
+        "score": 14.5,
+        "value": 27.1
       },
       {
         "name": "60日最大回撤",
-        "score": 2.9,
+        "score": 3.5,
         "value": -7.14
       },
       {
         "name": "ATR百分比",
-        "score": 9.2,
-        "value": 2.13
+        "score": 10.4,
+        "value": 2.16
       },
       {
         "name": "量价异常",
-        "score": 93.1,
-        "value": 0.62
+        "score": 71.7,
+        "value": 0.78
       },
       {
         "name": "行业波动",
-        "score": 2.9,
-        "value": 40.76
+        "score": 0.6,
+        "value": 37.85
       }
     ]
   },
@@ -112,25 +112,25 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "rebound",
-    "ma5": 0.568,
-    "ma10": 0.569,
-    "ma20": 0.5734999999999999,
-    "ma60": 0.55,
-    "rsi14": 52.8,
-    "macd_dif": 0.003917066821059523,
-    "macd_dea": 0.005872086516066515,
-    "macd_hist": -0.003910039390013985,
-    "atr14_pct": 2.134302167492442,
-    "boll_position": 0.389540979458094,
-    "return_5d_pct": 1.7857142857142572,
-    "return_20d_pct": -3.3898305084745783,
-    "volume_ratio_5d": 0.62
+    "trend": "uptrend",
+    "ma5": 0.572,
+    "ma10": 0.571,
+    "ma20": 0.5740000000000001,
+    "ma60": 0.5505,
+    "rsi14": 61.5,
+    "macd_dif": 0.005282691264394401,
+    "macd_dea": 0.0057542074657320925,
+    "macd_hist": -0.0009430324026753825,
+    "atr14_pct": 2.156801334795002,
+    "boll_position": 0.9649905549746709,
+    "return_5d_pct": 3.5087719298245723,
+    "return_20d_pct": 1.724137931034475,
+    "volume_ratio_5d": 0.78
   },
   "industry": {
     "name": "公募白酒",
@@ -139,7 +139,7 @@
     "return_5d_pct": 5.54,
     "return_20d_pct": 1.14,
     "return_60d_pct": -21.5,
-    "relative_strength_20d_pct": -4.53
+    "relative_strength_20d_pct": 4.67
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,27 +147,27 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 40.0,
-      "average_return_pct": -0.1,
-      "median_return_pct": -1.57,
-      "best_return_pct": 9.43,
+      "up_probability_pct": 10.0,
+      "average_return_pct": -1.36,
+      "median_return_pct": -1.82,
+      "best_return_pct": 5.88,
       "worst_return_pct": -4.29
     },
     "horizon_5d": {
-      "up_probability_pct": 23.3,
-      "average_return_pct": -0.43,
-      "median_return_pct": -0.7,
-      "best_return_pct": 9.43,
-      "worst_return_pct": -6.45
+      "up_probability_pct": 26.7,
+      "average_return_pct": -0.88,
+      "median_return_pct": -1.56,
+      "best_return_pct": 9.8,
+      "worst_return_pct": -7.35
     }
   },
   "fundamental": null,
   "reasons": [
     {
       "type": "positive",
-      "title": "短期反弹中",
-      "detail": "价格站上20日均线，关注持续性。",
-      "contribution": 5.0
+      "title": "中短期趋势向上",
+      "detail": "收盘价位于20日和60日均线上方。",
+      "contribution": 8.0
     }
   ],
   "kline_file": "../kline/161725.json",

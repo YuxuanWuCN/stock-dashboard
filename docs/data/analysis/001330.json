@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-01 19:01:03+08:00",
-  "trade_date": "2026-12-01",
+  "generated_at": "2026-12-02 17:34:03+08:00",
+  "trade_date": "2026-12-02",
   "code": "001330",
   "name": "博纳影业",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 52.1,
-    "risk": 66.5,
+    "risk_adjusted": 50.2,
+    "risk": 66.7,
     "technical": 71.0,
-    "industry": 49.1,
+    "industry": 58.5,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-01 19:00:45"
+    "updated_at": "2026-12-02 17:33:40"
   },
   "nale_network": {
     "sector_name": "消费",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -72,32 +72,32 @@
     "label": "高风险",
     "annualized_volatility_20d_pct": 92.63,
     "max_drawdown_60d_pct": -35.59,
-    "atr14_pct": 8.56,
+    "atr14_pct": 8.11,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 81.5,
+        "score": 85.5,
         "value": 92.63
       },
       {
         "name": "60日最大回撤",
-        "score": 61.8,
+        "score": 62.4,
         "value": -35.59
       },
       {
         "name": "ATR百分比",
         "score": 89.0,
-        "value": 8.56
+        "value": 8.11
       },
       {
         "name": "量价异常",
-        "score": 83.8,
-        "value": 0.74
+        "score": 75.7,
+        "value": 0.75
       },
       {
         "name": "行业波动",
-        "score": 2.9,
-        "value": 40.76
+        "score": 0.6,
+        "value": 37.85
       }
     ]
   },
@@ -112,25 +112,25 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 5.346,
-    "ma10": 5.307,
-    "ma20": 5.7975,
-    "ma60": 5.968333333333334,
-    "rsi14": 46.2,
-    "macd_dif": -0.190315260654061,
-    "macd_dea": -0.16685853170008158,
-    "macd_hist": -0.046913457907958866,
-    "atr14_pct": 8.561726703076966,
-    "boll_position": 0.34215659082905087,
-    "return_5d_pct": 0.3696857670979492,
-    "return_20d_pct": -1.8083182640144746,
-    "volume_ratio_5d": 0.74
+    "ma5": 5.418,
+    "ma10": 5.3100000000000005,
+    "ma20": 5.7924999999999995,
+    "ma60": 5.957166666666666,
+    "rsi14": 47.2,
+    "macd_dif": -0.17704269635921754,
+    "macd_dea": -0.1688953648840885,
+    "macd_hist": -0.01629466295025811,
+    "atr14_pct": 8.108731009817262,
+    "boll_position": 0.3748213266753732,
+    "return_5d_pct": 7.003891050583655,
+    "return_20d_pct": -1.7857142857142794,
+    "volume_ratio_5d": 0.75
   },
   "industry": {
     "name": "消费",
@@ -139,7 +139,7 @@
     "return_5d_pct": 5.54,
     "return_20d_pct": 1.14,
     "return_60d_pct": -21.5,
-    "relative_strength_20d_pct": -2.95
+    "relative_strength_20d_pct": 1.16
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,18 +147,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 50.0,
-      "average_return_pct": 1.11,
-      "median_return_pct": 0.98,
+      "up_probability_pct": 43.3,
+      "average_return_pct": -0.61,
+      "median_return_pct": -0.34,
       "best_return_pct": 16.72,
-      "worst_return_pct": -21.06
+      "worst_return_pct": -19.46
     },
     "horizon_5d": {
       "up_probability_pct": 50.0,
-      "average_return_pct": -1.05,
-      "median_return_pct": 0.39,
+      "average_return_pct": -1.5,
+      "median_return_pct": 0.14,
       "best_return_pct": 19.87,
-      "worst_return_pct": -30.2
+      "worst_return_pct": -24.79
     }
   },
   "fundamental": {

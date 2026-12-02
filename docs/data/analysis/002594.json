@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-01 19:01:03+08:00",
-  "trade_date": "2026-12-01",
+  "generated_at": "2026-12-02 17:34:03+08:00",
+  "trade_date": "2026-12-02",
   "code": "002594",
   "name": "比亚迪",
   "type": "stock",
@@ -17,9 +17,9 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 70.2,
-    "risk": 19.5,
-    "technical": 66.0,
+    "risk_adjusted": 67.9,
+    "risk": 22.3,
+    "technical": 50.0,
     "industry": 40.0,
     "leading": 50.0
   },
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-01 18:58:47"
+    "updated_at": "2026-12-02 17:31:31"
   },
   "nale_network": {
     "sector_name": "汽车",
-    "sector_breadth_pct": 100.0,
-    "tier_role": "core_mid",
+    "sector_breadth_pct": 0.0,
+    "tier_role": "neutral",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.3,
-    "spillover_prob_5d_pct": 2.0,
+    "spillover_return_5d_pct": 0.0,
+    "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.26,
+      "peak_spillover_return_pct": 0.0,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,34 +70,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 23.16,
-    "max_drawdown_60d_pct": -17.01,
-    "atr14_pct": 2.55,
+    "annualized_volatility_20d_pct": 25.77,
+    "max_drawdown_60d_pct": -15.77,
+    "atr14_pct": 2.77,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 7.5,
-        "value": 23.16
+        "score": 12.1,
+        "value": 25.77
       },
       {
         "name": "60日最大回撤",
-        "score": 24.3,
-        "value": -17.01
+        "score": 23.7,
+        "value": -15.77
       },
       {
         "name": "ATR百分比",
-        "score": 16.8,
-        "value": 2.55
+        "score": 22.0,
+        "value": 2.77
       },
       {
         "name": "量价异常",
-        "score": 73.4,
-        "value": 1.21
+        "score": 82.1,
+        "value": 1.31
       },
       {
         "name": "行业波动",
-        "score": 2.9,
-        "value": 40.76
+        "score": 0.6,
+        "value": 37.85
       }
     ]
   },
@@ -112,25 +112,25 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.26,
+    "peak_spillover_return_pct": 0.0,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 75.4,
-    "ma10": 77.12100000000001,
-    "ma20": 80.01849999999999,
-    "ma60": 82.65316666666666,
-    "rsi14": 39.1,
-    "macd_dif": -2.059582041683143,
-    "macd_dea": -1.701107776812322,
-    "macd_hist": -0.716948529741642,
-    "atr14_pct": 2.5472709627934838,
-    "boll_position": 0.28414925078408804,
-    "return_5d_pct": 1.132174828857302,
-    "return_20d_pct": -9.570335491465576,
-    "volume_ratio_5d": 1.21
+    "ma5": 75.28,
+    "ma10": 76.491,
+    "ma20": 79.45349999999999,
+    "ma60": 82.40550000000002,
+    "rsi14": 31.9,
+    "macd_dif": -2.2021361029577236,
+    "macd_dea": -1.8013134416351158,
+    "macd_hist": -0.8016453226452156,
+    "atr14_pct": 2.771890535409818,
+    "boll_position": 0.12546933585256986,
+    "return_5d_pct": -0.8059100067159264,
+    "return_20d_pct": -13.270698766881983,
+    "volume_ratio_5d": 1.31
   },
   "industry": {
     "name": "汽车",
@@ -139,26 +139,26 @@
     "return_5d_pct": 5.54,
     "return_20d_pct": 1.14,
     "return_60d_pct": -21.5,
-    "relative_strength_20d_pct": -10.71
+    "relative_strength_20d_pct": -10.32
   },
   "similarity": {
     "method": "standardized_knn_v1",
-    "sample_size": 29,
+    "sample_size": 30,
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 37.9,
-      "average_return_pct": -0.23,
-      "median_return_pct": -0.83,
-      "best_return_pct": 8.57,
-      "worst_return_pct": -5.5
+      "up_probability_pct": 53.3,
+      "average_return_pct": 0.76,
+      "median_return_pct": 0.21,
+      "best_return_pct": 11.05,
+      "worst_return_pct": -8.03
     },
     "horizon_5d": {
-      "up_probability_pct": 44.8,
-      "average_return_pct": -0.38,
-      "median_return_pct": -1.13,
-      "best_return_pct": 8.89,
-      "worst_return_pct": -11.31
+      "up_probability_pct": 53.3,
+      "average_return_pct": 0.51,
+      "median_return_pct": 0.5,
+      "best_return_pct": 8.27,
+      "worst_return_pct": -6.26
     }
   },
   "fundamental": {
@@ -298,13 +298,13 @@
     {
       "type": "negative",
       "title": "近期回撤较大",
-      "detail": "近60日最大回撤 17.0%，风险偏高。",
+      "detail": "近60日最大回撤 15.8%，风险偏高。",
       "contribution": -7.0
     },
     {
       "type": "negative",
       "title": "回撤风险",
-      "detail": "近60日最大回撤 17.0%，风险扣分。",
+      "detail": "近60日最大回撤 15.8%，风险扣分。",
       "contribution": -7.0
     }
   ],

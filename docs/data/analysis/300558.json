@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-01 19:01:03+08:00",
-  "trade_date": "2026-12-01",
+  "generated_at": "2026-12-02 17:34:03+08:00",
+  "trade_date": "2026-12-02",
   "code": "300558",
   "name": "贝达药业",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 59.9,
-    "risk": 36.4,
-    "technical": 81.0,
-    "industry": 48.2,
+    "risk_adjusted": 73.1,
+    "risk": 34.1,
+    "technical": 91.0,
+    "industry": 43.9,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-01 18:59:58"
+    "updated_at": "2026-12-02 17:32:45"
   },
   "nale_network": {
     "sector_name": "靶向抗癌药",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -68,36 +68,36 @@
     }
   },
   "risk": {
-    "level": "medium",
-    "label": "中等风险",
-    "annualized_volatility_20d_pct": 55.31,
+    "level": "low",
+    "label": "低风险",
+    "annualized_volatility_20d_pct": 47.9,
     "max_drawdown_60d_pct": -22.91,
-    "atr14_pct": 5.25,
+    "atr14_pct": 5.08,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 45.1,
-        "value": 55.31
+        "score": 38.2,
+        "value": 47.9
       },
       {
         "name": "60日最大回撤",
-        "score": 36.4,
+        "score": 37.6,
         "value": -22.91
       },
       {
         "name": "ATR百分比",
         "score": 49.7,
-        "value": 5.25
+        "value": 5.08
       },
       {
         "name": "量价异常",
-        "score": 34.1,
-        "value": 0.94
+        "score": 31.8,
+        "value": 1.07
       },
       {
         "name": "行业波动",
-        "score": 2.9,
-        "value": 40.76
+        "score": 0.6,
+        "value": 37.85
       }
     ]
   },
@@ -112,25 +112,25 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "downtrend",
-    "ma5": 42.218,
-    "ma10": 42.13,
-    "ma20": 44.2365,
-    "ma60": 45.22716666666667,
-    "rsi14": 50.5,
-    "macd_dif": -0.7175699513463343,
-    "macd_dea": -0.8286598922854467,
-    "macd_hist": 0.2221798818782248,
-    "atr14_pct": 5.250169085826794,
-    "boll_position": 0.4643239400214849,
-    "return_5d_pct": 6.715328467153281,
-    "return_20d_pct": -2.250947180744367,
-    "volume_ratio_5d": 0.94
+    "trend": "range",
+    "ma5": 42.926,
+    "ma10": 42.265,
+    "ma20": 44.031,
+    "ma60": 45.13616666666667,
+    "rsi14": 51.4,
+    "macd_dif": -0.5651479715858159,
+    "macd_dea": -0.7759576196335859,
+    "macd_hist": 0.42161929609554005,
+    "atr14_pct": 5.078193982890903,
+    "boll_position": 0.5130519113702311,
+    "return_5d_pct": 8.714918759231892,
+    "return_20d_pct": -8.514605344934756,
+    "volume_ratio_5d": 1.07
   },
   "industry": {
     "name": "靶向抗癌药",
@@ -139,7 +139,7 @@
     "return_5d_pct": 5.54,
     "return_20d_pct": 1.14,
     "return_60d_pct": -21.5,
-    "relative_strength_20d_pct": -3.4
+    "relative_strength_20d_pct": -5.57
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,18 +147,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 30.0,
-      "average_return_pct": -2.53,
-      "median_return_pct": -3.16,
-      "best_return_pct": 17.4,
-      "worst_return_pct": -20.03
+      "up_probability_pct": 40.0,
+      "average_return_pct": -0.87,
+      "median_return_pct": -2.81,
+      "best_return_pct": 20.72,
+      "worst_return_pct": -17.03
     },
     "horizon_5d": {
-      "up_probability_pct": 36.7,
-      "average_return_pct": -1.6,
-      "median_return_pct": -1.83,
+      "up_probability_pct": 43.3,
+      "average_return_pct": -0.42,
+      "median_return_pct": -1.46,
       "best_return_pct": 25.95,
-      "worst_return_pct": -30.32
+      "worst_return_pct": -18.2
     }
   },
   "fundamental": {
@@ -285,12 +285,6 @@
   "reasons": [
     {
       "type": "negative",
-      "title": "趋势偏弱",
-      "detail": "价格低于主要均线，短期承压。",
-      "contribution": -8.0
-    },
-    {
-      "type": "negative",
       "title": "近期回撤较大",
       "detail": "近60日最大回撤 22.9%，风险偏高。",
       "contribution": -7.0
@@ -304,7 +298,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 55.3%，波动偏高。",
+      "detail": "20日年化波动率 47.9%，波动偏高。",
       "contribution": -5.0
     }
   ],
