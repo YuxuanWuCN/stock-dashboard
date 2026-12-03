@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-02 17:34:03+08:00",
-  "trade_date": "2026-12-02",
+  "generated_at": "2026-12-03 17:41:15+08:00",
+  "trade_date": "2026-12-03",
   "code": "159985",
   "name": "豆粕ETF",
   "type": "etf",
@@ -17,9 +17,9 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 92.7,
-    "risk": 16.6,
-    "technical": 93.0,
+    "risk_adjusted": 93.0,
+    "risk": 18.6,
+    "technical": 100.0,
     "industry": 70.0,
     "leading": 50.0
   },
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-02 17:33:23"
+    "updated_at": "2026-12-03 17:40:32"
   },
   "nale_network": {
     "sector_name": "农产品大宗",
-    "sector_breadth_pct": 100.0,
-    "tier_role": "core_mid",
+    "sector_breadth_pct": 0.0,
+    "tier_role": "neutral",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.3,
-    "spillover_prob_5d_pct": 2.0,
+    "spillover_return_5d_pct": 0.0,
+    "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.26,
+      "peak_spillover_return_pct": 0.0,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,14 +70,14 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 23.02,
+    "annualized_volatility_20d_pct": 23.77,
     "max_drawdown_60d_pct": -14.69,
-    "atr14_pct": 1.66,
+    "atr14_pct": 1.76,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 8.1,
-        "value": 23.02
+        "score": 10.4,
+        "value": 23.77
       },
       {
         "name": "60日最大回撤",
@@ -86,18 +86,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 2.3,
-        "value": 1.66
+        "score": 6.4,
+        "value": 1.76
       },
       {
         "name": "量价异常",
-        "score": 85.5,
-        "value": 1.33
+        "score": 87.9,
+        "value": 1.41
       },
       {
         "name": "行业波动",
-        "score": 0.6,
-        "value": 37.85
+        "score": 2.3,
+        "value": 37.63
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.26,
+    "peak_spillover_return_pct": 0.0,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "range",
-    "ma5": 2.228,
-    "ma10": 2.173,
-    "ma20": 2.159,
-    "ma60": 2.234166666666667,
-    "rsi14": 64.9,
-    "macd_dif": 0.012240322192262898,
-    "macd_dea": -0.009535055402074553,
-    "macd_hist": 0.043550755188674906,
-    "atr14_pct": 1.66450693492129,
-    "boll_position": 1.0836130225165252,
-    "return_5d_pct": 8.018867924528305,
-    "return_20d_pct": 8.018867924528305,
-    "volume_ratio_5d": 1.33
+    "ma5": 2.252,
+    "ma10": 2.189,
+    "ma20": 2.1654999999999998,
+    "ma60": 2.2328333333333332,
+    "rsi14": 59.9,
+    "macd_dif": 0.01656178517365836,
+    "macd_dea": -0.004315687272917884,
+    "macd_hist": 0.04175494489315249,
+    "atr14_pct": 1.7557639523579904,
+    "boll_position": 0.8951381659897211,
+    "return_5d_pct": 5.607476635513997,
+    "return_20d_pct": 6.103286384976525,
+    "volume_ratio_5d": 1.41
   },
   "industry": {
     "name": "农产品大宗",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": 5.54,
-    "return_20d_pct": 1.14,
-    "return_60d_pct": -21.5,
-    "relative_strength_20d_pct": 10.97
+    "return_5d_pct": 9.68,
+    "return_20d_pct": -2.41,
+    "return_60d_pct": -20.26,
+    "relative_strength_20d_pct": 9.67
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,18 +147,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 40.0,
-      "average_return_pct": -0.31,
-      "median_return_pct": -0.25,
-      "best_return_pct": 5.83,
-      "worst_return_pct": -5.36
+      "up_probability_pct": 43.3,
+      "average_return_pct": -0.15,
+      "median_return_pct": -0.7,
+      "best_return_pct": 6.42,
+      "worst_return_pct": -7.11
     },
     "horizon_5d": {
       "up_probability_pct": 46.7,
-      "average_return_pct": -0.17,
-      "median_return_pct": -0.23,
-      "best_return_pct": 8.25,
-      "worst_return_pct": -6.7
+      "average_return_pct": -0.26,
+      "median_return_pct": -0.43,
+      "best_return_pct": 5.45,
+      "worst_return_pct": -7.59
     }
   },
   "fundamental": null,

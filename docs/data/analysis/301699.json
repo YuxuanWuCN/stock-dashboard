@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-02 17:34:03+08:00",
-  "trade_date": "2026-12-02",
+  "generated_at": "2026-12-03 17:41:15+08:00",
+  "trade_date": "2026-12-03",
   "code": "301699",
   "name": "洛轴股份",
   "type": "stock",
@@ -17,8 +17,8 @@
     "window_end": null
   },
   "scores": {
-    "risk_adjusted": 52.8,
-    "risk": 65.8,
+    "risk_adjusted": 52.7,
+    "risk": 66.2,
     "technical": 81.0,
     "industry": 40.0,
     "leading": 50.0
@@ -42,30 +42,30 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-02 17:33:42"
+    "updated_at": "2026-12-03 17:40:52"
   },
   "nale_network": {
     "sector_name": "热点龙头",
-    "sector_breadth_pct": 89.7,
-    "tier_role": "core_mid",
+    "sector_breadth_pct": 64.1,
+    "tier_role": "neutral",
     "leader_stock": {
-      "code": "301716",
-      "name": "N鸿富诚",
-      "change_pct": 13.36919819149546,
+      "code": "688244",
+      "name": "永信至诚",
+      "change_pct": 9.385783298826773,
       "is_limit_up": false
     },
-    "spillover_return_5d_pct": 0.3,
-    "spillover_prob_5d_pct": 2.0,
+    "spillover_return_5d_pct": 0.0,
+    "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": 0.21,
+    "leader_corr_with_stock": 0.14,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.26,
+      "peak_spillover_return_pct": 0.0,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -73,16 +73,16 @@
     }
   },
   "risk": {
-    "level": "medium",
-    "label": "中等风险",
-    "annualized_volatility_20d_pct": 73.14,
+    "level": "high",
+    "label": "高风险",
+    "annualized_volatility_20d_pct": 72.99,
     "max_drawdown_60d_pct": null,
-    "atr14_pct": 7.68,
+    "atr14_pct": 7.5,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 68.8,
-        "value": 73.14
+        "score": 69.9,
+        "value": 72.99
       },
       {
         "name": "60日最大回撤",
@@ -91,18 +91,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 85.5,
-        "value": 7.68
+        "score": 84.4,
+        "value": 7.5
       },
       {
         "name": "量价异常",
-        "score": 7.5,
-        "value": 0.99
+        "score": 10.4,
+        "value": 0.98
       },
       {
         "name": "行业波动",
         "score": 98.8,
-        "value": 73.14
+        "value": 72.99
       }
     ]
   },
@@ -117,34 +117,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.26,
+    "peak_spillover_return_pct": 0.0,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "range",
-    "ma5": 28.098000000000003,
-    "ma10": 28.104000000000003,
-    "ma20": 29.5195,
+    "ma5": 28.686,
+    "ma10": 28.182,
+    "ma20": 29.279499999999995,
     "ma60": null,
-    "rsi14": 47.8,
-    "macd_dif": -0.8020212392532109,
-    "macd_dea": -0.8613929314333514,
-    "macd_hist": 0.11874338436028098,
-    "atr14_pct": 7.677321137916398,
-    "boll_position": 0.4342037757495748,
-    "return_5d_pct": 9.13207547169812,
-    "return_20d_pct": -11.424196018376708,
-    "volume_ratio_5d": 0.99
+    "rsi14": 46.1,
+    "macd_dif": -0.7671620294389889,
+    "macd_dea": -0.842546751034479,
+    "macd_hist": 0.15076944319098007,
+    "atr14_pct": 7.502057967934222,
+    "boll_position": 0.38649296098567276,
+    "return_5d_pct": 11.588490342924707,
+    "return_20d_pct": -14.497130776200551,
+    "volume_ratio_5d": 0.98
   },
   "industry": {
     "name": "热点龙头",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": 5.54,
-    "return_20d_pct": 1.14,
+    "return_5d_pct": 9.68,
+    "return_20d_pct": -2.41,
     "return_60d_pct": null,
-    "relative_strength_20d_pct": -8.48
+    "relative_strength_20d_pct": -10.93
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -291,7 +291,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 73.1%，波动偏高。",
+      "detail": "20日年化波动率 73.0%，波动偏高。",
       "contribution": -5.0
     }
   ],
