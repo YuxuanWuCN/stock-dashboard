@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-03 17:41:15+08:00",
-  "trade_date": "2026-12-03",
+  "generated_at": "2026-12-07 17:41:52+08:00",
+  "trade_date": "2026-12-07",
   "code": "515050",
   "name": "5GETF",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 67.4,
-    "risk": 54.2,
-    "technical": 93.0,
-    "industry": 70.0,
+    "risk_adjusted": 57.4,
+    "risk": 62.1,
+    "technical": 73.0,
+    "industry": 42.0,
     "leading": 50.0
   },
   "leading": {
@@ -46,7 +46,7 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-03 17:39:56"
+    "updated_at": "2026-12-07 17:40:25"
   },
   "nale_network": {
     "sector_name": "通信与5G",
@@ -74,34 +74,34 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 71.8,
+    "annualized_volatility_20d_pct": 74.69,
     "max_drawdown_60d_pct": -46.3,
-    "atr14_pct": 5.8,
+    "atr14_pct": 6.75,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 66.5,
-        "value": 71.8
+        "score": 69.9,
+        "value": 74.69
       },
       {
         "name": "60日最大回撤",
-        "score": 82.1,
+        "score": 84.4,
         "value": -46.3
       },
       {
         "name": "ATR百分比",
-        "score": 63.6,
-        "value": 5.8
+        "score": 70.5,
+        "value": 6.75
       },
       {
         "name": "量价异常",
-        "score": 6.9,
-        "value": 1.01
+        "score": 54.3,
+        "value": 0.88
       },
       {
         "name": "行业波动",
-        "score": 2.3,
-        "value": 37.63
+        "score": 3.5,
+        "value": 38.04
       }
     ]
   },
@@ -121,29 +121,29 @@
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 0.692,
-    "ma10": 0.6439999999999999,
-    "ma20": 0.6439999999999999,
-    "ma60": 0.8148333333333333,
-    "rsi14": 52.4,
-    "macd_dif": -0.020560757711470035,
-    "macd_dea": -0.04137888390339846,
-    "macd_hist": 0.04163625238385685,
-    "atr14_pct": 5.798627197704454,
-    "boll_position": 0.8104220491109267,
-    "return_5d_pct": 16.666666666666675,
-    "return_20d_pct": 2.941176470588225,
-    "volume_ratio_5d": 1.01
+    "trend": "downtrend",
+    "ma5": 0.674,
+    "ma10": 0.654,
+    "ma20": 0.6435000000000001,
+    "ma60": 0.803,
+    "rsi14": 41.4,
+    "macd_dif": -0.021079131045044663,
+    "macd_dea": -0.033767889548134096,
+    "macd_hist": 0.025377517006178865,
+    "atr14_pct": 6.747676082053851,
+    "boll_position": 0.37095701247041013,
+    "return_5d_pct": -12.676056338028163,
+    "return_20d_pct": -4.615384615384621,
+    "volume_ratio_5d": 0.88
   },
   "industry": {
     "name": "通信与5G",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": 9.68,
-    "return_20d_pct": -2.41,
-    "return_60d_pct": -20.26,
-    "relative_strength_20d_pct": 6.5
+    "return_5d_pct": -1.04,
+    "return_20d_pct": -4.25,
+    "return_60d_pct": -21.46,
+    "relative_strength_20d_pct": -0.63
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -151,22 +151,28 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 30.0,
-      "average_return_pct": -2.19,
-      "median_return_pct": -1.36,
-      "best_return_pct": 12.71,
-      "worst_return_pct": -16.98
+      "up_probability_pct": 46.7,
+      "average_return_pct": 1.27,
+      "median_return_pct": 0.0,
+      "best_return_pct": 20.34,
+      "worst_return_pct": -14.08
     },
     "horizon_5d": {
-      "up_probability_pct": 46.7,
-      "average_return_pct": -0.92,
-      "median_return_pct": -0.61,
+      "up_probability_pct": 50.0,
+      "average_return_pct": 0.82,
+      "median_return_pct": 0.64,
       "best_return_pct": 19.49,
-      "worst_return_pct": -14.29
+      "worst_return_pct": -16.25
     }
   },
   "fundamental": null,
   "reasons": [
+    {
+      "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    },
     {
       "type": "negative",
       "title": "近期回撤较大",
@@ -182,7 +188,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 71.8%，波动偏高。",
+      "detail": "20日年化波动率 74.7%，波动偏高。",
       "contribution": -5.0
     }
   ],

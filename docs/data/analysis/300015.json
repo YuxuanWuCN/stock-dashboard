@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-03 17:41:15+08:00",
-  "trade_date": "2026-12-03",
+  "generated_at": "2026-12-07 17:41:52+08:00",
+  "trade_date": "2026-12-07",
   "code": "300015",
   "name": "爱尔眼科",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 77.6,
-    "risk": 8.1,
-    "technical": 50.0,
-    "industry": 51.9,
+    "risk_adjusted": 63.4,
+    "risk": 15.5,
+    "technical": 75.0,
+    "industry": 57.0,
     "leading": 50.0
   },
   "leading": {
@@ -42,13 +42,18 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-03 17:38:02"
+    "updated_at": "2026-12-07 17:38:38"
   },
   "nale_network": {
     "sector_name": "医药",
-    "sector_breadth_pct": 33.3,
-    "tier_role": "neutral",
-    "leader_stock": null,
+    "sector_breadth_pct": 100.0,
+    "tier_role": "leader",
+    "leader_stock": {
+      "code": "300015",
+      "name": "爱尔眼科",
+      "change_pct": 6.595995288574799,
+      "is_limit_up": false
+    },
     "spillover_return_5d_pct": 0.0,
     "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
@@ -56,12 +61,12 @@
       {
         "code": "300760",
         "name": "迈瑞医疗",
-        "corr": 0.67
+        "corr": 0.62
       },
       {
         "code": "300122",
         "name": "智飞生物",
-        "corr": 0.47
+        "corr": 0.49
       }
     ],
     "corr_missing_evidence_count": 0,
@@ -81,34 +86,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 20.39,
-    "max_drawdown_60d_pct": -7.39,
-    "atr14_pct": 2.55,
+    "annualized_volatility_20d_pct": 31.25,
+    "max_drawdown_60d_pct": -7.21,
+    "atr14_pct": 2.68,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 5.2,
-        "value": 20.39
+        "score": 21.4,
+        "value": 31.25
       },
       {
         "name": "60日最大回撤",
         "score": 4.0,
-        "value": -7.39
+        "value": -7.21
       },
       {
         "name": "ATR百分比",
-        "score": 18.5,
-        "value": 2.55
+        "score": 21.4,
+        "value": 2.68
       },
       {
         "name": "量价异常",
-        "score": 15.0,
-        "value": 0.97
+        "score": 32.9,
+        "value": 1.06
       },
       {
         "name": "行业波动",
-        "score": 2.3,
-        "value": 37.63
+        "score": 3.5,
+        "value": 38.04
       }
     ]
   },
@@ -128,48 +133,48 @@
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "rebound",
-    "ma5": 8.686,
-    "ma10": 8.769,
-    "ma20": 8.8445,
-    "ma60": 8.371666666666666,
-    "rsi14": 43.8,
-    "macd_dif": 0.04355526795439424,
-    "macd_dea": 0.11420898521487297,
-    "macd_hist": -0.14130743452095745,
-    "atr14_pct": 2.547604848879603,
-    "boll_position": 0.03552499662008863,
-    "return_5d_pct": -1.7281105990783474,
-    "return_20d_pct": -5.116796440489447,
-    "volume_ratio_5d": 0.97
+    "trend": "uptrend",
+    "ma5": 8.672,
+    "ma10": 8.723,
+    "ma20": 8.8245,
+    "ma60": 8.386333333333333,
+    "rsi14": 60.4,
+    "macd_dif": 0.04651668430413558,
+    "macd_dea": 0.08564468988568733,
+    "macd_hist": -0.07825601116310349,
+    "atr14_pct": 2.6787409635314336,
+    "boll_position": 0.8017047075027723,
+    "return_5d_pct": 2.9579067121729308,
+    "return_20d_pct": 1.3437849944009095,
+    "volume_ratio_5d": 1.06
   },
   "industry": {
     "name": "医药",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": 9.68,
-    "return_20d_pct": -2.41,
-    "return_60d_pct": -20.26,
-    "relative_strength_20d_pct": -1.55
+    "return_5d_pct": -1.04,
+    "return_20d_pct": -4.25,
+    "return_60d_pct": -21.46,
+    "relative_strength_20d_pct": 5.33
   },
   "similarity": {
     "method": "standardized_knn_v1",
-    "sample_size": 30,
+    "sample_size": 29,
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 66.7,
-      "average_return_pct": 1.06,
-      "median_return_pct": 1.39,
-      "best_return_pct": 6.9,
-      "worst_return_pct": -8.23
+      "up_probability_pct": 17.2,
+      "average_return_pct": -1.3,
+      "median_return_pct": -1.76,
+      "best_return_pct": 8.64,
+      "worst_return_pct": -7.69
     },
     "horizon_5d": {
-      "up_probability_pct": 50.0,
-      "average_return_pct": 0.82,
-      "median_return_pct": 0.0,
-      "best_return_pct": 16.35,
-      "worst_return_pct": -9.24
+      "up_probability_pct": 34.5,
+      "average_return_pct": -1.27,
+      "median_return_pct": -1.82,
+      "best_return_pct": 12.64,
+      "worst_return_pct": -13.16
     }
   },
   "fundamental": {
@@ -302,9 +307,9 @@
   "reasons": [
     {
       "type": "positive",
-      "title": "短期反弹中",
-      "detail": "价格站上20日均线，关注持续性。",
-      "contribution": 5.0
+      "title": "中短期趋势向上",
+      "detail": "收盘价位于20日和60日均线上方。",
+      "contribution": 8.0
     }
   ],
   "kline_file": "../kline/300015.json",

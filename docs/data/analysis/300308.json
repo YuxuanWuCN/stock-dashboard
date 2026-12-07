@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-03 17:41:15+08:00",
-  "trade_date": "2026-12-03",
+  "generated_at": "2026-12-07 17:41:52+08:00",
+  "trade_date": "2026-12-07",
   "code": "300308",
   "name": "中际旭创",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 60.1,
-    "risk": 73.0,
-    "technical": 91.0,
-    "industry": 60.1,
+    "risk_adjusted": 46.2,
+    "risk": 80.0,
+    "technical": 60.0,
+    "industry": 31.2,
     "leading": 50.0
   },
   "leading": {
@@ -46,7 +46,7 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-03 17:39:04"
+    "updated_at": "2026-12-07 17:39:39"
   },
   "nale_network": {
     "sector_name": "800G光模块",
@@ -74,14 +74,14 @@
   "risk": {
     "level": "high",
     "label": "高风险",
-    "annualized_volatility_20d_pct": 121.42,
+    "annualized_volatility_20d_pct": 123.78,
     "max_drawdown_60d_pct": -58.18,
-    "atr14_pct": 9.04,
+    "atr14_pct": 10.84,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 97.1,
-        "value": 121.42
+        "score": 97.7,
+        "value": 123.78
       },
       {
         "name": "60日最大回撤",
@@ -90,18 +90,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 94.8,
-        "value": 9.04
+        "score": 95.4,
+        "value": 10.84
       },
       {
         "name": "量价异常",
-        "score": 4.0,
-        "value": 0.99
+        "score": 69.4,
+        "value": 0.83
       },
       {
         "name": "行业波动",
-        "score": 2.3,
-        "value": 37.63
+        "score": 3.5,
+        "value": 38.04
       }
     ]
   },
@@ -121,29 +121,29 @@
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 504.37800000000004,
-    "ma10": 458.84700000000004,
-    "ma20": 454.1635,
-    "ma60": 649.9558333333334,
-    "rsi14": 47.1,
-    "macd_dif": -28.189800453952557,
-    "macd_dea": -47.95298657248024,
-    "macd_hist": 39.52637223705537,
-    "atr14_pct": 9.042015220449638,
-    "boll_position": 0.6568886908917109,
-    "return_5d_pct": 12.541261797387126,
-    "return_20d_pct": -1.8648774653882816,
-    "volume_ratio_5d": 0.99
+    "trend": "downtrend",
+    "ma5": 464.63,
+    "ma10": 462.767,
+    "ma20": 451.642,
+    "ma60": 637.0388333333334,
+    "rsi14": 38.3,
+    "macd_dif": -31.17458632873337,
+    "macd_dea": -41.51473856931104,
+    "macd_hist": 20.680304481155346,
+    "atr14_pct": 10.835151891406037,
+    "boll_position": 0.28460184714469816,
+    "return_5d_pct": -23.035006294744363,
+    "return_20d_pct": -9.386545140809233,
+    "volume_ratio_5d": 0.83
   },
   "industry": {
     "name": "800G光模块",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": 9.68,
-    "return_20d_pct": -2.41,
-    "return_60d_pct": -20.26,
-    "relative_strength_20d_pct": 1.7
+    "return_5d_pct": -1.04,
+    "return_20d_pct": -4.25,
+    "return_60d_pct": -21.46,
+    "relative_strength_20d_pct": -5.4
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -151,17 +151,17 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 30.0,
-      "average_return_pct": -3.25,
-      "median_return_pct": -4.76,
-      "best_return_pct": 23.78,
+      "up_probability_pct": 56.7,
+      "average_return_pct": 0.74,
+      "median_return_pct": 1.82,
+      "best_return_pct": 18.44,
       "worst_return_pct": -22.77
     },
     "horizon_5d": {
-      "up_probability_pct": 50.0,
-      "average_return_pct": -0.35,
-      "median_return_pct": 0.02,
-      "best_return_pct": 22.88,
+      "up_probability_pct": 53.3,
+      "average_return_pct": 1.44,
+      "median_return_pct": 1.68,
+      "best_return_pct": 20.93,
       "worst_return_pct": -19.75
     }
   },
@@ -289,6 +289,12 @@
   "reasons": [
     {
       "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    },
+    {
+      "type": "negative",
       "title": "近期回撤较大",
       "detail": "近60日最大回撤 58.2%，风险偏高。",
       "contribution": -7.0
@@ -302,7 +308,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 121.4%，波动偏高。",
+      "detail": "20日年化波动率 123.8%，波动偏高。",
       "contribution": -5.0
     }
   ],

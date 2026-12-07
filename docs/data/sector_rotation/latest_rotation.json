@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T17:51:15",
-  "trade_date": "2026-12-03",
-  "requested_trade_date": "2026-12-03",
+  "generated_at": "2026-12-07T17:51:44",
+  "trade_date": "2026-12-07",
+  "requested_trade_date": "2026-12-07",
   "sentiment_source": "price_breadth_proxy",
   "report_usable": false,
   "strategy_validated": false,
   "holding_sector": "gold",
   "portfolio_state": {
     "current_sector": "gold",
-    "holding_days": 35,
+    "holding_days": 36,
     "monthly_rotations": 0,
     "days_since_last_rotation": 10
   },
@@ -18,19 +18,19 @@
       "name": "新能源",
       "sector": "green",
       "sector_id": "green",
-      "sentiment_score": 0.5,
+      "sentiment_score": -0.5,
       "sentiment_trend": "stable",
       "volatility": 0.3742,
       "stock_count": 6,
       "confidence": 0.4065,
-      "last_updated": "2026-12-03 (as-of 2026-12-02)",
+      "last_updated": "2026-12-07 (as-of 2026-12-04)",
       "stock_sentiments": [
-        1.0,
+        -0.6,
+        -1.0,
+        -0.4,
+        -0.2,
         0.0,
-        0.6,
-        0.4,
-        0.8,
-        0.2
+        -0.8
       ]
     },
     "storage": {
@@ -42,7 +42,7 @@
       "volatility": 0.4303,
       "stock_count": 4,
       "confidence": 0.3204,
-      "last_updated": "2026-12-03 (as-of 2026-12-02)",
+      "last_updated": "2026-12-07 (as-of 2026-12-04)",
       "stock_sentiments": [
         1.0,
         0.0,
@@ -59,7 +59,7 @@
       "volatility": 0.3742,
       "stock_count": 6,
       "confidence": 0.4065,
-      "last_updated": "2026-12-03 (as-of 2026-12-02)",
+      "last_updated": "2026-12-07 (as-of 2026-12-04)",
       "stock_sentiments": [
         0.4667,
         -0.3333,
@@ -80,8 +80,8 @@
     "confidence": 0.4065,
     "is_fallback": false,
     "llm_rationale": null,
-    "execution_time_ms": 0.014,
-    "timestamp": "2026-12-03 00:00:00",
+    "execution_time_ms": 0.01,
+    "timestamp": "2026-12-07 00:00:00",
     "metrics": {
       "current_score": 0.1667,
       "current_trend": "stable"
@@ -94,12 +94,12 @@
   "audit": {
     "engine": "SectorRotationEngine",
     "engine_version": "1.0",
-    "decision_path_ms": 0.014,
+    "decision_path_ms": 0.01,
     "python": "3.12.12",
-    "git_commit": "e72b6e934a8efb99a8c014dc2db3843a5fd6d8d2",
+    "git_commit": "95bbfa97b645fe565a6c4511c5d8698805106730",
     "portfolio_state_used": {
       "current_sector": "gold",
-      "holding_days": 35,
+      "holding_days": 36,
       "monthly_rotations": 0,
       "days_since_last_rotation": 10
     },
@@ -113,7 +113,7 @@
     "sector_inputs": {
       "green": {
         "stock_count": 6,
-        "sentiment_score": 0.5,
+        "sentiment_score": -0.5,
         "sentiment_trend": "stable",
         "confidence": 0.4065
       },
@@ -135,5 +135,5 @@
   "notes": [
     "当日无可用新闻（离线/接口不可达/无夹具），情绪降级为价格宽度代理。"
   ],
-  "history_days_recorded": 36
+  "history_days_recorded": 37
 }

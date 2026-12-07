@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-03 17:41:15+08:00",
-  "trade_date": "2026-12-03",
+  "generated_at": "2026-12-07 17:41:52+08:00",
+  "trade_date": "2026-12-07",
   "code": "603259",
   "name": "药明康德",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 89.1,
-    "risk": 24.9,
-    "technical": 86.0,
-    "industry": 61.5,
+    "risk_adjusted": 80.3,
+    "risk": 28.5,
+    "technical": 85.0,
+    "industry": 57.0,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,20 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-03 17:38:03"
+    "updated_at": "2026-12-07 17:38:39"
   },
   "nale_network": {
     "sector_name": "医药",
-    "sector_breadth_pct": 33.3,
-    "tier_role": "neutral",
-    "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
+    "leader_stock": {
+      "code": "300015",
+      "name": "爱尔眼科",
+      "change_pct": 6.595995288574799,
+      "is_limit_up": false
+    },
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [
       {
@@ -60,13 +65,13 @@
       }
     ],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": null,
+    "leader_corr_with_stock": 0.16,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -76,14 +81,14 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 36.83,
+    "annualized_volatility_20d_pct": 31.53,
     "max_drawdown_60d_pct": -19.46,
-    "atr14_pct": 4.08,
+    "atr14_pct": 3.87,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 26.6,
-        "value": 36.83
+        "score": 22.0,
+        "value": 31.53
       },
       {
         "name": "60日最大回撤",
@@ -92,18 +97,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 36.4,
-        "value": 4.08
+        "score": 33.5,
+        "value": 3.87
       },
       {
         "name": "量价异常",
-        "score": 16.8,
-        "value": 0.96
+        "score": 69.9,
+        "value": 0.83
       },
       {
         "name": "行业波动",
-        "score": 2.3,
-        "value": 37.63
+        "score": 3.5,
+        "value": 38.04
       }
     ]
   },
@@ -118,51 +123,51 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "range",
-    "ma5": 152.116,
-    "ma10": 148.202,
-    "ma20": 147.6965,
-    "ma60": 151.5215,
-    "rsi14": 55.2,
-    "macd_dif": 0.6887680370200826,
-    "macd_dea": -0.3066837024302196,
-    "macd_hist": 1.9909034789006044,
-    "atr14_pct": 4.080375274959304,
-    "boll_position": 0.8217412734305092,
-    "return_5d_pct": 3.6054421768707545,
-    "return_20d_pct": -1.3984203029910658,
-    "volume_ratio_5d": 0.96
+    "ma5": 151.6,
+    "ma10": 149.95800000000003,
+    "ma20": 148.07750000000001,
+    "ma60": 151.4375,
+    "rsi14": 55.6,
+    "macd_dif": 1.076693115836548,
+    "macd_dea": 0.16348562992206617,
+    "macd_hist": 1.8264149718289637,
+    "atr14_pct": 3.8655769689060997,
+    "boll_position": 0.793736220757677,
+    "return_5d_pct": -0.6123778501628596,
+    "return_20d_pct": 1.510413201144467,
+    "volume_ratio_5d": 0.83
   },
   "industry": {
     "name": "医药",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": 9.68,
-    "return_20d_pct": -2.41,
-    "return_60d_pct": -20.26,
-    "relative_strength_20d_pct": 2.16
+    "return_5d_pct": -1.04,
+    "return_20d_pct": -4.25,
+    "return_60d_pct": -21.46,
+    "relative_strength_20d_pct": 5.5
   },
   "similarity": {
     "method": "standardized_knn_v1",
-    "sample_size": 29,
+    "sample_size": 30,
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 48.3,
-      "average_return_pct": 0.15,
-      "median_return_pct": -0.45,
+      "up_probability_pct": 40.0,
+      "average_return_pct": -0.34,
+      "median_return_pct": -1.73,
       "best_return_pct": 12.41,
       "worst_return_pct": -6.86
     },
     "horizon_5d": {
-      "up_probability_pct": 48.3,
-      "average_return_pct": 1.54,
-      "median_return_pct": -0.19,
+      "up_probability_pct": 46.7,
+      "average_return_pct": 0.83,
+      "median_return_pct": -0.49,
       "best_return_pct": 25.66,
       "worst_return_pct": -8.54
     }

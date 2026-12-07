@@ -1,339 +1,353 @@
 {
-  "analysis_date": "20261129_224103",
+  "analysis_date": "20261206_215637",
   "champion": {
-    "name": "defensive",
+    "name": "bluechip_top5",
     "stats": {
-      "cumulative_return": -0.29,
-      "avg_daily_return": -0.041,
-      "volatility": 0.473,
-      "win_rate": 57.1,
-      "max_drawdown": 1.08,
-      "sharpe": -0.088,
-      "score": 5.26,
+      "cumulative_return": 3.05,
+      "avg_daily_return": 0.436,
+      "volatility": 1.333,
+      "win_rate": 85.7,
+      "max_drawdown": 1.4,
+      "sharpe": 0.327,
+      "score": 10.92,
       "trading_days": 7
     },
     "analysis": {
       "core_holdings": [
         {
-          "code": "510050",
-          "name": "上证50ETF",
+          "code": "159985",
+          "name": "豆粕ETF",
           "appearances": 7,
-          "avg_return": 0.4
+          "avg_return": 0.6
         },
         {
-          "code": "518880",
-          "name": "黄金ETF",
-          "appearances": 7,
-          "avg_return": -0.63
+          "code": "159981",
+          "name": "能源化工ETF",
+          "appearances": 5,
+          "avg_return": 0.5
+        },
+        {
+          "code": "159329",
+          "name": "沙特ETF",
+          "appearances": 3,
+          "avg_return": 0.12
+        },
+        {
+          "code": "510050",
+          "name": "上证50ETF",
+          "appearances": 4,
+          "avg_return": 0.06
+        },
+        {
+          "code": "513100",
+          "name": "纳指ETF",
+          "appearances": 3,
+          "avg_return": -0.66
         }
       ],
-      "prediction_accuracy": 50.0,
+      "prediction_accuracy": 48.57142857142857,
       "llm_analysis": {
         "success_factors": [
-          "防御性资产配置：上证50ETF与黄金ETF组合兼具大盘蓝筹风险资产与黄金避险资产，具备分散单一市场波动的结构优势。",
-          "核心持仓贡献分化但上证50ETF提供正平均收益：510050出现7次，平均收益0.4%，是样本期内主要正贡献来源。",
-          "黄金ETF虽平均收益为-0.63%，但高频率持有可能承担对冲和分散作用，降低组合对单一权益资产的暴露。",
-          "预测准确率7/14=50%，未显示明显择时优势，策略获胜更可能来自资产配置与持仓选择，而非方向预测能力。",
-          "最近7日出现单日-0.99%回撤后随后录得+0.71%反弹，显示一定回撤修复能力，但样本仅7日，证据有限。"
+          "商品与能源类ETF的趋势暴露贡献主要收益：豆粕ETF出现7次、平均收益0.6，能源化工ETF出现5次、平均收益0.5，说明策略在高动量商品方向上有较强捕捉能力。",
+          "收益分布呈非对称特征：最近7天累计约+3.05%，其中单日+3.36%贡献显著，表明策略可能通过少数大盈利交易日覆盖多次小亏，而非依赖稳定高胜率。",
+          "持仓集中且偏向高弹性品种：豆粕、能源化工、沙特ETF和纳指ETF均具备较高波动或主题属性，能够在阶段性行情中放大收益。",
+          "宽基蓝筹仓位提供一定稳定性：上证50ETF出现4次、平均收益0.06，虽贡献有限，但有助于平滑组合波动。",
+          "策略具备一定低频轮动特征：核心持仓出现频率集中在3—7次，说明并非每日频繁交易，可能依赖阶段性趋势或事件驱动，降低了交易摩擦。"
         ],
         "holdings_characteristics": {
-          "industry": "大盘蓝筹宽基指数（金融、消费、工业等权重行业）与黄金贵金属",
-          "market_cap": "大盘为主；上证50ETF覆盖大盘蓝筹，黄金ETF对应商品资产，不受股票市值风格直接约束",
-          "volatility": "低至中等；上证50ETF波动相对偏低，黄金ETF波动中等，组合整体偏防御"
+          "industry": "以商品ETF、能源化工ETF、农产品ETF和跨境主题ETF为主，宽基蓝筹ETF占比相对较低；策略名称虽为bluechip_top5，但实际暴露更偏商品与主题轮动。",
+          "market_cap": "底层资产多为大盘宽基、商品期货或境外指数，并非小盘股风格；若按股票属性看，偏向大盘和宏观/商品资产。",
+          "volatility": "整体中高波动。豆粕、能源化工、沙特和纳指ETF波动较高，上证50ETF波动较低；组合收益弹性主要来自商品和跨境主题品种。"
         },
         "sustainability": {
           "score": 6.0,
-          "reasoning": "策略的防御性配置逻辑具备一定持续性，上证50ETF提供大盘蓝筹暴露，黄金ETF提供避险和分散化潜力。但当前证据较弱：预测准确率仅50%，接近随机；最近7日累计收益约-0.29%，且出现-0.99%的单日回撤；黄金ETF平均收益为负，可能形成拖累。样本期短、持仓集中，尚不能证明存在稳定alpha，因此可持续性评为中等偏下。",
+          "reasoning": "策略近期收益较好，但预测准确率仅48.6%，接近随机水平，说明优势并非来自稳定方向判断，而更可能来自商品趋势行情、非对称收益分布和少数大额盈利日。核心盈利品种豆粕ETF、能源化工ETF具有明显周期性和事件驱动特征，若商品趋势反转或波动率下降，收益可能快速回落。最近7天收益高度依赖单日+3.36%，可持续性中等偏弱，需要样本外验证和更严格的风险控制。",
           "risk_factors": [
-            "样本期仅7个交易日、14次预测，统计显著性不足，存在偶然性和过拟合风险。",
-            "预测准确率50%，未体现稳定择时或选股优势，收益可持续性依赖资产配置而非信号能力。",
-            "黄金ETF平均收益-0.63%，若黄金进入弱势周期，可能持续拖累组合表现。",
-            "单日-0.99%回撤说明防御属性有限，极端市场下仍可能发生较大波动。",
-            "核心持仓集中于两只ETF，行业与资产类别分散度仍有限。"
+            "预测准确率48.6%未体现显著统计优势，长期alpha稳定性不足。",
+            "收益集中度高，最近7天累计收益主要由单日+3.36%贡献，存在偶发性。",
+            "豆粕、能源化工等商品ETF受供需周期、政策和外盘价格影响大，趋势反转风险高。",
+            "纳指ETF平均收益-0.66，说明跨境主题持仓存在负贡献和汇率、溢价风险。",
+            "策略名称与核心持仓不完全一致，存在风格漂移或定位不清风险。",
+            "样本量较小，35次预测和7天收益不足以证明策略长期有效，存在过拟合可能。"
           ]
         },
         "improvement_directions": [
           {
-            "direction": "延长回测周期并扩大样本外验证",
-            "reason": "当前仅7日、14次预测，无法判断收益来自真实优势还是短期偶然。",
-            "expected_impact": "提高策略统计显著性，降低过拟合风险，为权重调整提供可靠依据。"
+            "direction": "增加趋势与波动率过滤条件",
+            "reason": "核心收益来自豆粕、能源化工等趋势品种，但商品反转时回撤风险大；通过均线、动量强度或波动率阈值过滤可减少无效交易。",
+            "expected_impact": "有望提高胜率或改善盈亏比，降低商品周期反转带来的回撤。"
           },
           {
-            "direction": "引入波动率目标或风险平价动态权重",
-            "reason": "固定或近似固定配置无法适应黄金与权益资产波动变化，黄金平均负收益显示静态持有存在拖累。",
-            "expected_impact": "降低组合最大回撤，提升风险调整后收益和防御稳定性。"
+            "direction": "对负贡献品种设置动态降权或淘汰机制",
+            "reason": "纳指ETF平均收益为-0.66，说明部分主题持仓未形成正贡献；应基于滚动收益和回撤动态调整权重。",
+            "expected_impact": "减少拖累项，提高组合整体收益稳定性和资金效率。"
           },
           {
-            "direction": "增加低相关防御资产或现金/债券ETF",
-            "reason": "当前仅两只核心ETF，分散度有限，极端行情下仍出现明显回撤。",
-            "expected_impact": "进一步平滑净值曲线，降低单一资产风险暴露。"
+            "direction": "强化仓位管理和止盈止损",
+            "reason": "收益高度依赖少数大盈利日，若没有纪律化止盈止损，单日大回撤可能侵蚀收益；最近7天已出现-1.4%的单日亏损。",
+            "expected_impact": "控制最大回撤，改善收益曲线平滑度，提升策略可持续性。"
           },
           {
-            "direction": "对黄金ETF设置趋势或贡献度过滤规则",
-            "reason": "黄金ETF出现频率高但平均收益为负，说明无条件持有可能效率不高。",
-            "expected_impact": "减少黄金弱势期拖累，保留其在避险环境中的对冲价值。"
+            "direction": "扩大样本外回测并做参数稳健性检验",
+            "reason": "当前预测准确率48.6%、样本仅35次，难以区分真实alpha与阶段性行情；需验证不同市场环境下的表现。",
+            "expected_impact": "降低过拟合风险，提高策略上线后的可信度和稳定性。"
           },
           {
-            "direction": "提升预测信号质量并加入交易成本评估",
-            "reason": "50%准确率接近随机，若频繁调仓可能被交易成本侵蚀。",
-            "expected_impact": "减少无效交易，提高净收益稳定性和策略可执行性。"
+            "direction": "明确策略定位并优化资产配置",
+            "reason": "策略名为bluechip_top5，但实际重仓商品和跨境ETF，存在风格漂移；应明确是蓝筹策略还是多资产轮动策略，并增加低相关资产分散。",
+            "expected_impact": "提升策略透明度和可解释性，降低单一商品周期依赖，改善风险调整后收益。"
           }
         ]
       }
     },
-    "cumulative_return": -0.29,
-    "sharpe_ratio": -0.088,
-    "win_rate": 0.571,
-    "max_drawdown": 1.08
+    "cumulative_return": 3.05,
+    "sharpe_ratio": 0.327,
+    "win_rate": 0.857,
+    "max_drawdown": 1.4
   },
   "all_strategies": {
     "aggressive": {
-      "cumulative_return": -0.67,
-      "avg_daily_return": -0.096,
-      "volatility": 1.942,
-      "win_rate": 28.6,
-      "max_drawdown": 4.22,
-      "sharpe": -0.049,
-      "score": 1.93,
+      "cumulative_return": -0.56,
+      "avg_daily_return": -0.08,
+      "volatility": 3.199,
+      "win_rate": 42.9,
+      "max_drawdown": 9.12,
+      "sharpe": -0.025,
+      "score": 2.99,
       "trading_days": 7
     },
     "robust": {
-      "cumulative_return": -0.27,
-      "avg_daily_return": -0.039,
-      "volatility": 0.345,
-      "win_rate": 14.3,
-      "max_drawdown": 1.01,
-      "sharpe": -0.112,
-      "score": 0.94,
+      "cumulative_return": -0.02,
+      "avg_daily_return": -0.003,
+      "volatility": 0.774,
+      "win_rate": 42.9,
+      "max_drawdown": 1.96,
+      "sharpe": -0.004,
+      "score": 4.07,
       "trading_days": 7
     },
     "bluechip": {
-      "cumulative_return": -0.33,
-      "avg_daily_return": -0.047,
-      "volatility": 0.426,
-      "win_rate": 28.6,
-      "max_drawdown": 1.01,
-      "sharpe": -0.111,
-      "score": 2.34,
+      "cumulative_return": 0.52,
+      "avg_daily_return": 0.074,
+      "volatility": 0.442,
+      "win_rate": 42.9,
+      "max_drawdown": 0.94,
+      "sharpe": 0.168,
+      "score": 4.84,
       "trading_days": 7
     },
     "defensive": {
-      "cumulative_return": -0.29,
-      "avg_daily_return": -0.041,
-      "volatility": 0.473,
+      "cumulative_return": 0.97,
+      "avg_daily_return": 0.139,
+      "volatility": 0.467,
       "win_rate": 57.1,
-      "max_drawdown": 1.08,
-      "sharpe": -0.088,
-      "score": 5.26,
+      "max_drawdown": 0.55,
+      "sharpe": 0.297,
+      "score": 6.83,
       "trading_days": 7
     },
     "global": {
-      "cumulative_return": -0.51,
-      "avg_daily_return": -0.073,
-      "volatility": 0.338,
-      "win_rate": 28.6,
-      "max_drawdown": 1.18,
-      "sharpe": -0.216,
-      "score": 2.0,
+      "cumulative_return": -0.03,
+      "avg_daily_return": -0.004,
+      "volatility": 0.782,
+      "win_rate": 42.9,
+      "max_drawdown": 1.88,
+      "sharpe": -0.005,
+      "score": 4.07,
       "trading_days": 7
     },
     "tech": {
-      "cumulative_return": 0.75,
-      "avg_daily_return": 0.107,
-      "volatility": 1.157,
+      "cumulative_return": -0.15,
+      "avg_daily_return": -0.021,
+      "volatility": 1.026,
       "win_rate": 28.6,
-      "max_drawdown": 2.24,
-      "sharpe": 0.093,
-      "score": 3.27,
+      "max_drawdown": 2.78,
+      "sharpe": -0.021,
+      "score": 2.45,
       "trading_days": 7
     },
     "aggressive_v1": {
-      "cumulative_return": 1.27,
-      "avg_daily_return": 0.181,
-      "volatility": 6.359,
+      "cumulative_return": 8.12,
+      "avg_daily_return": 1.16,
+      "volatility": 6.149,
       "win_rate": 42.9,
-      "max_drawdown": 12.95,
-      "sharpe": 0.029,
-      "score": 3.81,
+      "max_drawdown": 8.86,
+      "sharpe": 0.189,
+      "score": 8.65,
       "trading_days": 7
     },
     "aggressive_v2": {
-      "cumulative_return": 1.27,
-      "avg_daily_return": 0.181,
-      "volatility": 6.359,
+      "cumulative_return": 8.12,
+      "avg_daily_return": 1.16,
+      "volatility": 6.149,
       "win_rate": 42.9,
-      "max_drawdown": 12.95,
-      "sharpe": 0.029,
-      "score": 3.81,
+      "max_drawdown": 8.86,
+      "sharpe": 0.189,
+      "score": 8.65,
       "trading_days": 7
     },
     "aggressive_v3": {
-      "cumulative_return": 1.27,
-      "avg_daily_return": 0.181,
-      "volatility": 6.359,
+      "cumulative_return": 8.12,
+      "avg_daily_return": 1.16,
+      "volatility": 6.149,
       "win_rate": 42.9,
-      "max_drawdown": 12.95,
-      "sharpe": 0.029,
-      "score": 3.81,
+      "max_drawdown": 8.86,
+      "sharpe": 0.189,
+      "score": 8.65,
       "trading_days": 7
     },
     "bluechip_momentum": {
-      "cumulative_return": 0.87,
-      "avg_daily_return": 0.124,
-      "volatility": 1.193,
-      "win_rate": 42.9,
-      "max_drawdown": 2.04,
-      "sharpe": 0.104,
-      "score": 4.81,
+      "cumulative_return": 2.26,
+      "avg_daily_return": 0.323,
+      "volatility": 1.167,
+      "win_rate": 71.4,
+      "max_drawdown": 1.37,
+      "sharpe": 0.277,
+      "score": 8.92,
       "trading_days": 7
     },
     "bluechip_top5": {
-      "cumulative_return": 0.86,
-      "avg_daily_return": 0.123,
-      "volatility": 1.451,
-      "win_rate": 42.9,
-      "max_drawdown": 2.67,
-      "sharpe": 0.085,
-      "score": 4.7,
+      "cumulative_return": 3.05,
+      "avg_daily_return": 0.436,
+      "volatility": 1.333,
+      "win_rate": 85.7,
+      "max_drawdown": 1.4,
+      "sharpe": 0.327,
+      "score": 10.92,
       "trading_days": 7
     },
     "bluechip_v1": {
-      "cumulative_return": 0.1,
-      "avg_daily_return": 0.014,
-      "volatility": 1.234,
-      "win_rate": 42.9,
-      "max_drawdown": 2.81,
-      "sharpe": 0.012,
-      "score": 4.09,
+      "cumulative_return": 2.26,
+      "avg_daily_return": 0.323,
+      "volatility": 1.167,
+      "win_rate": 71.4,
+      "max_drawdown": 1.37,
+      "sharpe": 0.277,
+      "score": 8.92,
       "trading_days": 7
     },
     "bluechip_v2": {
-      "cumulative_return": 0.1,
-      "avg_daily_return": 0.014,
-      "volatility": 1.234,
-      "win_rate": 42.9,
-      "max_drawdown": 2.81,
-      "sharpe": 0.012,
-      "score": 4.09,
+      "cumulative_return": 2.26,
+      "avg_daily_return": 0.323,
+      "volatility": 1.167,
+      "win_rate": 71.4,
+      "max_drawdown": 1.37,
+      "sharpe": 0.277,
+      "score": 8.92,
       "trading_days": 7
     },
     "bluechip_v3": {
-      "cumulative_return": 0.1,
-      "avg_daily_return": 0.014,
-      "volatility": 1.234,
-      "win_rate": 42.9,
-      "max_drawdown": 2.81,
-      "sharpe": 0.012,
-      "score": 4.09,
+      "cumulative_return": 2.26,
+      "avg_daily_return": 0.323,
+      "volatility": 1.167,
+      "win_rate": 71.4,
+      "max_drawdown": 1.37,
+      "sharpe": 0.277,
+      "score": 8.92,
       "trading_days": 7
     },
     "bluechip_weighted": {
-      "cumulative_return": 0.87,
-      "avg_daily_return": 0.124,
-      "volatility": 1.193,
-      "win_rate": 42.9,
-      "max_drawdown": 2.04,
-      "sharpe": 0.104,
-      "score": 4.81,
+      "cumulative_return": 2.26,
+      "avg_daily_return": 0.323,
+      "volatility": 1.167,
+      "win_rate": 71.4,
+      "max_drawdown": 1.37,
+      "sharpe": 0.277,
+      "score": 8.92,
       "trading_days": 7
     },
     "defensive_momentum": {
-      "cumulative_return": 0.1,
-      "avg_daily_return": 0.014,
-      "volatility": 1.234,
-      "win_rate": 42.9,
-      "max_drawdown": 2.81,
-      "sharpe": 0.012,
-      "score": 4.09,
+      "cumulative_return": 2.26,
+      "avg_daily_return": 0.323,
+      "volatility": 1.167,
+      "win_rate": 71.4,
+      "max_drawdown": 1.37,
+      "sharpe": 0.277,
+      "score": 8.92,
       "trading_days": 7
     },
     "defensive_top5": {
-      "cumulative_return": -0.54,
-      "avg_daily_return": -0.077,
-      "volatility": 1.547,
-      "win_rate": 42.9,
-      "max_drawdown": 4.07,
-      "sharpe": -0.05,
-      "score": 3.46,
+      "cumulative_return": 3.05,
+      "avg_daily_return": 0.436,
+      "volatility": 1.333,
+      "win_rate": 85.7,
+      "max_drawdown": 1.4,
+      "sharpe": 0.327,
+      "score": 10.92,
       "trading_days": 7
     },
+    "defensive_v1": {
+      "cumulative_return": -0.19,
+      "avg_daily_return": -0.047,
+      "volatility": 0.26,
+      "win_rate": 50.0,
+      "max_drawdown": 0.47,
+      "sharpe": -0.182,
+      "score": 4.47,
+      "trading_days": 4
+    },
+    "defensive_v2": {
+      "cumulative_return": -0.19,
+      "avg_daily_return": -0.047,
+      "volatility": 0.26,
+      "win_rate": 50.0,
+      "max_drawdown": 0.47,
+      "sharpe": -0.182,
+      "score": 4.47,
+      "trading_days": 4
+    },
+    "defensive_v3": {
+      "cumulative_return": -0.19,
+      "avg_daily_return": -0.047,
+      "volatility": 0.26,
+      "win_rate": 50.0,
+      "max_drawdown": 0.47,
+      "sharpe": -0.182,
+      "score": 4.47,
+      "trading_days": 4
+    },
     "defensive_weighted": {
-      "cumulative_return": 0.1,
-      "avg_daily_return": 0.014,
-      "volatility": 1.234,
-      "win_rate": 42.9,
-      "max_drawdown": 2.81,
-      "sharpe": 0.012,
-      "score": 4.09,
+      "cumulative_return": 2.73,
+      "avg_daily_return": 0.39,
+      "volatility": 1.089,
+      "win_rate": 71.4,
+      "max_drawdown": 0.71,
+      "sharpe": 0.358,
+      "score": 9.43,
       "trading_days": 7
     },
     "global_v1": {
-      "cumulative_return": 0.1,
-      "avg_daily_return": 0.014,
-      "volatility": 1.234,
-      "win_rate": 42.9,
-      "max_drawdown": 2.81,
-      "sharpe": 0.012,
-      "score": 4.09,
+      "cumulative_return": 2.73,
+      "avg_daily_return": 0.39,
+      "volatility": 1.089,
+      "win_rate": 71.4,
+      "max_drawdown": 0.71,
+      "sharpe": 0.358,
+      "score": 9.43,
       "trading_days": 7
     },
     "global_v2": {
-      "cumulative_return": 0.1,
-      "avg_daily_return": 0.014,
-      "volatility": 1.234,
-      "win_rate": 42.9,
-      "max_drawdown": 2.81,
-      "sharpe": 0.012,
-      "score": 4.09,
+      "cumulative_return": 2.73,
+      "avg_daily_return": 0.39,
+      "volatility": 1.089,
+      "win_rate": 71.4,
+      "max_drawdown": 0.71,
+      "sharpe": 0.358,
+      "score": 9.43,
       "trading_days": 7
     },
     "global_v3": {
-      "cumulative_return": 0.1,
-      "avg_daily_return": 0.014,
-      "volatility": 1.234,
-      "win_rate": 42.9,
-      "max_drawdown": 2.81,
-      "sharpe": 0.012,
-      "score": 4.09,
+      "cumulative_return": 2.73,
+      "avg_daily_return": 0.39,
+      "volatility": 1.089,
+      "win_rate": 71.4,
+      "max_drawdown": 0.71,
+      "sharpe": 0.358,
+      "score": 9.43,
       "trading_days": 7
     }
   },
-  "variants": [
-    {
-      "name": "defensive_v1",
-      "display_name": "防御双资产波动率目标配置",
-      "description": "降低风险（控制回撤、提升夏普）",
-      "changes": {
-        "组合年化波动率目标": "8%（当组合预估20日年化波动>8%时，按比例缩放总仓位至最低60%）",
-        "510050与518880的权重规则": "以1/σ（20日年化波动倒数）分配，单资产权重上限65%、下限25%",
-        "调仓触发阈值": "权重偏离目标超过5个百分点才调仓（带宽再平衡）"
-      },
-      "llm_reasoning": "在保留双资产防御结构的前提下，预计最大回撤从1.08%压缩至0.7%以内，年化波动下降约2-3个百分点，风险调整后收益改善；样本期内若黄金弱势延续，其权重自动降至下限，减少拖累。"
-    },
-    {
-      "name": "defensive_v2",
-      "display_name": "黄金趋势过滤+现金缓冲防御增强",
-      "description": "提高稳定性（减少负贡献资产拖累，平滑净值）",
-      "changes": {
-        "黄金ETF(518880)持有条件": "仅在518880收盘价>20日均线且20日动量>0时持有；否则该部分切换至货币ETF(511990/511880)",
-        "现金/货币ETF战略底仓": "15%-25%（动态：波动率目标触发减仓时提升至35%）",
-        "仓位调整步长": "单次调仓不超过总仓位的25%，黄金部分清仓分2日完成"
-      },
-      "llm_reasoning": "预计消除黄金弱势期的大部分负贡献（样本内黄金平均收益-0.63%可改善至约0附近），组合日波动下降，最大回撤有望控制在0.6%-0.8%；代价是牛市环境中收益弹性略降。"
-    },
-    {
-      "name": "defensive_v3",
-      "display_name": "信号置信度加权+成本约束防御策略",
-      "description": "提高收益（在防御框架内提升有效暴露与净收益）",
-      "changes": {
-        "单标的仓位映射": "按信号强度分档：强信号100%、中信号70%、弱信号40%、无信号0%（乘以上证50基础权重）",
-        "最低信号阈值": "仅当预测得分绝对值>0.55分位阈值时建仓，否则维持现有仓位",
-        "交易成本假设与净收益门槛": "单边成本按0.03%计；若预期调仓收益改善<0.05%则不执行",
-        "止损/修复规则": "单日跌幅>0.7%时次日仓位降至60%，待净值回升至前高再恢复"
-      },
-      "llm_reasoning": "在保持防御配置优势的基础上，预计信号有效时的收益捕获率提升，无效交易减少30%以上；扣除成本后样本期累计收益有望由-0.29%转正至0%~+0.5%区间，夏普比率由-0.088改善至0以上，同时最大回撤不高于原策略。"
-    }
-  ],
-  "llm_analysis": "**成功因素：**防御性资产配置：上证50ETF与黄金ETF组合兼具大盘蓝筹风险资产与黄金避险资产，具备分散单一市场波动的结构优势。；核心持仓贡献分化但上证50ETF提供正平均收益：510050出现7次，平均收益0.4%，是样本期内主要正贡献来源。；黄金ETF虽平均收益为-0.63%，但高频率持有可能承担对冲和分散作用，降低组合对单一权益资产的暴露。；预测准确率7/14=50%，未显示明显择时优势，策略获胜更可能来自资产配置与持仓选择，而非方向预测能力。；最近7日出现单日-0.99%回撤后随后录得+0.71%反弹，显示一定回撤修复能力，但样本仅7日，证据有限。\n**可持续性（6.0/10）：**策略的防御性配置逻辑具备一定持续性，上证50ETF提供大盘蓝筹暴露，黄金ETF提供避险和分散化潜力。但当前证据较弱：预测准确率仅50%，接近随机；最近7日累计收益约-0.29%，且出现-0.99%的单日回撤；黄金ETF平均收益为负，可能形成拖累。样本期短、持仓集中，尚不能证明存在稳定alpha，因此可持续性评为中等偏下。\n**改进方向：**延长回测周期并扩大样本外验证（当前仅7日、14次预测，无法判断收益来自真实优势还是短期偶然。）；引入波动率目标或风险平价动态权重（固定或近似固定配置无法适应黄金与权益资产波动变化，黄金平均负收益显示静态持有存在拖累。）；增加低相关防御资产或现金/债券ETF（当前仅两只核心ETF，分散度有限，极端行情下仍出现明显回撤。）；对黄金ETF设置趋势或贡献度过滤规则（黄金ETF出现频率高但平均收益为负，说明无条件持有可能效率不高。）；提升预测信号质量并加入交易成本评估（50%准确率接近随机，若频繁调仓可能被交易成本侵蚀。）",
-  "source_file": "weekly_analysis_20261129_224103.json"
+  "variants": [],
+  "llm_analysis": "**成功因素：**商品与能源类ETF的趋势暴露贡献主要收益：豆粕ETF出现7次、平均收益0.6，能源化工ETF出现5次、平均收益0.5，说明策略在高动量商品方向上有较强捕捉能力。；收益分布呈非对称特征：最近7天累计约+3.05%，其中单日+3.36%贡献显著，表明策略可能通过少数大盈利交易日覆盖多次小亏，而非依赖稳定高胜率。；持仓集中且偏向高弹性品种：豆粕、能源化工、沙特ETF和纳指ETF均具备较高波动或主题属性，能够在阶段性行情中放大收益。；宽基蓝筹仓位提供一定稳定性：上证50ETF出现4次、平均收益0.06，虽贡献有限，但有助于平滑组合波动。；策略具备一定低频轮动特征：核心持仓出现频率集中在3—7次，说明并非每日频繁交易，可能依赖阶段性趋势或事件驱动，降低了交易摩擦。\n**可持续性（6.0/10）：**策略近期收益较好，但预测准确率仅48.6%，接近随机水平，说明优势并非来自稳定方向判断，而更可能来自商品趋势行情、非对称收益分布和少数大额盈利日。核心盈利品种豆粕ETF、能源化工ETF具有明显周期性和事件驱动特征，若商品趋势反转或波动率下降，收益可能快速回落。最近7天收益高度依赖单日+3.36%，可持续性中等偏弱，需要样本外验证和更严格的风险控制。\n**改进方向：**增加趋势与波动率过滤条件（核心收益来自豆粕、能源化工等趋势品种，但商品反转时回撤风险大；通过均线、动量强度或波动率阈值过滤可减少无效交易。）；对负贡献品种设置动态降权或淘汰机制（纳指ETF平均收益为-0.66，说明部分主题持仓未形成正贡献；应基于滚动收益和回撤动态调整权重。）；强化仓位管理和止盈止损（收益高度依赖少数大盈利日，若没有纪律化止盈止损，单日大回撤可能侵蚀收益；最近7天已出现-1.4%的单日亏损。）；扩大样本外回测并做参数稳健性检验（当前预测准确率48.6%、样本仅35次，难以区分真实alpha与阶段性行情；需验证不同市场环境下的表现。）；明确策略定位并优化资产配置（策略名为bluechip_top5，但实际重仓商品和跨境ETF，存在风格漂移；应明确是蓝筹策略还是多资产轮动策略，并增加低相关资产分散。）",
+  "source_file": "weekly_analysis_20261206_215637.json"
 }
