@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-07 17:41:52+08:00",
-  "trade_date": "2026-12-07",
+  "generated_at": "2026-12-08 19:10:49+08:00",
+  "trade_date": "2026-12-08",
   "code": "512010",
   "name": "医药ETF",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 63.3,
-    "risk": 12.0,
-    "technical": 78.0,
-    "industry": 54.0,
+    "risk_adjusted": 74.4,
+    "risk": 12.6,
+    "technical": 86.0,
+    "industry": 54.6,
     "leading": 50.0
   },
   "leading": {
@@ -42,41 +42,36 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-07 17:38:46"
+    "updated_at": "2026-12-08 19:08:56"
   },
   "nale_network": {
     "sector_name": "通用",
-    "sector_breadth_pct": 33.3,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 81.0,
+    "tier_role": "core_mid",
     "leader_stock": {
-      "code": "512690",
-      "name": "白酒ETF",
-      "change_pct": 4.3478260869565135,
+      "code": "512660",
+      "name": "军工ETF",
+      "change_pct": 4.255319148936175,
       "is_limit_up": false
     },
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [
       {
         "code": "159920",
         "name": "恒生ETF",
         "corr": 0.43
-      },
-      {
-        "code": "512690",
-        "name": "白酒ETF",
-        "corr": 0.4
       }
     ],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": 0.4,
+    "leader_corr_with_stock": 0.16,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -88,7 +83,7 @@
     "label": "低风险",
     "annualized_volatility_20d_pct": 26.58,
     "max_drawdown_60d_pct": -7.5,
-    "atr14_pct": 2.46,
+    "atr14_pct": 2.47,
     "factors": [
       {
         "name": "20日波动率",
@@ -97,23 +92,23 @@
       },
       {
         "name": "60日最大回撤",
-        "score": 4.6,
+        "score": 5.8,
         "value": -7.5
       },
       {
         "name": "ATR百分比",
-        "score": 16.2,
-        "value": 2.46
+        "score": 17.9,
+        "value": 2.47
       },
       {
         "name": "量价异常",
-        "score": 27.7,
-        "value": 0.95
+        "score": 24.9,
+        "value": 0.96
       },
       {
         "name": "行业波动",
-        "score": 3.5,
-        "value": 38.04
+        "score": 5.2,
+        "value": 38.47
       }
     ]
   },
@@ -128,34 +123,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "uptrend",
-    "ma5": 0.382,
-    "ma10": 0.382,
+    "ma5": 0.384,
+    "ma10": 0.384,
     "ma20": 0.381,
-    "ma60": 0.37883333333333336,
+    "ma60": 0.37899999999999995,
     "rsi14": 57.1,
-    "macd_dif": 0.0009938738358638566,
-    "macd_dea": 0.0004903699751531511,
-    "macd_hist": 0.001007007721421411,
-    "atr14_pct": 2.4621681860598708,
+    "macd_dif": 0.001527248607498366,
+    "macd_dea": 0.0006977457016221941,
+    "macd_hist": 0.0016590058117523438,
+    "atr14_pct": 2.46944921306292,
     "boll_position": 0.9178145108983785,
-    "return_5d_pct": 0.0,
+    "return_5d_pct": 2.6315789473684292,
     "return_20d_pct": 0.0,
-    "volume_ratio_5d": 0.95
+    "volume_ratio_5d": 0.96
   },
   "industry": {
     "name": "通用",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -1.04,
-    "return_20d_pct": -4.25,
-    "return_60d_pct": -21.46,
-    "relative_strength_20d_pct": 3.99
+    "return_5d_pct": -2.12,
+    "return_20d_pct": -4.21,
+    "return_60d_pct": -21.83,
+    "relative_strength_20d_pct": 4.21
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -163,17 +158,17 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 20.7,
-      "average_return_pct": -1.08,
-      "median_return_pct": 0.0,
-      "best_return_pct": 3.03,
+      "up_probability_pct": 17.2,
+      "average_return_pct": -1.26,
+      "median_return_pct": -2.56,
+      "best_return_pct": 5.26,
       "worst_return_pct": -5.41
     },
     "horizon_5d": {
-      "up_probability_pct": 17.2,
-      "average_return_pct": -1.05,
-      "median_return_pct": -2.56,
-      "best_return_pct": 6.06,
+      "up_probability_pct": 20.7,
+      "average_return_pct": -0.79,
+      "median_return_pct": 0.0,
+      "best_return_pct": 5.88,
       "worst_return_pct": -5.88
     }
   },

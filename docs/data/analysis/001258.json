@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-07 17:41:52+08:00",
-  "trade_date": "2026-12-07",
+  "generated_at": "2026-12-08 19:10:49+08:00",
+  "trade_date": "2026-12-08",
   "code": "001258",
   "name": "立新能源",
   "type": "stock",
@@ -18,8 +18,8 @@
   },
   "scores": {
     "risk_adjusted": 55.1,
-    "risk": 60.9,
-    "technical": 68.0,
+    "risk": 61.2,
+    "technical": 73.0,
     "industry": 27.0,
     "leading": 50.0
   },
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-07 17:38:08"
+    "updated_at": "2026-12-08 19:05:18"
   },
   "nale_network": {
     "sector_name": "电力",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,34 +70,34 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 74.52,
+    "annualized_volatility_20d_pct": 75.76,
     "max_drawdown_60d_pct": -39.28,
-    "atr14_pct": 6.41,
+    "atr14_pct": 6.0,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 68.8,
-        "value": 74.52
+        "score": 69.9,
+        "value": 75.76
       },
       {
         "name": "60日最大回撤",
-        "score": 69.4,
+        "score": 69.9,
         "value": -39.28
       },
       {
         "name": "ATR百分比",
-        "score": 64.7,
-        "value": 6.41
+        "score": 61.8,
+        "value": 6.0
       },
       {
         "name": "量价异常",
-        "score": 94.8,
-        "value": 0.52
+        "score": 96.5,
+        "value": 0.46
       },
       {
         "name": "行业波动",
-        "score": 3.5,
-        "value": 38.04
+        "score": 5.2,
+        "value": 38.47
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 8.142,
-    "ma10": 8.041,
-    "ma20": 8.4795,
-    "ma60": 9.416500000000001,
-    "rsi14": 40.8,
-    "macd_dif": -0.3083285457912446,
-    "macd_dea": -0.3234848730158682,
-    "macd_hist": 0.030312654449247245,
-    "atr14_pct": 6.414329974340586,
-    "boll_position": 0.26582417013169013,
-    "return_5d_pct": -6.100478468899517,
-    "return_20d_pct": -17.801047120418858,
-    "volume_ratio_5d": 0.52
+    "ma5": 8.12,
+    "ma10": 8.065,
+    "ma20": 8.4095,
+    "ma60": 9.348,
+    "rsi14": 44.4,
+    "macd_dif": -0.29333435561859744,
+    "macd_dea": -0.31745476953641405,
+    "macd_hist": 0.048240827835633215,
+    "atr14_pct": 6.000197544423953,
+    "boll_position": 0.3742187980402643,
+    "return_5d_pct": -1.3414634146341364,
+    "return_20d_pct": -14.752370916754487,
+    "volume_ratio_5d": 0.46
   },
   "industry": {
     "name": "电力",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -1.04,
-    "return_20d_pct": -4.25,
-    "return_60d_pct": -21.46,
-    "relative_strength_20d_pct": -13.81
+    "return_5d_pct": -2.12,
+    "return_20d_pct": -4.21,
+    "return_60d_pct": -21.83,
+    "relative_strength_20d_pct": -10.54
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,18 +147,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 53.3,
-      "average_return_pct": 1.74,
-      "median_return_pct": 0.82,
-      "best_return_pct": 30.68,
-      "worst_return_pct": -20.59
+      "up_probability_pct": 46.7,
+      "average_return_pct": 1.15,
+      "median_return_pct": -0.51,
+      "best_return_pct": 33.04,
+      "worst_return_pct": -20.0
     },
     "horizon_5d": {
-      "up_probability_pct": 53.3,
-      "average_return_pct": 1.49,
-      "median_return_pct": 0.49,
-      "best_return_pct": 52.82,
-      "worst_return_pct": -28.07
+      "up_probability_pct": 40.0,
+      "average_return_pct": 0.59,
+      "median_return_pct": -2.62,
+      "best_return_pct": 60.96,
+      "worst_return_pct": -21.41
     }
   },
   "fundamental": {
@@ -304,8 +304,14 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 74.5%，波动偏高。",
+      "detail": "20日年化波动率 75.8%，波动偏高。",
       "contribution": -5.0
+    },
+    {
+      "type": "warning",
+      "title": "成交缩量",
+      "detail": "近5日量能仅为前期0.46倍。",
+      "contribution": -3.0
     }
   ],
   "kline_file": "../kline/001258.json",

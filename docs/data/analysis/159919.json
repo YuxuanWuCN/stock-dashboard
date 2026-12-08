@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-07 17:41:52+08:00",
-  "trade_date": "2026-12-07",
+  "generated_at": "2026-12-08 19:10:49+08:00",
+  "trade_date": "2026-12-08",
   "code": "159919",
   "name": "沪深300ETF易方达",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 66.1,
-    "risk": 16.9,
-    "technical": 73.0,
-    "industry": 49.1,
+    "risk_adjusted": 71.6,
+    "risk": 17.7,
+    "technical": 83.0,
+    "industry": 51.1,
     "leading": 50.0
   },
   "leading": {
@@ -42,20 +42,20 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-07 17:38:41"
+    "updated_at": "2026-12-08 19:08:51"
   },
   "nale_network": {
     "sector_name": "通用",
-    "sector_breadth_pct": 33.3,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 81.0,
+    "tier_role": "core_mid",
     "leader_stock": {
-      "code": "512690",
-      "name": "白酒ETF",
-      "change_pct": 4.3478260869565135,
+      "code": "512660",
+      "name": "军工ETF",
+      "change_pct": 4.255319148936175,
       "is_limit_up": false
     },
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [
       {
@@ -76,7 +76,7 @@
       {
         "code": "510050",
         "name": "上证50ETF",
-        "corr": 0.83
+        "corr": 0.84
       },
       {
         "code": "515030",
@@ -85,13 +85,13 @@
       }
     ],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": 0.17,
+    "leader_corr_with_stock": 0.82,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -101,34 +101,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 20.35,
+    "annualized_volatility_20d_pct": 20.51,
     "max_drawdown_60d_pct": -14.46,
-    "atr14_pct": 1.66,
+    "atr14_pct": 1.63,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 3.5,
-        "value": 20.35
+        "score": 4.0,
+        "value": 20.51
       },
       {
         "name": "60日最大回撤",
-        "score": 17.9,
+        "score": 19.7,
         "value": -14.46
       },
       {
         "name": "ATR百分比",
-        "score": 5.2,
-        "value": 1.66
+        "score": 4.6,
+        "value": 1.63
       },
       {
         "name": "量价异常",
-        "score": 97.7,
-        "value": 0.28
+        "score": 98.3,
+        "value": 0.27
       },
       {
         "name": "行业波动",
-        "score": 3.5,
-        "value": 38.04
+        "score": 5.2,
+        "value": 38.47
       }
     ]
   },
@@ -143,34 +143,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "downtrend",
-    "ma5": 4.295999999999999,
-    "ma10": 4.268,
-    "ma20": 4.261,
-    "ma60": 4.448166666666666,
-    "rsi14": 43.3,
-    "macd_dif": -0.024652748009669878,
-    "macd_dea": -0.03915672452266035,
-    "macd_hist": 0.029007953025980943,
-    "atr14_pct": 1.6608021691258719,
-    "boll_position": 0.41992893944558857,
-    "return_5d_pct": -2.9748283752860427,
-    "return_20d_pct": -1.6241299303944134,
-    "volume_ratio_5d": 0.28
+    "trend": "range",
+    "ma5": 4.281999999999999,
+    "ma10": 4.273999999999999,
+    "ma20": 4.2585,
+    "ma60": 4.438666666666666,
+    "rsi14": 46.8,
+    "macd_dif": -0.023115467563292746,
+    "macd_dea": -0.03594847313078683,
+    "macd_hist": 0.025666011134988162,
+    "atr14_pct": 1.6317065165978275,
+    "boll_position": 0.5447759025647404,
+    "return_5d_pct": -1.6129032258064613,
+    "return_20d_pct": -1.1574074074074292,
+    "volume_ratio_5d": 0.27
   },
   "industry": {
     "name": "通用",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -1.04,
-    "return_20d_pct": -4.25,
-    "return_60d_pct": -21.46,
-    "relative_strength_20d_pct": 2.36
+    "return_5d_pct": -2.12,
+    "return_20d_pct": -4.21,
+    "return_60d_pct": -21.83,
+    "relative_strength_20d_pct": 3.05
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -178,32 +178,26 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 30.0,
-      "average_return_pct": -0.36,
-      "median_return_pct": -0.66,
+      "up_probability_pct": 23.3,
+      "average_return_pct": -0.77,
+      "median_return_pct": -1.1,
       "best_return_pct": 4.83,
       "worst_return_pct": -4.94
     },
     "horizon_5d": {
-      "up_probability_pct": 40.0,
-      "average_return_pct": -0.48,
-      "median_return_pct": -0.52,
+      "up_probability_pct": 33.3,
+      "average_return_pct": -0.86,
+      "median_return_pct": -1.1,
       "best_return_pct": 4.11,
-      "worst_return_pct": -4.59
+      "worst_return_pct": -3.94
     }
   },
   "fundamental": null,
   "reasons": [
     {
-      "type": "negative",
-      "title": "趋势偏弱",
-      "detail": "价格低于主要均线，短期承压。",
-      "contribution": -8.0
-    },
-    {
       "type": "warning",
       "title": "成交缩量",
-      "detail": "近5日量能仅为前期0.28倍。",
+      "detail": "近5日量能仅为前期0.27倍。",
       "contribution": -3.0
     }
   ],

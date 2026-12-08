@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-07 17:41:52+08:00",
-  "trade_date": "2026-12-07",
+  "generated_at": "2026-12-08 19:10:49+08:00",
+  "trade_date": "2026-12-08",
   "code": "301699",
   "name": "洛轴股份",
   "type": "stock",
@@ -17,9 +17,9 @@
     "window_end": null
   },
   "scores": {
-    "risk_adjusted": 40.5,
-    "risk": 72.8,
-    "technical": 58.0,
+    "risk_adjusted": 41.8,
+    "risk": 73.2,
+    "technical": 63.0,
     "industry": 27.0,
     "leading": 50.0
   },
@@ -42,25 +42,30 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-07 17:41:31"
+    "updated_at": "2026-12-08 19:10:29"
   },
   "nale_network": {
     "sector_name": "热点龙头",
-    "sector_breadth_pct": 10.3,
-    "tier_role": "neutral",
-    "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "sector_breadth_pct": 94.9,
+    "tier_role": "core_mid",
+    "leader_stock": {
+      "code": "688328",
+      "name": "深科达",
+      "change_pct": 7.93722992949739,
+      "is_limit_up": false
+    },
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": null,
+    "leader_corr_with_stock": 0.01,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,14 +75,14 @@
   "risk": {
     "level": "high",
     "label": "高风险",
-    "annualized_volatility_20d_pct": 74.05,
+    "annualized_volatility_20d_pct": 74.97,
     "max_drawdown_60d_pct": null,
-    "atr14_pct": 7.96,
+    "atr14_pct": 7.42,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 67.6,
-        "value": 74.05
+        "score": 68.8,
+        "value": 74.97
       },
       {
         "name": "60日最大回撤",
@@ -86,18 +91,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 82.1,
-        "value": 7.96
+        "score": 81.5,
+        "value": 7.42
       },
       {
         "name": "量价异常",
-        "score": 87.3,
-        "value": 0.71
+        "score": 89.6,
+        "value": 0.67
       },
       {
         "name": "行业波动",
         "score": 98.8,
-        "value": 74.05
+        "value": 74.97
       }
     ]
   },
@@ -112,38 +117,38 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "range",
-    "ma5": 27.674,
-    "ma10": 27.663999999999998,
-    "ma20": 28.708999999999996,
+    "ma5": 27.401999999999997,
+    "ma10": 27.508,
+    "ma20": 28.3945,
     "ma60": null,
-    "rsi14": 40.2,
-    "macd_dif": -0.9835471037703734,
-    "macd_dea": -0.8734659244435684,
-    "macd_hist": -0.2201623586536099,
-    "atr14_pct": 7.961932660381723,
-    "boll_position": 0.16769474566059603,
-    "return_5d_pct": -13.335561497326209,
-    "return_20d_pct": -19.621822690638556,
-    "volume_ratio_5d": 0.71
+    "rsi14": 44.4,
+    "macd_dif": -0.9721723189936817,
+    "macd_dea": -0.8932072033535912,
+    "macd_hist": -0.15793023128018113,
+    "atr14_pct": 7.424067036274863,
+    "boll_position": 0.32806613181158595,
+    "return_5d_pct": -4.770256050508603,
+    "return_20d_pct": -18.809808612440193,
+    "volume_ratio_5d": 0.67
   },
   "industry": {
     "name": "热点龙头",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -1.04,
-    "return_20d_pct": -4.25,
+    "return_5d_pct": -2.12,
+    "return_20d_pct": -4.21,
     "return_60d_pct": null,
-    "relative_strength_20d_pct": -15.63
+    "relative_strength_20d_pct": -14.6
   },
   "similarity": {
     "method": "standardized_knn_v1",
-    "sample_size": 3,
+    "sample_size": 4,
     "minimum_sample_size": 15,
     "confidence": "low",
     "horizon_3d": {
@@ -286,7 +291,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 74.0%，波动偏高。",
+      "detail": "20日年化波动率 75.0%，波动偏高。",
       "contribution": -5.0
     }
   ],

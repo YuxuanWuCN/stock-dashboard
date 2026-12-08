@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-07 17:41:52+08:00",
-  "trade_date": "2026-12-07",
+  "generated_at": "2026-12-08 19:10:49+08:00",
+  "trade_date": "2026-12-08",
   "code": "588000",
   "name": "科创50ETF",
   "type": "etf",
@@ -17,9 +17,9 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 59.6,
-    "risk": 47.8,
-    "technical": 90.0,
+    "risk_adjusted": 56.4,
+    "risk": 48.3,
+    "technical": 85.0,
     "industry": 57.0,
     "leading": 50.0
   },
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-07 17:40:25"
+    "updated_at": "2026-12-08 19:09:21"
   },
   "nale_network": {
     "sector_name": "硬科技宽基",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 18.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 18,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.29,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,14 +70,14 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 75.49,
+    "annualized_volatility_20d_pct": 76.3,
     "max_drawdown_60d_pct": -30.68,
-    "atr14_pct": 4.87,
+    "atr14_pct": 4.81,
     "factors": [
       {
         "name": "20日波动率",
         "score": 71.1,
-        "value": 75.49
+        "value": 76.3
       },
       {
         "name": "60日最大回撤",
@@ -87,17 +87,17 @@
       {
         "name": "ATR百分比",
         "score": 44.5,
-        "value": 4.87
+        "value": 4.81
       },
       {
         "name": "量价异常",
-        "score": 39.3,
-        "value": 0.92
+        "score": 41.6,
+        "value": 0.89
       },
       {
         "name": "行业波动",
-        "score": 3.5,
-        "value": 38.04
+        "score": 5.2,
+        "value": 38.47
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 18.0,
     "peak_horizon_days": 18,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.29,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "range",
     "ma5": 1.446,
-    "ma10": 1.3980000000000001,
-    "ma20": 1.363,
-    "ma60": 1.4633333333333334,
-    "rsi14": 51.0,
-    "macd_dif": 0.012349997964084647,
-    "macd_dea": -0.006425360453891537,
-    "macd_hist": 0.03755071683595237,
-    "atr14_pct": 4.872071435890579,
-    "boll_position": 0.6192085537583367,
-    "return_5d_pct": -6.666666666666677,
-    "return_20d_pct": 5.263157894736836,
-    "volume_ratio_5d": 0.92
+    "ma10": 1.411,
+    "ma20": 1.3685,
+    "ma60": 1.4589999999999999,
+    "rsi14": 55.2,
+    "macd_dif": 0.015329627193837236,
+    "macd_dea": -0.002074362924345783,
+    "macd_hist": 0.03480798023636604,
+    "atr14_pct": 4.811413799665446,
+    "boll_position": 0.7558343294608814,
+    "return_5d_pct": 0.0,
+    "return_20d_pct": 8.208955223880587,
+    "volume_ratio_5d": 0.89
   },
   "industry": {
     "name": "硬科技宽基",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -1.04,
-    "return_20d_pct": -4.25,
-    "return_60d_pct": -21.46,
-    "relative_strength_20d_pct": 9.25
+    "return_5d_pct": -2.12,
+    "return_20d_pct": -4.21,
+    "return_60d_pct": -21.83,
+    "relative_strength_20d_pct": 12.42
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,18 +147,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 36.7,
-      "average_return_pct": 0.07,
-      "median_return_pct": -1.3,
-      "best_return_pct": 20.0,
+      "up_probability_pct": 30.0,
+      "average_return_pct": -1.24,
+      "median_return_pct": -2.17,
+      "best_return_pct": 10.83,
       "worst_return_pct": -12.57
     },
     "horizon_5d": {
-      "up_probability_pct": 36.7,
-      "average_return_pct": -0.96,
-      "median_return_pct": -2.65,
-      "best_return_pct": 18.4,
-      "worst_return_pct": -14.14
+      "up_probability_pct": 40.0,
+      "average_return_pct": -1.78,
+      "median_return_pct": -2.99,
+      "best_return_pct": 11.59,
+      "worst_return_pct": -16.31
     }
   },
   "fundamental": null,
@@ -178,7 +178,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 75.5%，波动偏高。",
+      "detail": "20日年化波动率 76.3%，波动偏高。",
       "contribution": -5.0
     }
   ],

@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-07 17:41:52+08:00",
-  "trade_date": "2026-12-07",
+  "generated_at": "2026-12-08 19:10:49+08:00",
+  "trade_date": "2026-12-08",
   "code": "512690",
   "name": "白酒ETF",
   "type": "etf",
@@ -17,8 +17,8 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 69.6,
-    "risk": 18.4,
+    "risk_adjusted": 76.6,
+    "risk": 19.9,
     "technical": 100.0,
     "industry": 57.0,
     "leading": 50.0
@@ -42,36 +42,30 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-07 17:38:45"
+    "updated_at": "2026-12-08 19:08:56"
   },
   "nale_network": {
     "sector_name": "通用",
-    "sector_breadth_pct": 33.3,
-    "tier_role": "leader",
+    "sector_breadth_pct": 81.0,
+    "tier_role": "core_mid",
     "leader_stock": {
-      "code": "512690",
-      "name": "白酒ETF",
-      "change_pct": 4.3478260869565135,
+      "code": "512660",
+      "name": "军工ETF",
+      "change_pct": 4.255319148936175,
       "is_limit_up": false
     },
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
-    "co_movement_peers": [
-      {
-        "code": "512010",
-        "name": "医药ETF",
-        "corr": 0.4
-      }
-    ],
+    "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": null,
+    "leader_corr_with_stock": 0.03,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -81,14 +75,14 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 30.39,
+    "annualized_volatility_20d_pct": 31.53,
     "max_drawdown_60d_pct": -6.98,
-    "atr14_pct": 2.13,
+    "atr14_pct": 2.17,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 19.1,
-        "value": 30.39
+        "score": 21.4,
+        "value": 31.53
       },
       {
         "name": "60日最大回撤",
@@ -97,18 +91,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 11.0,
-        "value": 2.13
+        "score": 13.3,
+        "value": 2.17
       },
       {
         "name": "量价异常",
-        "score": 94.2,
-        "value": 1.44
+        "score": 94.8,
+        "value": 1.52
       },
       {
         "name": "行业波动",
-        "score": 3.5,
-        "value": 38.04
+        "score": 5.2,
+        "value": 38.47
       }
     ]
   },
@@ -123,34 +117,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "uptrend",
-    "ma5": 0.45600000000000007,
-    "ma10": 0.445,
-    "ma20": 0.4415,
-    "ma60": 0.4275,
-    "rsi14": 76.9,
-    "macd_dif": 0.00774663060520836,
-    "macd_dea": 0.00445229660325063,
-    "macd_hist": 0.006588668003915461,
-    "atr14_pct": 2.131136641971734,
-    "boll_position": 1.278771641785323,
-    "return_5d_pct": 9.090909090909083,
-    "return_20d_pct": 6.666666666666665,
-    "volume_ratio_5d": 1.44
+    "ma5": 0.462,
+    "ma10": 0.449,
+    "ma20": 0.4425,
+    "ma60": 0.42816666666666664,
+    "rsi14": 67.6,
+    "macd_dif": 0.00884954153546208,
+    "macd_dea": 0.00533174558969292,
+    "macd_hist": 0.00703559189153832,
+    "atr14_pct": 2.172992803328818,
+    "boll_position": 1.0004137361071712,
+    "return_5d_pct": 6.818181818181812,
+    "return_20d_pct": 4.444444444444429,
+    "volume_ratio_5d": 1.52
   },
   "industry": {
     "name": "通用",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -1.04,
-    "return_20d_pct": -4.25,
-    "return_60d_pct": -21.46,
-    "relative_strength_20d_pct": 10.65
+    "return_5d_pct": -2.12,
+    "return_20d_pct": -4.21,
+    "return_60d_pct": -21.83,
+    "relative_strength_20d_pct": 8.66
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -158,18 +152,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 6.7,
-      "average_return_pct": -1.96,
-      "median_return_pct": -2.2,
-      "best_return_pct": 2.38,
+      "up_probability_pct": 13.3,
+      "average_return_pct": -1.63,
+      "median_return_pct": -2.08,
+      "best_return_pct": 5.0,
       "worst_return_pct": -6.98
     },
     "horizon_5d": {
-      "up_probability_pct": 26.7,
-      "average_return_pct": -1.41,
-      "median_return_pct": -2.2,
+      "up_probability_pct": 30.0,
+      "average_return_pct": -1.1,
+      "median_return_pct": -2.09,
       "best_return_pct": 7.14,
-      "worst_return_pct": -6.98
+      "worst_return_pct": -8.7
     }
   },
   "fundamental": null,
@@ -181,10 +175,10 @@
       "contribution": 8.0
     },
     {
-      "type": "warning",
-      "title": "RSI偏高",
-      "detail": "RSI14=76.9，短期超买。",
-      "contribution": -5.0
+      "type": "positive",
+      "title": "成交活跃",
+      "detail": "近5日量能为前期1.52倍。",
+      "contribution": 5.0
     }
   ],
   "kline_file": "../kline/512690.json",

@@ -1,12 +1,12 @@
 {
   "schema_version": "2.0",
-  "report_date": "2026-03-31",
-  "score": 43.3,
+  "report_date": "2026-09-30",
+  "score": 46.6,
   "dimensions": {
-    "asset_quality": 50.0,
-    "liability_safety": 63.0,
-    "profit_quality": 33.0,
-    "cash_health": 21.4
+    "asset_quality": 45.0,
+    "liability_safety": 53.0,
+    "profit_quality": 73.0,
+    "cash_health": 8.0
   },
   "weights": {
     "asset_quality": 0.3,
@@ -15,42 +15,42 @@
     "cash_health": 0.2
   },
   "metrics": {
-    "total_assets": 35184690300.93,
-    "total_assets_yoy": 13.4756145235,
-    "inventory": 7333333640.98,
-    "prepayment": 3440304166.61,
-    "receivable": 3832687010.15,
-    "inventory_prepay_ratio": 0.30620243394057195,
-    "receivable_revenue": 1.9003839917826213,
+    "total_assets": 40687771489.95,
+    "total_assets_yoy": 22.6211561142,
+    "inventory": 8921376106.51,
+    "prepayment": 5884659566.16,
+    "receivable": 6026224818.71,
+    "inventory_prepay_ratio": 0.36389399395656596,
+    "receivable_revenue": 0.8059300015016847,
     "goodwill_equity": null,
-    "debt_ratio": 0.22799326203072948,
-    "short_debt_ratio": 0.434343225364765,
-    "roe": 0.029241320377302888,
-    "gross_margin": 22.231645185818312,
-    "deduct_ratio": 0.8687065365842548,
-    "netprofit_yoy": 22.9022554201,
-    "ocf_np_ratio": 0.09841110387224632,
-    "financing_debt": -0.11583454847860432,
-    "retained_profit_equity": 0.2636181648172884
+    "debt_ratio": 0.249732752003383,
+    "short_debt_ratio": 0.4922960796632732,
+    "roe": 0.10772729942819932,
+    "gross_margin": 22.824616744035527,
+    "deduct_ratio": 0.9078636976237157,
+    "netprofit_yoy": 22.3277692979,
+    "ocf_np_ratio": -0.8581670845337295,
+    "financing_debt": 0.2030637782270163,
+    "retained_profit_equity": 0.3029831052347574
   },
   "reasons": {
     "asset_quality": [
       {
         "type": "positive",
         "title": "资产稳步扩张",
-        "detail": "总资产同比 +13.5%，处于健康扩张区间。",
+        "detail": "总资产同比 +22.6%，处于健康扩张区间。",
         "contribution": 10.0
       },
       {
-        "type": "positive",
-        "title": "存货结构健康",
-        "detail": "存货+预付占总资产 30.6%，风险可控。",
-        "contribution": 5.0
+        "type": "warning",
+        "title": "周期数据不足",
+        "detail": "存货+预付占总资产 36.4%；未取得真实行业周期数据，不将其计为利好。",
+        "contribution": 0.0
       },
       {
         "type": "negative",
         "title": "应收占比偏高",
-        "detail": "应收账款/营收 190.0%，现金回收存在时滞。",
+        "detail": "应收账款/营收 80.6%，现金回收存在时滞。",
         "contribution": -15.0
       }
     ],
@@ -58,58 +58,70 @@
       {
         "type": "positive",
         "title": "杠杆适中",
-        "detail": "资产负债率 22.8%，财务结构稳健。",
+        "detail": "资产负债率 25.0%，财务结构稳健。",
         "contribution": 10.0
       },
       {
         "type": "positive",
         "title": "债务期限合理",
-        "detail": "短期有息负债占总负债 43.4%，期限结构良好。",
+        "detail": "短期有息负债占总负债 49.2%，期限结构良好。",
         "contribution": 3.0
+      },
+      {
+        "type": "negative",
+        "title": "杠杆上升",
+        "detail": "资产负债率同比上升 5.8pp，杠杆快速累积。",
+        "contribution": -10.0
       }
     ],
     "profit_quality": [
       {
-        "type": "negative",
-        "title": "ROE 偏低",
-        "detail": "净资产收益率 2.9%，盈利能力弱。",
-        "contribution": -30.0
+        "type": "positive",
+        "title": "ROE 良好",
+        "detail": "净资产收益率 10.8%，盈利水平正常。",
+        "contribution": 5.0
       },
       {
         "type": "positive",
         "title": "利润高增",
-        "detail": "净利润同比 +22.9%，盈利动能强。",
+        "detail": "净利润同比 +22.3%，盈利动能强。",
         "contribution": 10.0
       },
       {
         "type": "positive",
         "title": "利润含金量高",
-        "detail": "扣非净利润占归母净利润 86.9%，主业盈利扎实。",
+        "detail": "扣非净利润占归母净利润 90.8%，主业盈利扎实。",
         "contribution": 3.0
+      },
+      {
+        "type": "positive",
+        "title": "利润留存形成资本垫",
+        "detail": "未分配利润/归母权益 30.3%，内生资本积累较充分。",
+        "contribution": 5.0
       }
     ],
     "cash_health": [
       {
-        "type": "warning",
-        "title": "现金流偏弱",
-        "detail": "经营现金流/净利润 0.10，利润兑现能力一般。",
-        "contribution": -31.6
+        "type": "negative",
+        "title": "经营现金流为负",
+        "detail": "经营现金流/净利润 -0.86，账面利润缺乏现金支撑，警惕应收与存货占款。",
+        "contribution": -45.0
       },
       {
         "type": "positive",
         "title": "融资依赖度低",
-        "detail": "筹资现金流占总负债 -11.6%，扩张主要靠内生。",
+        "detail": "筹资现金流占总负债 20.3%，扩张主要靠内生。",
         "contribution": 3.0
       }
     ]
   },
   "dual_view": {
-    "positive_view": "总资产同比 +13.5%，规模扩张有力；净利润同比 +22.9%",
-    "negative_view": "经营现金流/净利润 0.10，利润兑现存疑；应收账款/营收 190.0%，现金回收存在时滞",
+    "positive_view": "总资产同比 +22.6%，规模扩张有力；净利润同比 +22.3%",
+    "negative_view": "存货+预付占总资产 36.4%，缺少行业周期数据，不能判断备货是否受益；经营现金流/净利润 -0.86，利润兑现存疑；应收账款/营收 80.6%，现金回收存在时滞",
     "cycle_phase": "unknown",
     "industry_return_60d_pct": null,
     "cycle_observation_days": 0,
     "cycle_note": "（未取得足够的真实行业周期数据，高库存不计为利好）"
   },
-  "cached_at": "2026-08-09 22:20:42"
+  "cached_at": "2026-12-08T19:06:58.170397"
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-07 17:41:52+08:00",
-  "trade_date": "2026-12-07",
+  "generated_at": "2026-12-08 19:10:49+08:00",
+  "trade_date": "2026-12-08",
   "code": "002007",
   "name": "华兰生物",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 60.4,
-    "risk": 12.5,
+    "risk_adjusted": 59.0,
+    "risk": 15.0,
     "technical": 60.0,
-    "industry": 34.8,
+    "industry": 37.4,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-07 17:40:24"
+    "updated_at": "2026-12-08 19:09:19"
   },
   "nale_network": {
     "sector_name": "血制品/流感疫苗",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,34 +70,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 20.56,
+    "annualized_volatility_20d_pct": 21.24,
     "max_drawdown_60d_pct": -15.89,
-    "atr14_pct": 2.24,
+    "atr14_pct": 2.19,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 4.6,
-        "value": 20.56
+        "score": 5.2,
+        "value": 21.24
       },
       {
         "name": "60日最大回撤",
-        "score": 25.4,
+        "score": 26.6,
         "value": -15.89
       },
       {
         "name": "ATR百分比",
         "score": 13.9,
-        "value": 2.24
+        "value": 2.19
       },
       {
         "name": "量价异常",
-        "score": 14.5,
-        "value": 1.02
+        "score": 31.8,
+        "value": 0.93
       },
       {
         "name": "行业波动",
-        "score": 3.5,
-        "value": 38.04
+        "score": 5.2,
+        "value": 38.47
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 11.196000000000002,
-    "ma10": 11.254,
-    "ma20": 11.474,
-    "ma60": 12.283999999999999,
-    "rsi14": 34.0,
-    "macd_dif": -0.28836947221467746,
-    "macd_dea": -0.288651621081522,
-    "macd_hist": 0.0005642977336890453,
-    "atr14_pct": 2.2423296885182165,
-    "boll_position": 0.11487688904841092,
-    "return_5d_pct": -3.2370953630796118,
-    "return_20d_pct": -7.602339181286554,
-    "volume_ratio_5d": 1.02
+    "ma5": 11.166,
+    "ma10": 11.253,
+    "ma20": 11.435,
+    "ma60": 12.256333333333334,
+    "rsi14": 38.5,
+    "macd_dif": -0.2773840998591037,
+    "macd_dea": -0.2863981168370383,
+    "macd_hist": 0.01802803395586916,
+    "atr14_pct": 2.19202197507436,
+    "boll_position": 0.254872500542037,
+    "return_5d_pct": -1.3227513227513255,
+    "return_20d_pct": -6.516290726817053,
+    "volume_ratio_5d": 0.93
   },
   "industry": {
     "name": "血制品/流感疫苗",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -1.04,
-    "return_20d_pct": -4.25,
-    "return_60d_pct": -21.46,
-    "relative_strength_20d_pct": -3.61
+    "return_5d_pct": -2.12,
+    "return_20d_pct": -4.21,
+    "return_60d_pct": -21.83,
+    "relative_strength_20d_pct": -2.31
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,18 +147,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 40.0,
-      "average_return_pct": -0.11,
-      "median_return_pct": -0.22,
-      "best_return_pct": 5.75,
+      "up_probability_pct": 50.0,
+      "average_return_pct": -0.29,
+      "median_return_pct": 0.04,
+      "best_return_pct": 4.24,
       "worst_return_pct": -7.0
     },
     "horizon_5d": {
-      "up_probability_pct": 43.3,
-      "average_return_pct": -0.29,
-      "median_return_pct": -0.74,
+      "up_probability_pct": 36.7,
+      "average_return_pct": -0.87,
+      "median_return_pct": -1.83,
       "best_return_pct": 8.29,
-      "worst_return_pct": -4.52
+      "worst_return_pct": -5.7
     }
   },
   "fundamental": {
