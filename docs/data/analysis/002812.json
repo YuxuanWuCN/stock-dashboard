@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-08 19:10:49+08:00",
-  "trade_date": "2026-12-08",
+  "generated_at": "2026-12-09 17:44:42+08:00",
+  "trade_date": "2026-12-09",
   "code": "002812",
   "name": "恩捷股份",
   "type": "stock",
@@ -17,8 +17,8 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 52.9,
-    "risk": 54.0,
+    "risk_adjusted": 49.5,
+    "risk": 40.4,
     "technical": 50.0,
     "industry": 27.0,
     "leading": 50.0
@@ -44,15 +44,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-08 19:09:11"
+    "updated_at": "2026-12-09 17:42:31"
   },
   "nale_network": {
     "sector_name": "锂电隔膜",
-    "sector_breadth_pct": 100.0,
-    "tier_role": "core_mid",
+    "sector_breadth_pct": 0.0,
+    "tier_role": "neutral",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.3,
-    "spillover_prob_5d_pct": 2.0,
+    "spillover_return_5d_pct": 0.0,
+    "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -62,7 +62,7 @@
       "physical_lag_tau_days": 35.0,
       "physical_lag_sigma_days": 8.0,
       "peak_horizon_days": 35,
-      "peak_spillover_return_pct": 0.26,
+      "peak_spillover_return_pct": 0.0,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -74,7 +74,7 @@
     "label": "中等风险",
     "annualized_volatility_20d_pct": 46.34,
     "max_drawdown_60d_pct": -26.3,
-    "atr14_pct": 4.96,
+    "atr14_pct": 4.92,
     "factors": [
       {
         "name": "20日波动率",
@@ -83,23 +83,23 @@
       },
       {
         "name": "60日最大回撤",
-        "score": 48.0,
+        "score": 47.4,
         "value": -26.3
       },
       {
         "name": "ATR百分比",
         "score": 48.0,
-        "value": 4.96
+        "value": 4.92
       },
       {
         "name": "量价异常",
-        "score": 65.3,
-        "value": 0.85
+        "score": 71.1,
+        "value": 0.79
       },
       {
         "name": "行业波动",
-        "score": 97.1,
-        "value": 38.47
+        "score": 4.0,
+        "value": 38.09
       }
     ]
   },
@@ -114,25 +114,25 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 35.0,
     "peak_horizon_days": 35,
-    "peak_spillover_return_pct": 0.26,
+    "peak_spillover_return_pct": 0.0,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 41.528,
-    "ma10": 41.231,
-    "ma20": 43.057,
-    "ma60": 45.81283333333333,
-    "rsi14": 39.6,
-    "macd_dif": -1.558728975645245,
-    "macd_dea": -1.506617982238202,
-    "macd_hist": -0.1042219868140859,
-    "atr14_pct": 4.96154398267857,
-    "boll_position": 0.29536075318687166,
-    "return_5d_pct": -4.429937048263,
-    "return_20d_pct": -17.92150580696835,
-    "volume_ratio_5d": 0.85
+    "ma5": 41.064,
+    "ma10": 41.321000000000005,
+    "ma20": 42.617000000000004,
+    "ma60": 45.690333333333335,
+    "rsi14": 37.6,
+    "macd_dif": -1.583610131593538,
+    "macd_dea": -1.5220164098710236,
+    "macd_hist": -0.12318744344502885,
+    "atr14_pct": 4.921880773926556,
+    "boll_position": 0.23116157928611653,
+    "return_5d_pct": -5.4472880957971315,
+    "return_20d_pct": -17.933564295903803,
+    "volume_ratio_5d": 0.79
   },
   "industry": {
     "name": "锂电隔膜",
@@ -141,7 +141,7 @@
     "return_5d_pct": -2.12,
     "return_20d_pct": -4.21,
     "return_60d_pct": -21.83,
-    "relative_strength_20d_pct": -13.71
+    "relative_strength_20d_pct": -12.48
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -149,18 +149,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 50.0,
-      "average_return_pct": -0.24,
-      "median_return_pct": -0.05,
-      "best_return_pct": 13.95,
+      "up_probability_pct": 46.7,
+      "average_return_pct": -0.23,
+      "median_return_pct": -0.54,
+      "best_return_pct": 11.97,
       "worst_return_pct": -13.95
     },
     "horizon_5d": {
-      "up_probability_pct": 53.3,
-      "average_return_pct": 0.85,
-      "median_return_pct": 1.03,
-      "best_return_pct": 19.3,
-      "worst_return_pct": -10.65
+      "up_probability_pct": 46.7,
+      "average_return_pct": -0.34,
+      "median_return_pct": -0.68,
+      "best_return_pct": 18.34,
+      "worst_return_pct": -19.15
     }
   },
   "fundamental": {

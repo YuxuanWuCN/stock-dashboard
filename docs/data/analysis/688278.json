@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-08 19:10:49+08:00",
-  "trade_date": "2026-12-08",
+  "generated_at": "2026-12-09 17:44:42+08:00",
+  "trade_date": "2026-12-09",
   "code": "688278",
   "name": "厦钨新能",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 50.1,
-    "risk": 31.3,
-    "technical": 73.0,
-    "industry": 42.0,
+    "risk_adjusted": 59.8,
+    "risk": 28.4,
+    "technical": 91.0,
+    "industry": 50.6,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-08 19:09:20"
+    "updated_at": "2026-12-09 17:43:11"
   },
   "nale_network": {
     "sector_name": "正极材料",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,34 +70,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 35.89,
-    "max_drawdown_60d_pct": -29.49,
-    "atr14_pct": 4.11,
+    "annualized_volatility_20d_pct": 35.72,
+    "max_drawdown_60d_pct": -27.92,
+    "atr14_pct": 4.0,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 27.7,
-        "value": 35.89
+        "score": 27.2,
+        "value": 35.72
       },
       {
         "name": "60日最大回撤",
-        "score": 50.3,
-        "value": -29.49
+        "score": 48.6,
+        "value": -27.92
       },
       {
         "name": "ATR百分比",
-        "score": 35.3,
-        "value": 4.11
+        "score": 34.7,
+        "value": 4.0
       },
       {
         "name": "量价异常",
-        "score": 26.0,
-        "value": 0.95
+        "score": 5.2,
+        "value": 0.99
       },
       {
         "name": "行业波动",
-        "score": 5.2,
-        "value": 38.47
+        "score": 4.0,
+        "value": 38.09
       }
     ]
   },
@@ -112,25 +112,25 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "downtrend",
-    "ma5": 42.192,
-    "ma10": 42.045,
-    "ma20": 42.243,
-    "ma60": 46.36900000000001,
-    "rsi14": 44.9,
-    "macd_dif": -0.8382618593229907,
-    "macd_dea": -1.1174543066222082,
-    "macd_hist": 0.5583848945984351,
-    "atr14_pct": 4.110436695006432,
-    "boll_position": 0.46921667077952534,
-    "return_5d_pct": -2.500578837693912,
-    "return_20d_pct": -4.5557570262919285,
-    "volume_ratio_5d": 0.95
+    "trend": "range",
+    "ma5": 42.20399999999999,
+    "ma10": 42.279,
+    "ma20": 42.187,
+    "ma60": 46.132,
+    "rsi14": 46.2,
+    "macd_dif": -0.7670263083193944,
+    "macd_dea": -1.0473687040895925,
+    "macd_hist": 0.5606847915403961,
+    "atr14_pct": 3.998139887746021,
+    "boll_position": 0.546311218151011,
+    "return_5d_pct": 0.14177693761814325,
+    "return_20d_pct": -2.5747126436781564,
+    "volume_ratio_5d": 0.99
   },
   "industry": {
     "name": "正极材料",
@@ -139,7 +139,7 @@
     "return_5d_pct": -2.12,
     "return_20d_pct": -4.21,
     "return_60d_pct": -21.83,
-    "relative_strength_20d_pct": -0.34
+    "relative_strength_20d_pct": 2.88
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,16 +147,16 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 30.0,
-      "average_return_pct": -1.54,
-      "median_return_pct": -2.22,
-      "best_return_pct": 5.24,
-      "worst_return_pct": -5.69
+      "up_probability_pct": 16.7,
+      "average_return_pct": -2.36,
+      "median_return_pct": -3.12,
+      "best_return_pct": 5.92,
+      "worst_return_pct": -6.68
     },
     "horizon_5d": {
-      "up_probability_pct": 30.0,
-      "average_return_pct": -2.24,
-      "median_return_pct": -1.83,
+      "up_probability_pct": 26.7,
+      "average_return_pct": -2.11,
+      "median_return_pct": -2.48,
       "best_return_pct": 8.12,
       "worst_return_pct": -12.21
     }
@@ -291,20 +291,14 @@
   "reasons": [
     {
       "type": "negative",
-      "title": "趋势偏弱",
-      "detail": "价格低于主要均线，短期承压。",
-      "contribution": -8.0
-    },
-    {
-      "type": "negative",
       "title": "近期回撤较大",
-      "detail": "近60日最大回撤 29.5%，风险偏高。",
+      "detail": "近60日最大回撤 27.9%，风险偏高。",
       "contribution": -7.0
     },
     {
       "type": "negative",
       "title": "回撤风险",
-      "detail": "近60日最大回撤 29.5%，风险扣分。",
+      "detail": "近60日最大回撤 27.9%，风险扣分。",
       "contribution": -7.0
     }
   ],

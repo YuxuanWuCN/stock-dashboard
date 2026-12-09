@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-08 19:10:49+08:00",
-  "trade_date": "2026-12-08",
+  "generated_at": "2026-12-09 17:44:42+08:00",
+  "trade_date": "2026-12-09",
   "code": "600030",
   "name": "中信证券",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 72.2,
-    "risk": 15.3,
-    "technical": 83.0,
-    "industry": 52.5,
+    "risk_adjusted": 70.7,
+    "risk": 14.7,
+    "technical": 80.0,
+    "industry": 57.0,
     "leading": 50.0
   },
   "leading": {
@@ -42,11 +42,11 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-08 19:05:18"
+    "updated_at": "2026-12-09 17:38:14"
   },
   "nale_network": {
     "sector_name": "券商",
-    "sector_breadth_pct": 60.0,
+    "sector_breadth_pct": 20.0,
     "tier_role": "neutral",
     "leader_stock": null,
     "spillover_return_5d_pct": 0.0,
@@ -91,14 +91,14 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 24.24,
+    "annualized_volatility_20d_pct": 24.0,
     "max_drawdown_60d_pct": -11.96,
-    "atr14_pct": 1.82,
+    "atr14_pct": 1.74,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 11.0,
-        "value": 24.24
+        "score": 10.4,
+        "value": 24.0
       },
       {
         "name": "60日最大回撤",
@@ -107,18 +107,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 7.5,
-        "value": 1.82
+        "score": 6.9,
+        "value": 1.74
       },
       {
         "name": "量价异常",
-        "score": 69.4,
-        "value": 0.83
+        "score": 68.8,
+        "value": 0.8
       },
       {
         "name": "行业波动",
-        "score": 5.2,
-        "value": 38.47
+        "score": 4.0,
+        "value": 38.09
       }
     ]
   },
@@ -138,20 +138,20 @@
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 25.456,
-    "ma10": 25.519,
-    "ma20": 25.345999999999997,
-    "ma60": 25.773666666666664,
-    "rsi14": 47.8,
-    "macd_dif": -0.02161789609430187,
-    "macd_dea": -0.04429547743736879,
-    "macd_hist": 0.045355162686133835,
-    "atr14_pct": 1.8171471253746747,
-    "boll_position": 0.5024847960787967,
-    "return_5d_pct": -2.19907407407407,
-    "return_20d_pct": -0.7050528789659172,
-    "volume_ratio_5d": 0.83
+    "trend": "downtrend",
+    "ma5": 25.376,
+    "ma10": 25.569,
+    "ma20": 25.347,
+    "ma60": 25.73966666666667,
+    "rsi14": 47.1,
+    "macd_dif": -0.03293956049508395,
+    "macd_dea": -0.0420242938527652,
+    "macd_hist": 0.0181694667153625,
+    "atr14_pct": 1.7415043337785854,
+    "boll_position": 0.4707934557993649,
+    "return_5d_pct": -1.5564202334630295,
+    "return_20d_pct": 0.07911392405062223,
+    "volume_ratio_5d": 0.8
   },
   "industry": {
     "name": "券商",
@@ -160,7 +160,7 @@
     "return_5d_pct": -2.12,
     "return_20d_pct": -4.21,
     "return_60d_pct": -21.83,
-    "relative_strength_20d_pct": 3.51
+    "relative_strength_20d_pct": 5.54
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -168,22 +168,29 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 33.3,
-      "average_return_pct": -0.65,
-      "median_return_pct": -1.46,
+      "up_probability_pct": 36.7,
+      "average_return_pct": -0.55,
+      "median_return_pct": -1.74,
       "best_return_pct": 8.59,
       "worst_return_pct": -6.57
     },
     "horizon_5d": {
-      "up_probability_pct": 23.3,
-      "average_return_pct": -0.78,
-      "median_return_pct": -1.1,
+      "up_probability_pct": 20.0,
+      "average_return_pct": -0.84,
+      "median_return_pct": -1.21,
       "best_return_pct": 9.1,
       "worst_return_pct": -5.85
     }
   },
   "fundamental": null,
-  "reasons": [],
+  "reasons": [
+    {
+      "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    }
+  ],
   "kline_file": "../kline/600030.json",
   "disclaimer": "基于历史日线的统计分析，仅用于学习和研究，不构成投资建议或收益保证。"
 }

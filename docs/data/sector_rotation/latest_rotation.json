@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T19:14:34",
-  "trade_date": "2026-12-08",
-  "requested_trade_date": "2026-12-08",
-  "sentiment_source": "llm_news_replay",
-  "report_usable": true,
+  "generated_at": "2026-12-09T17:54:41",
+  "trade_date": "2026-12-09",
+  "requested_trade_date": "2026-12-09",
+  "sentiment_source": "price_breadth_proxy",
+  "report_usable": false,
   "strategy_validated": false,
   "holding_sector": "gold",
   "portfolio_state": {
     "current_sector": "gold",
-    "holding_days": 37,
+    "holding_days": 38,
     "monthly_rotations": 0,
     "days_since_last_rotation": 10
   },
@@ -18,58 +18,55 @@
       "name": "新能源",
       "sector": "green",
       "sector_id": "green",
-      "sentiment_score": 0.0217,
+      "sentiment_score": -0.5,
       "sentiment_trend": "stable",
-      "volatility": 0.0944,
+      "volatility": 0.3742,
       "stock_count": 6,
-      "confidence": 0.7622,
-      "last_updated": "2026-12-08 (as-of 2026-12-07)",
+      "confidence": 0.4065,
+      "last_updated": "2026-12-09 (as-of 2026-12-08)",
       "stock_sentiments": [
-        0.0444,
-        0.1,
-        0.1,
-        -0.0214,
-        -0.1437,
-        0.0727
+        -0.6,
+        -1.0,
+        -0.2,
+        -0.4,
+        0.0,
+        -0.8
       ]
     },
     "storage": {
       "name": "存储芯片",
       "sector": "storage",
       "sector_id": "storage",
-      "sentiment_score": 0.0947,
+      "sentiment_score": -0.25,
       "sentiment_trend": "stable",
-      "volatility": 0.1928,
-      "stock_count": 6,
-      "confidence": 0.7229,
-      "last_updated": "2026-12-08 (as-of 2026-12-07)",
+      "volatility": 0.4303,
+      "stock_count": 4,
+      "confidence": 0.3204,
+      "last_updated": "2026-12-09 (as-of 2026-12-08)",
       "stock_sentiments": [
-        0.1667,
-        0.29,
-        -0.0,
-        0.2833,
-        -0.2,
-        -0.0125
+        -0.0833,
+        -0.75,
+        0.25,
+        -0.4167
       ]
     },
     "gold": {
       "name": "黄金避险",
       "sector": "gold",
       "sector_id": "gold",
-      "sentiment_score": 0.2546,
+      "sentiment_score": 0.1667,
       "sentiment_trend": "stable",
-      "volatility": 0.1319,
-      "stock_count": 7,
-      "confidence": 0.7472,
-      "last_updated": "2026-12-08 (as-of 2026-12-07)",
+      "volatility": 0.3742,
+      "stock_count": 6,
+      "confidence": 0.4065,
+      "last_updated": "2026-12-09 (as-of 2026-12-08)",
       "stock_sentiments": [
-        0.1971,
-        0.1,
-        0.5,
-        0.3143,
-        0.2875,
-        0.3,
-        0.15
+        0.4667,
+        -0.3333,
+        0.2667,
+        -0.1333,
+        0.0667,
+        0.6667
       ]
     }
   },
@@ -79,61 +76,64 @@
     "target_sector": null,
     "from_sector": "gold",
     "to_sector": null,
-    "reason": "Current sector 'gold' is healthy (score=0.2546, trend='stable')",
-    "confidence": 0.7472,
+    "reason": "Current sector 'gold' is healthy (score=0.1667, trend='stable')",
+    "confidence": 0.4065,
     "is_fallback": false,
     "llm_rationale": null,
-    "execution_time_ms": 0.008,
-    "timestamp": "2026-12-08 00:00:00",
+    "execution_time_ms": 0.007,
+    "timestamp": "2026-12-09 00:00:00",
     "metrics": {
-      "current_score": 0.2546,
+      "current_score": 0.1667,
       "current_trend": "stable"
     },
     "llm_validation": null
   },
-  "reason": "Current sector 'gold' is healthy (score=0.2546, trend='stable')",
-  "confidence": 0.7472,
+  "reason": "Current sector 'gold' is healthy (score=0.1667, trend='stable')",
+  "confidence": 0.4065,
   "llm_validation": null,
   "audit": {
     "engine": "SectorRotationEngine",
     "engine_version": "1.0",
-    "decision_path_ms": 0.008,
+    "decision_path_ms": 0.007,
     "python": "3.12.12",
-    "git_commit": "84aa19666ea306db08fed88d9e14e8a58c083974",
+    "git_commit": "1b644ec595d01ce7f8761b74b0f37dd93aabd368",
     "portfolio_state_used": {
       "current_sector": "gold",
-      "holding_days": 37,
+      "holding_days": 38,
       "monthly_rotations": 0,
       "days_since_last_rotation": 10
     },
     "provider": {
-      "provider": "llm",
-      "sentiment_source": "llm_news_replay",
-      "report_usable": true,
-      "lookback_days": 7
+      "provider": "proxy",
+      "sentiment_source": "price_breadth_proxy",
+      "report_usable": false,
+      "return_window": 20,
+      "breadth_window": 5
     },
     "sector_inputs": {
       "green": {
         "stock_count": 6,
-        "sentiment_score": 0.0217,
+        "sentiment_score": -0.5,
         "sentiment_trend": "stable",
-        "confidence": 0.7622
+        "confidence": 0.4065
       },
       "storage": {
-        "stock_count": 6,
-        "sentiment_score": 0.0947,
+        "stock_count": 4,
+        "sentiment_score": -0.25,
         "sentiment_trend": "stable",
-        "confidence": 0.7229
+        "confidence": 0.3204
       },
       "gold": {
-        "stock_count": 7,
-        "sentiment_score": 0.2546,
+        "stock_count": 6,
+        "sentiment_score": 0.1667,
         "sentiment_trend": "stable",
-        "confidence": 0.7472
+        "confidence": 0.4065
       }
     },
     "advisor_audit": null
   },
-  "notes": [],
-  "history_days_recorded": 38
+  "notes": [
+    "当日无可用新闻（离线/接口不可达/无夹具），情绪降级为价格宽度代理。"
+  ],
+  "history_days_recorded": 39
 }

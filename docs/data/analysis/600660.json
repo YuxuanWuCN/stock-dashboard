@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-08 19:10:49+08:00",
-  "trade_date": "2026-12-08",
+  "generated_at": "2026-12-09 17:44:42+08:00",
+  "trade_date": "2026-12-09",
   "code": "600660",
   "name": "福耀玻璃",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 76.8,
-    "risk": 12.4,
-    "technical": 58.0,
-    "industry": 42.0,
+    "risk_adjusted": 74.3,
+    "risk": 9.9,
+    "technical": 66.0,
+    "industry": 52.7,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-08 19:09:14"
+    "updated_at": "2026-12-09 17:43:04"
   },
   "nale_network": {
     "sector_name": "汽车玻璃",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -72,11 +72,11 @@
     "label": "低风险",
     "annualized_volatility_20d_pct": 19.11,
     "max_drawdown_60d_pct": -7.77,
-    "atr14_pct": 2.61,
+    "atr14_pct": 2.58,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 2.9,
+        "score": 4.0,
         "value": 19.11
       },
       {
@@ -87,17 +87,17 @@
       {
         "name": "ATR百分比",
         "score": 20.8,
-        "value": 2.61
+        "value": 2.58
       },
       {
         "name": "量价异常",
-        "score": 50.3,
-        "value": 1.13
+        "score": 23.7,
+        "value": 1.08
       },
       {
         "name": "行业波动",
-        "score": 5.2,
-        "value": 38.47
+        "score": 4.0,
+        "value": 38.09
       }
     ]
   },
@@ -112,25 +112,25 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 54.426,
-    "ma10": 54.788,
-    "ma20": 55.939,
-    "ma60": 54.47533333333333,
-    "rsi14": 43.6,
-    "macd_dif": -0.19853766871322165,
-    "macd_dea": 0.09251637363558696,
-    "macd_hist": -0.5821080846976172,
-    "atr14_pct": 2.605798091541539,
-    "boll_position": 0.17448949103532188,
-    "return_5d_pct": -1.9188993482983419,
-    "return_20d_pct": -4.021257750221441,
-    "volume_ratio_5d": 1.13
+    "trend": "rebound",
+    "ma5": 54.512,
+    "ma10": 54.68000000000001,
+    "ma20": 55.8865,
+    "ma60": 54.50083333333334,
+    "rsi14": 46.9,
+    "macd_dif": -0.21302482779308463,
+    "macd_dea": 0.031408132775448294,
+    "macd_hist": -0.48886592113706584,
+    "atr14_pct": 2.575565198219263,
+    "boll_position": 0.2846521314321777,
+    "return_5d_pct": 0.7923346231804018,
+    "return_20d_pct": -1.883408071748871,
+    "volume_ratio_5d": 1.08
   },
   "industry": {
     "name": "汽车玻璃",
@@ -139,7 +139,7 @@
     "return_5d_pct": -2.12,
     "return_20d_pct": -4.21,
     "return_60d_pct": -21.83,
-    "relative_strength_20d_pct": 0.19
+    "relative_strength_20d_pct": 3.57
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,18 +147,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 56.7,
-      "average_return_pct": 0.32,
-      "median_return_pct": 0.32,
+      "up_probability_pct": 50.0,
+      "average_return_pct": -0.05,
+      "median_return_pct": 0.19,
       "best_return_pct": 8.33,
       "worst_return_pct": -6.39
     },
     "horizon_5d": {
-      "up_probability_pct": 60.0,
-      "average_return_pct": 0.59,
-      "median_return_pct": 1.16,
+      "up_probability_pct": 43.3,
+      "average_return_pct": -0.32,
+      "median_return_pct": -0.4,
       "best_return_pct": 6.21,
-      "worst_return_pct": -4.81
+      "worst_return_pct": -6.66
     }
   },
   "fundamental": {
@@ -282,7 +282,14 @@
     },
     "cached_at": "2026-08-21 10:16:26"
   },
-  "reasons": [],
+  "reasons": [
+    {
+      "type": "positive",
+      "title": "短期反弹中",
+      "detail": "价格站上20日均线，关注持续性。",
+      "contribution": 5.0
+    }
+  ],
   "kline_file": "../kline/600660.json",
   "disclaimer": "基于历史日线的统计分析，仅用于学习和研究，不构成投资建议或收益保证。"
 }

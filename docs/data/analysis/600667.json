@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-08 19:10:49+08:00",
-  "trade_date": "2026-12-08",
+  "generated_at": "2026-12-09 17:44:42+08:00",
+  "trade_date": "2026-12-09",
   "code": "600667",
   "name": "太极实业",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 59.8,
-    "risk": 62.2,
-    "technical": 83.0,
-    "industry": 42.0,
+    "risk_adjusted": 57.9,
+    "risk": 60.0,
+    "technical": 73.0,
+    "industry": 32.3,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-08 19:09:58"
+    "updated_at": "2026-12-09 17:43:50"
   },
   "nale_network": {
     "sector_name": "长鑫概念",
-    "sector_breadth_pct": 100.0,
-    "tier_role": "core_mid",
+    "sector_breadth_pct": 0.0,
+    "tier_role": "neutral",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.3,
-    "spillover_prob_5d_pct": 2.0,
+    "spillover_return_5d_pct": 0.0,
+    "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.26,
+      "peak_spillover_return_pct": 0.0,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,14 +70,14 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 77.05,
+    "annualized_volatility_20d_pct": 76.31,
     "max_drawdown_60d_pct": -48.27,
-    "atr14_pct": 7.0,
+    "atr14_pct": 6.93,
     "factors": [
       {
         "name": "20日波动率",
         "score": 71.7,
-        "value": 77.05
+        "value": 76.31
       },
       {
         "name": "60日最大回撤",
@@ -86,18 +86,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 75.7,
-        "value": 7.0
+        "score": 76.3,
+        "value": 6.93
       },
       {
         "name": "量价异常",
-        "score": 26.6,
-        "value": 1.05
+        "score": 5.8,
+        "value": 0.99
       },
       {
         "name": "行业波动",
-        "score": 5.2,
-        "value": 38.47
+        "score": 4.0,
+        "value": 38.09
       }
     ]
   },
@@ -112,25 +112,25 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.26,
+    "peak_spillover_return_pct": 0.0,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 12.524000000000001,
-    "ma10": 12.193999999999999,
-    "ma20": 12.1795,
-    "ma60": 14.861500000000001,
-    "rsi14": 46.5,
-    "macd_dif": -0.39565935561824084,
-    "macd_dea": -0.5942550518861038,
-    "macd_hist": 0.397191392535726,
-    "atr14_pct": 6.999144270434657,
-    "boll_position": 0.5404533824910577,
-    "return_5d_pct": -3.831118060985128,
-    "return_20d_pct": -4.945904173106641,
-    "volume_ratio_5d": 1.05
+    "trend": "downtrend",
+    "ma5": 12.303999999999998,
+    "ma10": 12.33,
+    "ma20": 12.110499999999998,
+    "ma60": 14.752,
+    "rsi14": 44.3,
+    "macd_dif": -0.39035976857716115,
+    "macd_dea": -0.5534759949441146,
+    "macd_hist": 0.3262324527339069,
+    "atr14_pct": 6.929542675507874,
+    "boll_position": 0.46009950356642926,
+    "return_5d_pct": -8.3969465648855,
+    "return_20d_pct": -10.313901345291487,
+    "volume_ratio_5d": 0.99
   },
   "industry": {
     "name": "长鑫概念",
@@ -139,7 +139,7 @@
     "return_5d_pct": -2.12,
     "return_20d_pct": -4.21,
     "return_60d_pct": -21.83,
-    "relative_strength_20d_pct": -0.74
+    "relative_strength_20d_pct": -4.86
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,22 +147,28 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 46.7,
-      "average_return_pct": 1.02,
-      "median_return_pct": -2.64,
+      "up_probability_pct": 43.3,
+      "average_return_pct": 0.51,
+      "median_return_pct": -3.4,
       "best_return_pct": 26.12,
-      "worst_return_pct": -20.33
+      "worst_return_pct": -17.61
     },
     "horizon_5d": {
-      "up_probability_pct": 50.0,
-      "average_return_pct": -0.08,
-      "median_return_pct": -0.13,
+      "up_probability_pct": 43.3,
+      "average_return_pct": 1.17,
+      "median_return_pct": -2.87,
       "best_return_pct": 39.95,
-      "worst_return_pct": -33.31
+      "worst_return_pct": -33.29
     }
   },
   "fundamental": null,
   "reasons": [
+    {
+      "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    },
     {
       "type": "negative",
       "title": "近期回撤较大",
@@ -178,7 +184,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 77.0%，波动偏高。",
+      "detail": "20日年化波动率 76.3%，波动偏高。",
       "contribution": -5.0
     }
   ],
