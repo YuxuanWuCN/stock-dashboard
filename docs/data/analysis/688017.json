@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-09 17:44:42+08:00",
-  "trade_date": "2026-12-09",
+  "generated_at": "2026-12-10 17:37:45+08:00",
+  "trade_date": "2026-12-10",
   "code": "688017",
   "name": "绿的谐波",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 63.0,
-    "risk": 61.1,
-    "technical": 83.0,
-    "industry": 42.0,
+    "risk_adjusted": 65.9,
+    "risk": 58.9,
+    "technical": 93.0,
+    "industry": 57.0,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-09 17:43:06"
+    "updated_at": "2026-12-10 17:36:04"
   },
   "nale_network": {
     "sector_name": "谐波减速器",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,34 +70,34 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 115.79,
+    "annualized_volatility_20d_pct": 113.65,
     "max_drawdown_60d_pct": -24.9,
-    "atr14_pct": 7.62,
+    "atr14_pct": 7.29,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 97.1,
-        "value": 115.79
+        "score": 95.4,
+        "value": 113.65
       },
       {
         "name": "60日最大回撤",
-        "score": 42.2,
+        "score": 43.4,
         "value": -24.9
       },
       {
         "name": "ATR百分比",
-        "score": 83.8,
-        "value": 7.62
+        "score": 81.5,
+        "value": 7.29
       },
       {
         "name": "量价异常",
-        "score": 41.0,
-        "value": 0.87
+        "score": 30.1,
+        "value": 0.91
       },
       {
         "name": "行业波动",
-        "score": 4.0,
-        "value": 38.09
+        "score": 0.6,
+        "value": 37.82
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "range",
-    "ma5": 281.9,
-    "ma10": 279.54,
-    "ma20": 268.297,
-    "ma60": 273.06483333333335,
-    "rsi14": 52.9,
-    "macd_dif": 3.404908346541049,
-    "macd_dea": 0.7429909779350929,
-    "macd_hist": 5.323834737211913,
-    "atr14_pct": 7.61572914819843,
-    "boll_position": 0.6868501221135606,
-    "return_5d_pct": -3.7231164615176726,
-    "return_20d_pct": -6.036303630363038,
-    "volume_ratio_5d": 0.87
+    "ma5": 282.284,
+    "ma10": 285.76800000000003,
+    "ma20": 268.59150000000005,
+    "ma60": 273.05350000000004,
+    "rsi14": 54.3,
+    "macd_dif": 4.114201939722932,
+    "macd_dea": 1.4172331760367918,
+    "macd_hist": 5.39393752737228,
+    "atr14_pct": 7.287174606548348,
+    "boll_position": 0.738996088212403,
+    "return_5d_pct": 0.6668982285515934,
+    "return_20d_pct": 2.074454971295747,
+    "volume_ratio_5d": 0.91
   },
   "industry": {
     "name": "谐波减速器",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -2.12,
-    "return_20d_pct": -4.21,
-    "return_60d_pct": -21.83,
-    "relative_strength_20d_pct": -0.58
+    "return_5d_pct": -3.57,
+    "return_20d_pct": -6.34,
+    "return_60d_pct": -22.15,
+    "relative_strength_20d_pct": 6.81
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,17 +147,17 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 40.0,
-      "average_return_pct": -0.95,
-      "median_return_pct": -3.29,
-      "best_return_pct": 36.03,
+      "up_probability_pct": 43.3,
+      "average_return_pct": -0.77,
+      "median_return_pct": -3.15,
+      "best_return_pct": 28.31,
       "worst_return_pct": -17.45
     },
     "horizon_5d": {
-      "up_probability_pct": 46.7,
-      "average_return_pct": 1.04,
-      "median_return_pct": -1.24,
-      "best_return_pct": 34.68,
+      "up_probability_pct": 43.3,
+      "average_return_pct": -0.41,
+      "median_return_pct": -1.75,
+      "best_return_pct": 26.44,
       "worst_return_pct": -20.76
     }
   },
@@ -286,7 +286,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 115.8%，波动偏高。",
+      "detail": "20日年化波动率 113.7%，波动偏高。",
       "contribution": -5.0
     }
   ],

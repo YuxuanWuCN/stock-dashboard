@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-09 17:44:42+08:00",
-  "trade_date": "2026-12-09",
+  "generated_at": "2026-12-10 17:37:45+08:00",
+  "trade_date": "2026-12-10",
   "code": "159919",
   "name": "沪深300ETF易方达",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 67.5,
-    "risk": 17.5,
-    "technical": 73.0,
-    "industry": 52.8,
+    "risk_adjusted": 76.2,
+    "risk": 16.9,
+    "technical": 83.0,
+    "industry": 54.8,
     "leading": 50.0
   },
   "leading": {
@@ -42,13 +42,18 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-09 17:41:24"
+    "updated_at": "2026-12-10 17:35:33"
   },
   "nale_network": {
     "sector_name": "通用",
-    "sector_breadth_pct": 0.0,
+    "sector_breadth_pct": 66.7,
     "tier_role": "neutral",
-    "leader_stock": null,
+    "leader_stock": {
+      "code": "512690",
+      "name": "白酒ETF",
+      "change_pct": 4.255319148936175,
+      "is_limit_up": false
+    },
     "spillover_return_5d_pct": 0.0,
     "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
@@ -80,7 +85,7 @@
       }
     ],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": null,
+    "leader_corr_with_stock": 0.17,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 14.0,
@@ -96,34 +101,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 20.53,
-    "max_drawdown_60d_pct": -14.46,
-    "atr14_pct": 1.59,
+    "annualized_volatility_20d_pct": 20.58,
+    "max_drawdown_60d_pct": -14.11,
+    "atr14_pct": 1.58,
     "factors": [
       {
         "name": "20日波动率",
         "score": 4.6,
-        "value": 20.53
+        "value": 20.58
       },
       {
         "name": "60日最大回撤",
-        "score": 19.1,
-        "value": -14.46
+        "score": 17.3,
+        "value": -14.11
       },
       {
         "name": "ATR百分比",
-        "score": 4.6,
-        "value": 1.59
+        "score": 6.4,
+        "value": 1.58
       },
       {
         "name": "量价异常",
         "score": 98.3,
-        "value": 0.25
+        "value": 0.24
       },
       {
         "name": "行业波动",
-        "score": 4.0,
-        "value": 38.09
+        "score": 0.6,
+        "value": 37.82
       }
     ]
   },
@@ -143,29 +148,29 @@
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "downtrend",
-    "ma5": 4.266,
-    "ma10": 4.284999999999999,
-    "ma20": 4.2545,
-    "ma60": 4.429,
-    "rsi14": 44.8,
-    "macd_dif": -0.023243062980706775,
-    "macd_dea": -0.03340739104473249,
-    "macd_hist": 0.02032865612805143,
-    "atr14_pct": 1.5895130892062157,
-    "boll_position": 0.481880157688655,
-    "return_5d_pct": -1.8475750577367167,
-    "return_20d_pct": -1.8475750577367167,
-    "volume_ratio_5d": 0.25
+    "trend": "range",
+    "ma5": 4.26,
+    "ma10": 4.299,
+    "ma20": 4.253500000000001,
+    "ma60": 4.419666666666667,
+    "rsi14": 48.3,
+    "macd_dif": -0.02068499033388349,
+    "macd_dea": -0.03086291090256269,
+    "macd_hist": 0.020355841137358402,
+    "atr14_pct": 1.5824532400355666,
+    "boll_position": 0.607716457604707,
+    "return_5d_pct": -0.6960556844547439,
+    "return_20d_pct": -0.46511627906975495,
+    "volume_ratio_5d": 0.24
   },
   "industry": {
     "name": "通用",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -2.12,
-    "return_20d_pct": -4.21,
-    "return_60d_pct": -21.83,
-    "relative_strength_20d_pct": 3.61
+    "return_5d_pct": -3.57,
+    "return_20d_pct": -6.34,
+    "return_60d_pct": -22.15,
+    "relative_strength_20d_pct": 4.27
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -173,32 +178,26 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 26.7,
-      "average_return_pct": -0.75,
-      "median_return_pct": -1.1,
-      "best_return_pct": 4.11,
+      "up_probability_pct": 23.3,
+      "average_return_pct": -0.88,
+      "median_return_pct": -1.19,
+      "best_return_pct": 5.56,
       "worst_return_pct": -4.94
     },
     "horizon_5d": {
-      "up_probability_pct": 36.7,
-      "average_return_pct": -0.94,
-      "median_return_pct": -1.06,
-      "best_return_pct": 2.45,
-      "worst_return_pct": -4.59
+      "up_probability_pct": 40.0,
+      "average_return_pct": -0.8,
+      "median_return_pct": -1.36,
+      "best_return_pct": 4.59,
+      "worst_return_pct": -3.94
     }
   },
   "fundamental": null,
   "reasons": [
     {
-      "type": "negative",
-      "title": "趋势偏弱",
-      "detail": "价格低于主要均线，短期承压。",
-      "contribution": -8.0
-    },
-    {
       "type": "warning",
       "title": "成交缩量",
-      "detail": "近5日量能仅为前期0.25倍。",
+      "detail": "近5日量能仅为前期0.24倍。",
       "contribution": -3.0
     }
   ],

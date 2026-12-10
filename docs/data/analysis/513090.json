@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-09 17:44:42+08:00",
-  "trade_date": "2026-12-09",
+  "generated_at": "2026-12-10 17:37:45+08:00",
+  "trade_date": "2026-12-10",
   "code": "513090",
   "name": "香港证券ETF",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 54.7,
-    "risk": 22.2,
+    "risk_adjusted": 61.8,
+    "risk": 20.7,
     "technical": 73.0,
-    "industry": 38.0,
+    "industry": 42.0,
     "leading": 50.0
   },
   "leading": {
@@ -42,13 +42,18 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-09 17:41:31"
+    "updated_at": "2026-12-10 17:35:40"
   },
   "nale_network": {
     "sector_name": "通用",
-    "sector_breadth_pct": 0.0,
+    "sector_breadth_pct": 66.7,
     "tier_role": "neutral",
-    "leader_stock": null,
+    "leader_stock": {
+      "code": "512690",
+      "name": "白酒ETF",
+      "change_pct": 4.255319148936175,
+      "is_limit_up": false
+    },
     "spillover_return_5d_pct": 0.0,
     "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
@@ -80,7 +85,7 @@
       }
     ],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": null,
+    "leader_corr_with_stock": 0.34,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 14.0,
@@ -96,34 +101,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 30.14,
+    "annualized_volatility_20d_pct": 30.17,
     "max_drawdown_60d_pct": -22.7,
-    "atr14_pct": 2.34,
+    "atr14_pct": 2.31,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 19.1,
-        "value": 30.14
+        "score": 17.9,
+        "value": 30.17
       },
       {
         "name": "60日最大回撤",
-        "score": 37.0,
+        "score": 38.2,
         "value": -22.7
       },
       {
         "name": "ATR百分比",
         "score": 15.6,
-        "value": 2.34
+        "value": 2.31
       },
       {
         "name": "量价异常",
-        "score": 34.7,
-        "value": 0.89
+        "score": 26.0,
+        "value": 0.92
       },
       {
         "name": "行业波动",
-        "score": 4.0,
-        "value": 38.09
+        "score": 0.6,
+        "value": 37.82
       }
     ]
   },
@@ -144,28 +149,28 @@
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 1.492,
-    "ma10": 1.497,
-    "ma20": 1.509,
-    "ma60": 1.6381666666666668,
-    "rsi14": 41.8,
-    "macd_dif": -0.03261575060987432,
-    "macd_dea": -0.038947965331292536,
-    "macd_hist": 0.012664429442836439,
-    "atr14_pct": 2.344632405019393,
-    "boll_position": 0.3867441379946442,
-    "return_5d_pct": -1.3245033112582738,
-    "return_20d_pct": -7.453416149068326,
-    "volume_ratio_5d": 0.89
+    "ma5": 1.49,
+    "ma10": 1.504,
+    "ma20": 1.5045,
+    "ma60": 1.6323333333333332,
+    "rsi14": 43.7,
+    "macd_dif": -0.03032018678782933,
+    "macd_dea": -0.037222409594579994,
+    "macd_hist": 0.013804445613501332,
+    "atr14_pct": 2.305501416983344,
+    "boll_position": 0.47009025770387886,
+    "return_5d_pct": -0.6622516556291425,
+    "return_20d_pct": -5.660377358490576,
+    "volume_ratio_5d": 0.92
   },
   "industry": {
     "name": "通用",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -2.12,
-    "return_20d_pct": -4.21,
-    "return_60d_pct": -21.83,
-    "relative_strength_20d_pct": -2.0
+    "return_5d_pct": -3.57,
+    "return_20d_pct": -6.34,
+    "return_60d_pct": -22.15,
+    "relative_strength_20d_pct": -0.92
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -173,18 +178,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 36.7,
-      "average_return_pct": -0.71,
-      "median_return_pct": -0.54,
+      "up_probability_pct": 33.3,
+      "average_return_pct": -1.15,
+      "median_return_pct": -1.35,
       "best_return_pct": 4.37,
-      "worst_return_pct": -7.57
+      "worst_return_pct": -7.58
     },
     "horizon_5d": {
-      "up_probability_pct": 23.3,
-      "average_return_pct": -1.23,
-      "median_return_pct": -1.1,
-      "best_return_pct": 5.71,
-      "worst_return_pct": -9.85
+      "up_probability_pct": 26.7,
+      "average_return_pct": -0.94,
+      "median_return_pct": -1.08,
+      "best_return_pct": 6.94,
+      "worst_return_pct": -7.14
     }
   },
   "fundamental": null,

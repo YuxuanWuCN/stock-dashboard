@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-09 17:44:42+08:00",
-  "trade_date": "2026-12-09",
+  "generated_at": "2026-12-10 17:37:45+08:00",
+  "trade_date": "2026-12-10",
   "code": "300418",
   "name": "昆仑万维",
   "type": "stock",
@@ -17,8 +17,8 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 53.3,
-    "risk": 55.1,
+    "risk_adjusted": 56.3,
+    "risk": 52.7,
     "technical": 73.0,
     "industry": 27.0,
     "leading": 50.0
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-09 17:42:26"
+    "updated_at": "2026-12-10 17:35:52"
   },
   "nale_network": {
     "sector_name": "大模型/游戏",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,34 +70,34 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 71.55,
-    "max_drawdown_60d_pct": -30.62,
-    "atr14_pct": 6.36,
+    "annualized_volatility_20d_pct": 71.04,
+    "max_drawdown_60d_pct": -29.13,
+    "atr14_pct": 6.13,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 64.7,
-        "value": 71.55
+        "score": 63.6,
+        "value": 71.04
       },
       {
         "name": "60日最大回撤",
-        "score": 52.6,
-        "value": -30.62
+        "score": 50.3,
+        "value": -29.13
       },
       {
         "name": "ATR百分比",
-        "score": 67.6,
-        "value": 6.36
+        "score": 67.1,
+        "value": 6.13
       },
       {
         "name": "量价异常",
-        "score": 83.8,
-        "value": 0.73
+        "score": 75.1,
+        "value": 0.77
       },
       {
         "name": "行业波动",
-        "score": 4.0,
-        "value": 38.09
+        "score": 0.6,
+        "value": 37.82
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 34.204,
-    "ma10": 34.778000000000006,
-    "ma20": 35.201,
-    "ma60": 38.935500000000005,
-    "rsi14": 43.4,
-    "macd_dif": -1.1785805943085848,
-    "macd_dea": -1.2343136806430435,
-    "macd_hist": 0.11146617266891745,
-    "atr14_pct": 6.362053501630537,
-    "boll_position": 0.3428470786915436,
-    "return_5d_pct": -6.672203765227014,
-    "return_20d_pct": -20.682352941176475,
-    "volume_ratio_5d": 0.73
+    "ma5": 33.848,
+    "ma10": 34.948,
+    "ma20": 34.851,
+    "ma60": 38.739000000000004,
+    "rsi14": 44.1,
+    "macd_dif": -1.1563844099391645,
+    "macd_dea": -1.2187278245128543,
+    "macd_hist": 0.12468682914737972,
+    "atr14_pct": 6.127355037893214,
+    "boll_position": 0.38058761427617993,
+    "return_5d_pct": -4.9887892376681675,
+    "return_20d_pct": -17.114914425427873,
+    "volume_ratio_5d": 0.77
   },
   "industry": {
     "name": "大模型/游戏",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -2.12,
-    "return_20d_pct": -4.21,
-    "return_60d_pct": -21.83,
-    "relative_strength_20d_pct": -15.23
+    "return_5d_pct": -3.57,
+    "return_20d_pct": -6.34,
+    "return_60d_pct": -22.15,
+    "relative_strength_20d_pct": -12.38
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,18 +147,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 50.0,
-      "average_return_pct": 0.63,
-      "median_return_pct": -0.36,
+      "up_probability_pct": 46.7,
+      "average_return_pct": -0.63,
+      "median_return_pct": -0.97,
       "best_return_pct": 21.39,
       "worst_return_pct": -11.58
     },
     "horizon_5d": {
-      "up_probability_pct": 40.0,
-      "average_return_pct": -0.17,
-      "median_return_pct": -3.42,
+      "up_probability_pct": 43.3,
+      "average_return_pct": -0.19,
+      "median_return_pct": -3.23,
       "best_return_pct": 21.94,
-      "worst_return_pct": -10.9
+      "worst_return_pct": -14.07
     }
   },
   "fundamental": {
@@ -304,19 +304,19 @@
     {
       "type": "negative",
       "title": "近期回撤较大",
-      "detail": "近60日最大回撤 30.6%，风险偏高。",
+      "detail": "近60日最大回撤 29.1%，风险偏高。",
       "contribution": -7.0
     },
     {
       "type": "negative",
       "title": "回撤风险",
-      "detail": "近60日最大回撤 30.6%，风险扣分。",
+      "detail": "近60日最大回撤 29.1%，风险扣分。",
       "contribution": -7.0
     },
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 71.5%，波动偏高。",
+      "detail": "20日年化波动率 71.0%，波动偏高。",
       "contribution": -5.0
     }
   ],

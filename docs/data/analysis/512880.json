@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-09 17:44:42+08:00",
-  "trade_date": "2026-12-09",
+  "generated_at": "2026-12-10 17:37:45+08:00",
+  "trade_date": "2026-12-10",
   "code": "512880",
   "name": "证券ETF",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 59.1,
-    "risk": 18.7,
+    "risk_adjusted": 62.2,
+    "risk": 16.4,
     "technical": 73.0,
-    "industry": 49.4,
+    "industry": 50.2,
     "leading": 50.0
   },
   "leading": {
@@ -42,13 +42,18 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-09 17:41:28"
+    "updated_at": "2026-12-10 17:35:37"
   },
   "nale_network": {
     "sector_name": "通用",
-    "sector_breadth_pct": 0.0,
+    "sector_breadth_pct": 66.7,
     "tier_role": "neutral",
-    "leader_stock": null,
+    "leader_stock": {
+      "code": "512690",
+      "name": "白酒ETF",
+      "change_pct": 4.255319148936175,
+      "is_limit_up": false
+    },
     "spillover_return_5d_pct": 0.0,
     "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
@@ -80,7 +85,7 @@
       }
     ],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": null,
+    "leader_corr_with_stock": 0.35,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 14.0,
@@ -96,14 +101,14 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 31.09,
+    "annualized_volatility_20d_pct": 30.93,
     "max_drawdown_60d_pct": -13.76,
-    "atr14_pct": 1.75,
+    "atr14_pct": 1.7,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 21.4,
-        "value": 31.09
+        "score": 20.2,
+        "value": 30.93
       },
       {
         "name": "60日最大回撤",
@@ -112,18 +117,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 7.5,
-        "value": 1.75
+        "score": 6.9,
+        "value": 1.7
       },
       {
         "name": "量价异常",
-        "score": 60.1,
-        "value": 0.82
+        "score": 46.8,
+        "value": 0.86
       },
       {
         "name": "行业波动",
-        "score": 4.0,
-        "value": 38.09
+        "score": 0.6,
+        "value": 37.82
       }
     ]
   },
@@ -144,28 +149,28 @@
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 0.968,
-    "ma10": 0.976,
-    "ma20": 0.9775,
-    "ma60": 1.0106666666666666,
+    "ma5": 0.966,
+    "ma10": 0.9789999999999999,
+    "ma20": 0.9765,
+    "ma60": 1.0088333333333332,
     "rsi14": 44.8,
-    "macd_dif": -0.009525628245496076,
-    "macd_dea": -0.009928788261012166,
-    "macd_hist": 0.0008063200310321796,
-    "atr14_pct": 1.7473677282746376,
-    "boll_position": 0.3834368989699694,
+    "macd_dif": -0.009186759196291194,
+    "macd_dea": -0.009780382448067972,
+    "macd_hist": 0.001187246503553556,
+    "atr14_pct": 1.696193450187274,
+    "boll_position": 0.39778661214511163,
     "return_5d_pct": -1.0204081632653073,
-    "return_20d_pct": -3.0000000000000027,
-    "volume_ratio_5d": 0.82
+    "return_20d_pct": -2.020202020202022,
+    "volume_ratio_5d": 0.86
   },
   "industry": {
     "name": "通用",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -2.12,
-    "return_20d_pct": -4.21,
-    "return_60d_pct": -21.83,
-    "relative_strength_20d_pct": 2.46
+    "return_5d_pct": -3.57,
+    "return_20d_pct": -6.34,
+    "return_60d_pct": -22.15,
+    "relative_strength_20d_pct": 2.72
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -174,14 +179,14 @@
     "confidence": "medium",
     "horizon_3d": {
       "up_probability_pct": 23.3,
-      "average_return_pct": -0.95,
+      "average_return_pct": -1.04,
       "median_return_pct": -1.82,
       "best_return_pct": 5.71,
-      "worst_return_pct": -4.9
+      "worst_return_pct": -5.13
     },
     "horizon_5d": {
       "up_probability_pct": 13.3,
-      "average_return_pct": -1.14,
+      "average_return_pct": -1.05,
       "median_return_pct": -0.97,
       "best_return_pct": 8.0,
       "worst_return_pct": -6.25

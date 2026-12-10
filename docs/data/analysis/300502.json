@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-09 17:44:42+08:00",
-  "trade_date": "2026-12-09",
+  "generated_at": "2026-12-10 17:37:45+08:00",
+  "trade_date": "2026-12-10",
   "code": "300502",
   "name": "新易盛",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 51.2,
-    "risk": 77.9,
+    "risk_adjusted": 52.8,
+    "risk": 77.6,
     "technical": 73.0,
-    "industry": 27.0,
+    "industry": 30.0,
     "leading": 50.0
   },
   "leading": {
@@ -46,15 +46,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-09 17:42:23"
+    "updated_at": "2026-12-10 17:35:48"
   },
   "nale_network": {
     "sector_name": "光模块",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -64,7 +64,7 @@
       "physical_lag_tau_days": 28.0,
       "physical_lag_sigma_days": 6.5,
       "peak_horizon_days": 28,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.28,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -74,14 +74,14 @@
   "risk": {
     "level": "high",
     "label": "高风险",
-    "annualized_volatility_20d_pct": 115.56,
+    "annualized_volatility_20d_pct": 115.6,
     "max_drawdown_60d_pct": -65.36,
-    "atr14_pct": 10.79,
+    "atr14_pct": 10.16,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 96.5,
-        "value": 115.56
+        "score": 97.1,
+        "value": 115.6
       },
       {
         "name": "60日最大回撤",
@@ -91,17 +91,17 @@
       {
         "name": "ATR百分比",
         "score": 97.1,
-        "value": 10.79
+        "value": 10.16
       },
       {
         "name": "量价异常",
-        "score": 42.8,
-        "value": 0.86
+        "score": 42.2,
+        "value": 0.88
       },
       {
         "name": "行业波动",
-        "score": 4.0,
-        "value": 38.09
+        "score": 0.6,
+        "value": 37.82
       }
     ]
   },
@@ -116,34 +116,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 28.0,
     "peak_horizon_days": 28,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.28,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 190.776,
-    "ma10": 205.30499999999998,
-    "ma20": 190.2975,
-    "ma60": 276.6845,
-    "rsi14": 40.0,
-    "macd_dif": -11.86122281141678,
-    "macd_dea": -14.944347980592894,
-    "macd_hist": 6.166250338352228,
-    "atr14_pct": 10.79021852840876,
-    "boll_position": 0.3616835414875405,
-    "return_5d_pct": -20.082890350482018,
-    "return_20d_pct": -17.48837209302325,
-    "volume_ratio_5d": 0.86
+    "ma5": 184.654,
+    "ma10": 204.755,
+    "ma20": 189.195,
+    "ma60": 272.83,
+    "rsi14": 42.3,
+    "macd_dif": -11.900593307252308,
+    "macd_dea": -14.335597043977392,
+    "macd_hist": 4.870007473450169,
+    "atr14_pct": 10.155755765128811,
+    "boll_position": 0.4386454106815159,
+    "return_5d_pct": -14.294386849724471,
+    "return_20d_pct": -10.725751532250227,
+    "volume_ratio_5d": 0.88
   },
   "industry": {
     "name": "光模块",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -2.12,
-    "return_20d_pct": -4.21,
-    "return_60d_pct": -21.83,
-    "relative_strength_20d_pct": -12.03
+    "return_5d_pct": -3.57,
+    "return_20d_pct": -6.34,
+    "return_60d_pct": -22.15,
+    "relative_strength_20d_pct": -5.99
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -151,18 +151,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 53.3,
-      "average_return_pct": -0.27,
-      "median_return_pct": 1.71,
+      "up_probability_pct": 36.7,
+      "average_return_pct": -1.83,
+      "median_return_pct": -2.1,
       "best_return_pct": 17.34,
-      "worst_return_pct": -24.42
+      "worst_return_pct": -22.17
     },
     "horizon_5d": {
-      "up_probability_pct": 50.0,
-      "average_return_pct": 2.32,
-      "median_return_pct": 0.39,
-      "best_return_pct": 25.35,
-      "worst_return_pct": -19.74
+      "up_probability_pct": 56.7,
+      "average_return_pct": 1.38,
+      "median_return_pct": 3.49,
+      "best_return_pct": 37.48,
+      "worst_return_pct": -26.26
     }
   },
   "fundamental": {

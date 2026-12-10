@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-09 17:44:42+08:00",
-  "trade_date": "2026-12-09",
+  "generated_at": "2026-12-10 17:37:45+08:00",
+  "trade_date": "2026-12-10",
   "code": "600519",
   "name": "贵州茅台",
   "type": "stock",
@@ -17,8 +17,8 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 95.0,
-    "risk": 5.9,
+    "risk_adjusted": 100.0,
+    "risk": 5.2,
     "technical": 100.0,
     "industry": 57.0,
     "leading": 50.0
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-09 17:43:25"
+    "updated_at": "2026-12-10 17:36:26"
   },
   "nale_network": {
     "sector_name": "搜索自选",
-    "sector_breadth_pct": 50.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,34 +70,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 20.57,
+    "annualized_volatility_20d_pct": 20.58,
     "max_drawdown_60d_pct": -5.25,
-    "atr14_pct": 2.11,
+    "atr14_pct": 2.06,
     "factors": [
       {
         "name": "20日波动率",
         "score": 5.2,
-        "value": 20.57
+        "value": 20.58
       },
       {
         "name": "60日最大回撤",
-        "score": 0.6,
+        "score": 1.7,
         "value": -5.25
       },
       {
         "name": "ATR百分比",
-        "score": 12.1,
-        "value": 2.11
+        "score": 11.6,
+        "value": 2.06
       },
       {
         "name": "量价异常",
-        "score": 12.1,
+        "score": 8.1,
         "value": 0.97
       },
       {
         "name": "行业波动",
-        "score": 4.0,
-        "value": 38.09
+        "score": 0.6,
+        "value": 37.82
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "uptrend",
-    "ma5": 1511.176,
-    "ma10": 1492.558,
-    "ma20": 1472.2585000000001,
-    "ma60": 1372.1838333333333,
-    "rsi14": 64.7,
-    "macd_dif": 31.89772725946841,
-    "macd_dea": 30.97113805982412,
-    "macd_hist": 1.8531783992885806,
-    "atr14_pct": 2.112486476936958,
-    "boll_position": 0.9299801297827885,
-    "return_5d_pct": 2.7817894694219136,
-    "return_20d_pct": 8.607288026813098,
+    "ma5": 1519.2800000000002,
+    "ma10": 1498.21,
+    "ma20": 1478.0210000000002,
+    "ma60": 1376.0945,
+    "rsi14": 65.1,
+    "macd_dif": 32.22766125982071,
+    "macd_dea": 31.22244271232064,
+    "macd_hist": 2.0104370950001353,
+    "atr14_pct": 2.0623000585271116,
+    "boll_position": 0.923319743943346,
+    "return_5d_pct": 2.728619528619536,
+    "return_20d_pct": 8.172193977039854,
     "volume_ratio_5d": 0.97
   },
   "industry": {
     "name": "搜索自选",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -2.12,
-    "return_20d_pct": -4.21,
-    "return_60d_pct": -21.83,
-    "relative_strength_20d_pct": 14.06
+    "return_5d_pct": -3.57,
+    "return_20d_pct": -6.34,
+    "return_60d_pct": -22.15,
+    "relative_strength_20d_pct": 12.91
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,18 +147,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 37.9,
-      "average_return_pct": -0.45,
-      "median_return_pct": -1.51,
+      "up_probability_pct": 48.3,
+      "average_return_pct": 0.06,
+      "median_return_pct": -0.25,
       "best_return_pct": 9.31,
-      "worst_return_pct": -4.22
+      "worst_return_pct": -4.51
     },
     "horizon_5d": {
-      "up_probability_pct": 51.7,
-      "average_return_pct": -0.24,
-      "median_return_pct": 0.17,
-      "best_return_pct": 9.62,
-      "worst_return_pct": -6.18
+      "up_probability_pct": 55.2,
+      "average_return_pct": 0.18,
+      "median_return_pct": 0.47,
+      "best_return_pct": 7.66,
+      "worst_return_pct": -5.84
     }
   },
   "fundamental": null,
