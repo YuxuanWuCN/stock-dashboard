@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-10 17:37:45+08:00",
-  "trade_date": "2026-12-10",
+  "generated_at": "2026-12-11 19:11:21+08:00",
+  "trade_date": "2026-12-11",
   "code": "159329",
   "name": "沙特ETF",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 81.4,
-    "risk": 13.9,
-    "technical": 83.0,
-    "industry": 52.7,
+    "risk_adjusted": 71.0,
+    "risk": 14.5,
+    "technical": 73.0,
+    "industry": 42.0,
     "leading": 50.0
   },
   "leading": {
@@ -42,7 +42,7 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-10 17:37:04"
+    "updated_at": "2026-12-11 19:10:43"
   },
   "nale_network": {
     "sector_name": "跨境中东",
@@ -70,34 +70,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 14.13,
+    "annualized_volatility_20d_pct": 14.67,
     "max_drawdown_60d_pct": -14.29,
-    "atr14_pct": 1.05,
+    "atr14_pct": 1.08,
     "factors": [
       {
         "name": "20日波动率",
         "score": 0.6,
-        "value": 14.13
+        "value": 14.67
       },
       {
         "name": "60日最大回撤",
-        "score": 18.5,
+        "score": 19.1,
         "value": -14.29
       },
       {
         "name": "ATR百分比",
         "score": 0.6,
-        "value": 1.05
+        "value": 1.08
       },
       {
         "name": "量价异常",
-        "score": 89.0,
-        "value": 0.67
+        "score": 84.4,
+        "value": 0.66
       },
       {
         "name": "行业波动",
-        "score": 0.6,
-        "value": 37.82
+        "score": 6.4,
+        "value": 37.5
       }
     ]
   },
@@ -117,29 +117,29 @@
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 0.842,
-    "ma10": 0.8379999999999999,
-    "ma20": 0.8375,
-    "ma60": 0.8483333333333333,
-    "rsi14": 51.1,
-    "macd_dif": 0.0005690461740662789,
-    "macd_dea": -0.0010934566549673206,
-    "macd_hist": 0.003325005658067199,
-    "atr14_pct": 1.0534897159887713,
-    "boll_position": 0.5704295212274253,
-    "return_5d_pct": 0.0,
-    "return_20d_pct": -1.17647058823529,
-    "volume_ratio_5d": 0.67
+    "trend": "downtrend",
+    "ma5": 0.8399999999999999,
+    "ma10": 0.8390000000000001,
+    "ma20": 0.8365,
+    "ma60": 0.8469999999999999,
+    "rsi14": 45.2,
+    "macd_dif": -0.00016605013612158714,
+    "macd_dea": -0.0009079753371882141,
+    "macd_hist": 0.0014838504021332539,
+    "atr14_pct": 1.076084996805947,
+    "boll_position": 0.30948162592768336,
+    "return_5d_pct": -1.1904761904761862,
+    "return_20d_pct": -2.352941176470591,
+    "volume_ratio_5d": 0.66
   },
   "industry": {
     "name": "跨境中东",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -3.57,
-    "return_20d_pct": -6.34,
-    "return_60d_pct": -22.15,
-    "relative_strength_20d_pct": 3.56
+    "return_5d_pct": -2.18,
+    "return_20d_pct": -3.6,
+    "return_60d_pct": -21.34,
+    "relative_strength_20d_pct": -0.77
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,22 +147,29 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 33.3,
-      "average_return_pct": -0.28,
-      "median_return_pct": -0.54,
-      "best_return_pct": 2.22,
-      "worst_return_pct": -3.41
+      "up_probability_pct": 36.7,
+      "average_return_pct": -0.29,
+      "median_return_pct": -1.07,
+      "best_return_pct": 3.19,
+      "worst_return_pct": -4.76
     },
     "horizon_5d": {
       "up_probability_pct": 33.3,
-      "average_return_pct": -0.21,
+      "average_return_pct": -0.18,
       "median_return_pct": 0.0,
       "best_return_pct": 3.33,
       "worst_return_pct": -4.55
     }
   },
   "fundamental": null,
-  "reasons": [],
+  "reasons": [
+    {
+      "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    }
+  ],
   "kline_file": "../kline/159329.json",
   "disclaimer": "基于历史日线的统计分析，仅用于学习和研究，不构成投资建议或收益保证。"
 }

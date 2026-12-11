@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-10 17:37:45+08:00",
-  "trade_date": "2026-12-10",
+  "generated_at": "2026-12-11 19:11:21+08:00",
+  "trade_date": "2026-12-11",
   "code": "000063",
   "name": "中兴通讯",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 59.1,
-    "risk": 29.9,
-    "technical": 83.0,
-    "industry": 50.5,
+    "risk_adjusted": 61.7,
+    "risk": 30.9,
+    "technical": 81.0,
+    "industry": 37.6,
     "leading": 50.0
   },
   "leading": {
@@ -42,18 +42,13 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-10 17:33:23"
+    "updated_at": "2026-12-11 18:30:08"
   },
   "nale_network": {
     "sector_name": "科技",
-    "sector_breadth_pct": 66.7,
+    "sector_breadth_pct": 5.6,
     "tier_role": "neutral",
-    "leader_stock": {
-      "code": "688525",
-      "name": "佰维存储",
-      "change_pct": 6.4860251760187575,
-      "is_limit_up": false
-    },
+    "leader_stock": null,
     "spillover_return_5d_pct": 0.0,
     "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
@@ -61,7 +56,7 @@
       {
         "code": "000021",
         "name": "深科技",
-        "corr": 0.78
+        "corr": 0.79
       },
       {
         "code": "688041",
@@ -76,7 +71,7 @@
       {
         "code": "002230",
         "name": "科大讯飞",
-        "corr": 0.7
+        "corr": 0.71
       },
       {
         "code": "688008",
@@ -85,7 +80,7 @@
       }
     ],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": 0.72,
+    "leader_corr_with_stock": null,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 18.0,
@@ -101,34 +96,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 38.73,
+    "annualized_volatility_20d_pct": 39.19,
     "max_drawdown_60d_pct": -23.29,
-    "atr14_pct": 3.1,
+    "atr14_pct": 3.18,
     "factors": [
       {
         "name": "20日波动率",
         "score": 31.2,
-        "value": 38.73
+        "value": 39.19
       },
       {
         "name": "60日最大回撤",
-        "score": 39.9,
+        "score": 41.0,
         "value": -23.29
       },
       {
         "name": "ATR百分比",
-        "score": 27.7,
-        "value": 3.1
+        "score": 28.3,
+        "value": 3.18
       },
       {
         "name": "量价异常",
-        "score": 49.1,
-        "value": 0.86
+        "score": 46.8,
+        "value": 0.83
       },
       {
         "name": "行业波动",
-        "score": 0.6,
-        "value": 37.82
+        "score": 6.4,
+        "value": 37.5
       }
     ]
   },
@@ -148,29 +143,29 @@
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 27.234,
-    "ma10": 27.514,
-    "ma20": 27.212,
-    "ma60": 28.670666666666666,
-    "rsi14": 49.3,
-    "macd_dif": -0.22201751302474904,
-    "macd_dea": -0.34236623182894227,
-    "macd_hist": 0.24069743760838647,
-    "atr14_pct": 3.100971154917243,
-    "boll_position": 0.5964852762680245,
-    "return_5d_pct": -0.7220216606498187,
-    "return_20d_pct": -1.8908312522297632,
-    "volume_ratio_5d": 0.86
+    "trend": "downtrend",
+    "ma5": 27.244,
+    "ma10": 27.479000000000003,
+    "ma20": 27.159,
+    "ma60": 28.579833333333333,
+    "rsi14": 45.4,
+    "macd_dif": -0.2320765619250551,
+    "macd_dea": -0.32030829994966625,
+    "macd_hist": 0.1764634760492223,
+    "atr14_pct": 3.1761830314365795,
+    "boll_position": 0.44489462730557383,
+    "return_5d_pct": 0.18552875695732052,
+    "return_20d_pct": -3.7776193870277974,
+    "volume_ratio_5d": 0.83
   },
   "industry": {
     "name": "科技",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -3.57,
-    "return_20d_pct": -6.34,
-    "return_60d_pct": -22.15,
-    "relative_strength_20d_pct": 2.85
+    "return_5d_pct": -2.18,
+    "return_20d_pct": -3.6,
+    "return_60d_pct": -21.34,
+    "relative_strength_20d_pct": -2.19
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -178,22 +173,28 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 26.7,
-      "average_return_pct": -1.69,
-      "median_return_pct": -2.26,
-      "best_return_pct": 5.46,
-      "worst_return_pct": -6.95
+      "up_probability_pct": 36.7,
+      "average_return_pct": -1.17,
+      "median_return_pct": -0.95,
+      "best_return_pct": 8.69,
+      "worst_return_pct": -14.65
     },
     "horizon_5d": {
-      "up_probability_pct": 33.3,
-      "average_return_pct": -1.99,
-      "median_return_pct": -2.5,
-      "best_return_pct": 11.54,
-      "worst_return_pct": -11.29
+      "up_probability_pct": 43.3,
+      "average_return_pct": -0.9,
+      "median_return_pct": -0.78,
+      "best_return_pct": 7.08,
+      "worst_return_pct": -8.79
     }
   },
   "fundamental": null,
   "reasons": [
+    {
+      "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    },
     {
       "type": "negative",
       "title": "近期回撤较大",

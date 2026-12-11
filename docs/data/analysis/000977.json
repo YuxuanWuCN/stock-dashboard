@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-10 17:37:45+08:00",
-  "trade_date": "2026-12-10",
+  "generated_at": "2026-12-11 19:11:21+08:00",
+  "trade_date": "2026-12-11",
   "code": "000977",
   "name": "浪潮信息",
   "type": "stock",
@@ -17,9 +17,9 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 49.0,
-    "risk": 52.2,
-    "technical": 83.0,
+    "risk_adjusted": 47.7,
+    "risk": 54.7,
+    "technical": 73.0,
     "industry": 27.0,
     "leading": 50.0
   },
@@ -42,7 +42,7 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-10 17:35:41"
+    "updated_at": "2026-12-11 19:09:28"
   },
   "nale_network": {
     "sector_name": "AI服务器",
@@ -70,14 +70,14 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 69.66,
+    "annualized_volatility_20d_pct": 69.57,
     "max_drawdown_60d_pct": -41.65,
-    "atr14_pct": 5.26,
+    "atr14_pct": 5.42,
     "factors": [
       {
         "name": "20日波动率",
         "score": 61.3,
-        "value": 69.66
+        "value": 69.57
       },
       {
         "name": "60日最大回撤",
@@ -86,18 +86,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 54.9,
-        "value": 5.26
+        "score": 56.6,
+        "value": 5.42
       },
       {
         "name": "量价异常",
-        "score": 38.2,
-        "value": 0.89
+        "score": 51.4,
+        "value": 0.82
       },
       {
         "name": "行业波动",
-        "score": 0.6,
-        "value": 37.82
+        "score": 6.4,
+        "value": 37.5
       }
     ]
   },
@@ -117,29 +117,29 @@
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 48.608,
-    "ma10": 48.914,
-    "ma20": 47.944,
-    "ma60": 57.083666666666666,
-    "rsi14": 45.6,
-    "macd_dif": -1.6657167066333187,
-    "macd_dea": -2.409192021016901,
-    "macd_hist": 1.4869506287671648,
-    "atr14_pct": 5.257021306982809,
-    "boll_position": 0.5729806772607661,
-    "return_5d_pct": -3.0933967876264123,
-    "return_20d_pct": -12.700964630225076,
-    "volume_ratio_5d": 0.89
+    "trend": "downtrend",
+    "ma5": 48.339999999999996,
+    "ma10": 48.964999999999996,
+    "ma20": 47.605000000000004,
+    "ma60": 56.698499999999996,
+    "rsi14": 41.9,
+    "macd_dif": -1.6446705537113218,
+    "macd_dea": -2.2562877293350407,
+    "macd_hist": 1.223234351247438,
+    "atr14_pct": 5.418787291859006,
+    "boll_position": 0.4749215699809521,
+    "return_5d_pct": -2.753801890669949,
+    "return_20d_pct": -12.532347504621077,
+    "volume_ratio_5d": 0.82
   },
   "industry": {
     "name": "AI服务器",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -3.57,
-    "return_20d_pct": -6.34,
-    "return_60d_pct": -22.15,
-    "relative_strength_20d_pct": -7.96
+    "return_5d_pct": -2.18,
+    "return_20d_pct": -3.6,
+    "return_60d_pct": -21.34,
+    "relative_strength_20d_pct": -10.95
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -148,17 +148,17 @@
     "confidence": "medium",
     "horizon_3d": {
       "up_probability_pct": 40.0,
-      "average_return_pct": -1.29,
-      "median_return_pct": -2.49,
-      "best_return_pct": 17.81,
-      "worst_return_pct": -16.25
+      "average_return_pct": -1.83,
+      "median_return_pct": -2.41,
+      "best_return_pct": 13.51,
+      "worst_return_pct": -18.73
     },
     "horizon_5d": {
-      "up_probability_pct": 43.3,
-      "average_return_pct": -1.49,
-      "median_return_pct": -1.84,
-      "best_return_pct": 34.92,
-      "worst_return_pct": -21.46
+      "up_probability_pct": 46.7,
+      "average_return_pct": -0.95,
+      "median_return_pct": -0.87,
+      "best_return_pct": 16.22,
+      "worst_return_pct": -18.44
     }
   },
   "fundamental": {
@@ -291,6 +291,12 @@
   "reasons": [
     {
       "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    },
+    {
+      "type": "negative",
       "title": "近期回撤较大",
       "detail": "近60日最大回撤 41.6%，风险偏高。",
       "contribution": -7.0
@@ -304,7 +310,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 69.7%，波动偏高。",
+      "detail": "20日年化波动率 69.6%，波动偏高。",
       "contribution": -5.0
     }
   ],

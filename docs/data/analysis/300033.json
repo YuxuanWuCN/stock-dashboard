@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-10 17:37:45+08:00",
-  "trade_date": "2026-12-10",
+  "generated_at": "2026-12-11 19:11:21+08:00",
+  "trade_date": "2026-12-11",
   "code": "300033",
   "name": "同花顺",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 67.3,
-    "risk": 24.6,
-    "technical": 90.0,
-    "industry": 57.0,
+    "risk_adjusted": 61.7,
+    "risk": 24.9,
+    "technical": 63.0,
+    "industry": 42.0,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-10 17:35:51"
+    "updated_at": "2026-12-11 19:09:37"
   },
   "nale_network": {
     "sector_name": "金融科技/AI",
-    "sector_breadth_pct": 100.0,
-    "tier_role": "core_mid",
+    "sector_breadth_pct": 0.0,
+    "tier_role": "neutral",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.3,
-    "spillover_prob_5d_pct": 2.0,
+    "spillover_return_5d_pct": 0.0,
+    "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 18.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 18,
-      "peak_spillover_return_pct": 0.29,
+      "peak_spillover_return_pct": 0.0,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,34 +70,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 40.03,
-    "max_drawdown_60d_pct": -11.75,
-    "atr14_pct": 3.48,
+    "annualized_volatility_20d_pct": 41.18,
+    "max_drawdown_60d_pct": -10.83,
+    "atr14_pct": 3.56,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 31.8,
-        "value": 40.03
+        "score": 32.9,
+        "value": 41.18
       },
       {
         "name": "60日最大回撤",
-        "score": 11.0,
-        "value": -11.75
+        "score": 10.4,
+        "value": -10.83
       },
       {
         "name": "ATR百分比",
-        "score": 30.6,
-        "value": 3.48
+        "score": 31.2,
+        "value": 3.56
       },
       {
         "name": "量价异常",
-        "score": 61.3,
-        "value": 0.83
+        "score": 52.0,
+        "value": 0.82
       },
       {
         "name": "行业波动",
-        "score": 0.6,
-        "value": 37.82
+        "score": 6.4,
+        "value": 37.5
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 18.0,
     "peak_horizon_days": 18,
-    "peak_spillover_return_pct": 0.29,
+    "peak_spillover_return_pct": 0.0,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 200.16799999999998,
-    "ma10": 202.776,
-    "ma20": 199.991,
-    "ma60": 201.9045,
-    "rsi14": 51.2,
-    "macd_dif": -0.20985272853678794,
-    "macd_dea": -0.4256337228599815,
-    "macd_hist": 0.4315619886463872,
-    "atr14_pct": 3.48276728855106,
-    "boll_position": 0.6361922205359274,
-    "return_5d_pct": -0.57985257985258,
-    "return_20d_pct": 1.6325915507108046,
-    "volume_ratio_5d": 0.83
+    "trend": "downtrend",
+    "ma5": 199.91199999999998,
+    "ma10": 201.374,
+    "ma20": 199.921,
+    "ma60": 201.5925,
+    "rsi14": 45.6,
+    "macd_dif": -0.5244815374224459,
+    "macd_dea": -0.4454032926654381,
+    "macd_hist": -0.1581564895140155,
+    "atr14_pct": 3.5606298294899514,
+    "boll_position": 0.3237688045694239,
+    "return_5d_pct": -0.645942672587807,
+    "return_20d_pct": -0.7060722211014725,
+    "volume_ratio_5d": 0.82
   },
   "industry": {
     "name": "金融科技/AI",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -3.57,
-    "return_20d_pct": -6.34,
-    "return_60d_pct": -22.15,
-    "relative_strength_20d_pct": 6.37
+    "return_5d_pct": -2.18,
+    "return_20d_pct": -3.6,
+    "return_60d_pct": -21.34,
+    "relative_strength_20d_pct": 0.88
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,17 +147,17 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 23.3,
-      "average_return_pct": -1.86,
-      "median_return_pct": -2.94,
-      "best_return_pct": 12.86,
-      "worst_return_pct": -9.16
+      "up_probability_pct": 40.0,
+      "average_return_pct": 0.1,
+      "median_return_pct": -0.78,
+      "best_return_pct": 14.76,
+      "worst_return_pct": -6.44
     },
     "horizon_5d": {
-      "up_probability_pct": 36.7,
-      "average_return_pct": -1.86,
-      "median_return_pct": -2.01,
-      "best_return_pct": 10.8,
+      "up_probability_pct": 46.7,
+      "average_return_pct": -0.55,
+      "median_return_pct": -0.37,
+      "best_return_pct": 19.18,
       "worst_return_pct": -12.74
     }
   },
@@ -279,8 +279,14 @@
   "reasons": [
     {
       "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    },
+    {
+      "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 40.0%，波动偏高。",
+      "detail": "20日年化波动率 41.2%，波动偏高。",
       "contribution": -5.0
     }
   ],

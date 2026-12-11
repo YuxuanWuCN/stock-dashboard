@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-10 17:37:45+08:00",
-  "trade_date": "2026-12-10",
+  "generated_at": "2026-12-11 19:11:21+08:00",
+  "trade_date": "2026-12-11",
   "code": "002747",
   "name": "埃斯顿",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 68.3,
-    "risk": 49.4,
-    "technical": 83.0,
-    "industry": 35.8,
+    "risk_adjusted": 59.4,
+    "risk": 49.8,
+    "technical": 63.0,
+    "industry": 32.6,
     "leading": 50.0
   },
   "leading": {
@@ -42,7 +42,7 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-10 17:36:05"
+    "updated_at": "2026-12-11 19:09:48"
   },
   "nale_network": {
     "sector_name": "工业机器人整机",
@@ -70,34 +70,34 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 77.28,
+    "annualized_volatility_20d_pct": 76.76,
     "max_drawdown_60d_pct": -22.57,
-    "atr14_pct": 6.15,
+    "atr14_pct": 6.1,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 73.4,
-        "value": 77.28
+        "score": 74.0,
+        "value": 76.76
       },
       {
         "name": "60日最大回撤",
-        "score": 37.6,
+        "score": 38.7,
         "value": -22.57
       },
       {
         "name": "ATR百分比",
-        "score": 68.2,
-        "value": 6.15
+        "score": 67.1,
+        "value": 6.1
       },
       {
         "name": "量价异常",
-        "score": 42.8,
-        "value": 0.88
+        "score": 35.8,
+        "value": 0.86
       },
       {
         "name": "行业波动",
-        "score": 0.6,
-        "value": 37.82
+        "score": 6.4,
+        "value": 37.5
       }
     ]
   },
@@ -117,29 +117,29 @@
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 27.57,
-    "ma10": 28.478999999999996,
-    "ma20": 27.378499999999995,
-    "ma60": 28.006333333333334,
-    "rsi14": 48.8,
-    "macd_dif": -0.038704359797122834,
-    "macd_dea": -0.06294033839025165,
-    "macd_hist": 0.04847195718625763,
-    "atr14_pct": 6.149825900580172,
-    "boll_position": 0.5346611403917106,
-    "return_5d_pct": -5.217988328183997,
-    "return_20d_pct": -7.813021702838063,
-    "volume_ratio_5d": 0.88
+    "trend": "downtrend",
+    "ma5": 27.474,
+    "ma10": 28.441000000000003,
+    "ma20": 27.287,
+    "ma60": 27.968333333333337,
+    "rsi14": 47.4,
+    "macd_dif": -0.08883407271311583,
+    "macd_dea": -0.06811908581522416,
+    "macd_hist": -0.04142997379578334,
+    "atr14_pct": 6.102017975028457,
+    "boll_position": 0.4896934512288837,
+    "return_5d_pct": -1.7328519855595692,
+    "return_20d_pct": -6.299483648881243,
+    "volume_ratio_5d": 0.86
   },
   "industry": {
     "name": "工业机器人整机",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -3.57,
-    "return_20d_pct": -6.34,
-    "return_60d_pct": -22.15,
-    "relative_strength_20d_pct": -3.08
+    "return_5d_pct": -2.18,
+    "return_20d_pct": -3.6,
+    "return_60d_pct": -21.34,
+    "relative_strength_20d_pct": -4.72
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,16 +147,16 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 43.3,
-      "average_return_pct": -0.63,
-      "median_return_pct": -1.76,
+      "up_probability_pct": 46.7,
+      "average_return_pct": -0.19,
+      "median_return_pct": -0.87,
       "best_return_pct": 16.77,
       "worst_return_pct": -21.21
     },
     "horizon_5d": {
-      "up_probability_pct": 43.3,
-      "average_return_pct": 1.78,
-      "median_return_pct": -2.43,
+      "up_probability_pct": 40.0,
+      "average_return_pct": 1.75,
+      "median_return_pct": -1.98,
       "best_return_pct": 39.21,
       "worst_return_pct": -26.21
     }
@@ -297,6 +297,12 @@
   "reasons": [
     {
       "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    },
+    {
+      "type": "negative",
       "title": "近期回撤较大",
       "detail": "近60日最大回撤 22.6%，风险偏高。",
       "contribution": -7.0
@@ -310,7 +316,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 77.3%，波动偏高。",
+      "detail": "20日年化波动率 76.8%，波动偏高。",
       "contribution": -5.0
     }
   ],
