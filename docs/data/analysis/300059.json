@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-11 19:11:21+08:00",
-  "trade_date": "2026-12-11",
+  "generated_at": "2026-12-14 18:26:36+08:00",
+  "trade_date": "2026-12-14",
   "code": "300059",
   "name": "东方财富",
   "type": "stock",
@@ -17,9 +17,9 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 63.4,
-    "risk": 34.6,
-    "technical": 71.0,
+    "risk_adjusted": 67.0,
+    "risk": 21.9,
+    "technical": 63.0,
     "industry": 50.0,
     "leading": 50.0
   },
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-11 18:28:10"
+    "updated_at": "2026-12-14 18:19:49"
   },
   "nale_network": {
     "sector_name": "券商",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 80.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [
       {
@@ -81,7 +81,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -93,11 +93,11 @@
     "label": "低风险",
     "annualized_volatility_20d_pct": 37.68,
     "max_drawdown_60d_pct": -8.7,
-    "atr14_pct": 2.41,
+    "atr14_pct": 2.3,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 30.1,
+        "score": 30.6,
         "value": 37.68
       },
       {
@@ -107,18 +107,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 17.9,
-        "value": 2.41
+        "score": 15.6,
+        "value": 2.3
       },
       {
         "name": "量价异常",
-        "score": 60.7,
-        "value": 0.77
+        "score": 74.0,
+        "value": 0.7
       },
       {
         "name": "行业波动",
-        "score": 94.8,
-        "value": 37.68
+        "score": 3.5,
+        "value": 36.58
       }
     ]
   },
@@ -133,34 +133,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "range",
-    "ma5": 18.264000000000003,
-    "ma10": 18.379,
-    "ma20": 18.333000000000002,
-    "ma60": 18.287333333333333,
-    "rsi14": 46.9,
-    "macd_dif": -0.03615240761940086,
-    "macd_dea": -0.016811463233908017,
-    "macd_hist": -0.03868188877098569,
-    "atr14_pct": 2.4089003970169607,
-    "boll_position": 0.3827458284439004,
-    "return_5d_pct": 0.4977876106194934,
-    "return_20d_pct": -0.6560962274466786,
-    "volume_ratio_5d": 0.77
+    "ma5": 18.256,
+    "ma10": 18.302999999999997,
+    "ma20": 18.326500000000003,
+    "ma60": 18.285500000000003,
+    "rsi14": 47.4,
+    "macd_dif": -0.04245472066699918,
+    "macd_dea": -0.021940114595560917,
+    "macd_hist": -0.041029212142876526,
+    "atr14_pct": 2.2959433406688743,
+    "boll_position": 0.40931757514129424,
+    "return_5d_pct": -0.21929824561403022,
+    "return_20d_pct": -0.7092198581560183,
+    "volume_ratio_5d": 0.7
   },
   "industry": {
     "name": "券商",
-    "reference_type": "none",
-    "benchmark_code": null,
-    "return_5d_pct": null,
-    "return_20d_pct": null,
-    "return_60d_pct": null,
-    "relative_strength_20d_pct": null
+    "reference_type": "index",
+    "benchmark_code": "399001",
+    "return_5d_pct": -0.16,
+    "return_20d_pct": -2.59,
+    "return_60d_pct": -21.54,
+    "relative_strength_20d_pct": -0.65
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -169,15 +169,15 @@
     "confidence": "medium",
     "horizon_3d": {
       "up_probability_pct": 50.0,
-      "average_return_pct": 0.05,
+      "average_return_pct": 0.07,
       "median_return_pct": 0.08,
       "best_return_pct": 9.09,
-      "worst_return_pct": -6.69
+      "worst_return_pct": -4.39
     },
     "horizon_5d": {
-      "up_probability_pct": 30.0,
-      "average_return_pct": -0.27,
-      "median_return_pct": -0.98,
+      "up_probability_pct": 36.7,
+      "average_return_pct": -0.33,
+      "median_return_pct": -0.72,
       "best_return_pct": 16.5,
       "worst_return_pct": -7.58
     }

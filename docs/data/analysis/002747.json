@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-11 19:11:21+08:00",
-  "trade_date": "2026-12-11",
+  "generated_at": "2026-12-14 18:26:36+08:00",
+  "trade_date": "2026-12-14",
   "code": "002747",
   "name": "埃斯顿",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 59.4,
-    "risk": 49.8,
-    "technical": 63.0,
-    "industry": 32.6,
+    "risk_adjusted": 72.0,
+    "risk": 47.5,
+    "technical": 88.0,
+    "industry": 50.0,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-11 19:09:48"
+    "updated_at": "2026-12-14 18:24:50"
   },
   "nale_network": {
     "sector_name": "工业机器人整机",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,14 +70,14 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 76.76,
+    "annualized_volatility_20d_pct": 74.44,
     "max_drawdown_60d_pct": -22.57,
-    "atr14_pct": 6.1,
+    "atr14_pct": 5.92,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 74.0,
-        "value": 76.76
+        "score": 73.4,
+        "value": 74.44
       },
       {
         "name": "60日最大回撤",
@@ -86,18 +86,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 67.1,
-        "value": 6.1
+        "score": 65.3,
+        "value": 5.92
       },
       {
         "name": "量价异常",
-        "score": 35.8,
-        "value": 0.86
+        "score": 22.0,
+        "value": 0.9
       },
       {
         "name": "行业波动",
-        "score": 6.4,
-        "value": 37.5
+        "score": 3.5,
+        "value": 36.58
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "downtrend",
-    "ma5": 27.474,
-    "ma10": 28.441000000000003,
-    "ma20": 27.287,
-    "ma60": 27.968333333333337,
-    "rsi14": 47.4,
-    "macd_dif": -0.08883407271311583,
-    "macd_dea": -0.06811908581522416,
-    "macd_hist": -0.04142997379578334,
-    "atr14_pct": 6.102017975028457,
-    "boll_position": 0.4896934512288837,
-    "return_5d_pct": -1.7328519855595692,
-    "return_20d_pct": -6.299483648881243,
-    "volume_ratio_5d": 0.86
+    "trend": "range",
+    "ma5": 27.646000000000004,
+    "ma10": 28.163,
+    "ma20": 27.293,
+    "ma60": 27.9465,
+    "rsi14": 48.9,
+    "macd_dif": -0.09837918459511741,
+    "macd_dea": -0.0741711042699541,
+    "macd_hist": -0.04841616065032661,
+    "atr14_pct": 5.923702687466904,
+    "boll_position": 0.5441258985060756,
+    "return_5d_pct": 3.218562874251485,
+    "return_20d_pct": 0.43699927166787056,
+    "volume_ratio_5d": 0.9
   },
   "industry": {
     "name": "工业机器人整机",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -2.18,
-    "return_20d_pct": -3.6,
-    "return_60d_pct": -21.34,
-    "relative_strength_20d_pct": -4.72
+    "return_5d_pct": -0.16,
+    "return_20d_pct": -2.59,
+    "return_60d_pct": -21.54,
+    "relative_strength_20d_pct": 0.5
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,17 +147,17 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 46.7,
-      "average_return_pct": -0.19,
-      "median_return_pct": -0.87,
-      "best_return_pct": 16.77,
+      "up_probability_pct": 43.3,
+      "average_return_pct": -0.5,
+      "median_return_pct": -1.41,
+      "best_return_pct": 27.26,
       "worst_return_pct": -21.21
     },
     "horizon_5d": {
-      "up_probability_pct": 40.0,
-      "average_return_pct": 1.75,
-      "median_return_pct": -1.98,
-      "best_return_pct": 39.21,
+      "up_probability_pct": 46.7,
+      "average_return_pct": 0.45,
+      "median_return_pct": -1.76,
+      "best_return_pct": 20.89,
       "worst_return_pct": -26.21
     }
   },
@@ -297,12 +297,6 @@
   "reasons": [
     {
       "type": "negative",
-      "title": "趋势偏弱",
-      "detail": "价格低于主要均线，短期承压。",
-      "contribution": -8.0
-    },
-    {
-      "type": "negative",
       "title": "近期回撤较大",
       "detail": "近60日最大回撤 22.6%，风险偏高。",
       "contribution": -7.0
@@ -316,7 +310,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 76.8%，波动偏高。",
+      "detail": "20日年化波动率 74.4%，波动偏高。",
       "contribution": -5.0
     }
   ],
