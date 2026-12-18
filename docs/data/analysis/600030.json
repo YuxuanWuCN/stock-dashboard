@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-14 18:26:36+08:00",
-  "trade_date": "2026-12-14",
+  "generated_at": "2026-12-18 14:12:26+08:00",
+  "trade_date": "2026-12-17",
   "code": "600030",
   "name": "中信证券",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 85.6,
-    "risk": 12.3,
-    "technical": 98.0,
-    "industry": 53.1,
+    "risk_adjusted": 64.8,
+    "risk": 12.8,
+    "technical": 63.0,
+    "industry": 45.7,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-14 18:20:50"
+    "updated_at": "2026-12-18 14:06:46"
   },
   "nale_network": {
     "sector_name": "券商",
-    "sector_breadth_pct": 80.0,
-    "tier_role": "core_mid",
+    "sector_breadth_pct": 20.0,
+    "tier_role": "neutral",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.3,
-    "spillover_prob_5d_pct": 2.0,
+    "spillover_return_5d_pct": 0.0,
+    "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [
       {
@@ -61,17 +61,17 @@
       {
         "code": "300059",
         "name": "东方财富",
-        "corr": 0.84
+        "corr": 0.83
       },
       {
         "code": "601066",
         "name": "中信建投",
-        "corr": 0.81
+        "corr": 0.8
       },
       {
         "code": "601211",
         "name": "国泰君安",
-        "corr": 0.79
+        "corr": 0.8
       }
     ],
     "corr_missing_evidence_count": 0,
@@ -81,7 +81,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.26,
+      "peak_spillover_return_pct": 0.0,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -91,14 +91,14 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 23.96,
+    "annualized_volatility_20d_pct": 24.03,
     "max_drawdown_60d_pct": -9.63,
-    "atr14_pct": 1.66,
+    "atr14_pct": 1.56,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 9.8,
-        "value": 23.96
+        "score": 9.2,
+        "value": 24.03
       },
       {
         "name": "60日最大回撤",
@@ -108,17 +108,17 @@
       {
         "name": "ATR百分比",
         "score": 7.5,
-        "value": 1.66
+        "value": 1.56
       },
       {
         "name": "量价异常",
-        "score": 54.3,
-        "value": 0.79
+        "score": 63.0,
+        "value": 0.72
       },
       {
         "name": "行业波动",
-        "score": 3.5,
-        "value": 36.58
+        "score": 2.3,
+        "value": 36.47
       }
     ]
   },
@@ -133,57 +133,64 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.26,
+    "peak_spillover_return_pct": 0.0,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 25.372000000000003,
-    "ma10": 25.471,
-    "ma20": 25.394,
-    "ma60": 25.645666666666667,
-    "rsi14": 49.6,
-    "macd_dif": -0.03282210461005164,
-    "macd_dea": -0.037592210303132215,
-    "macd_hist": 0.009540211386161151,
-    "atr14_pct": 1.6621306282564026,
-    "boll_position": 0.5296806068710732,
-    "return_5d_pct": 0.3154574132492094,
-    "return_20d_pct": 0.992457324335061,
-    "volume_ratio_5d": 0.79
+    "trend": "downtrend",
+    "ma5": 25.268,
+    "ma10": 25.307,
+    "ma20": 25.4025,
+    "ma60": 25.58216666666667,
+    "rsi14": 45.6,
+    "macd_dif": -0.06836983982087474,
+    "macd_dea": -0.04844384607409013,
+    "macd_hist": -0.03985198749356923,
+    "atr14_pct": 1.5550080770938395,
+    "boll_position": 0.3607884137203012,
+    "return_5d_pct": -1.0993325480957883,
+    "return_20d_pct": 0.0,
+    "volume_ratio_5d": 0.72
   },
   "industry": {
     "name": "券商",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -0.16,
-    "return_20d_pct": -2.59,
-    "return_60d_pct": -21.54,
-    "relative_strength_20d_pct": 1.05
+    "return_5d_pct": 0.17,
+    "return_20d_pct": 2.17,
+    "return_60d_pct": -19.63,
+    "relative_strength_20d_pct": -2.17
   },
   "similarity": {
     "method": "standardized_knn_v1",
-    "sample_size": 30,
+    "sample_size": 29,
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 36.7,
-      "average_return_pct": -0.71,
-      "median_return_pct": -1.35,
+      "up_probability_pct": 37.9,
+      "average_return_pct": -0.29,
+      "median_return_pct": -0.39,
       "best_return_pct": 8.59,
       "worst_return_pct": -6.57
     },
     "horizon_5d": {
-      "up_probability_pct": 33.3,
-      "average_return_pct": -0.36,
-      "median_return_pct": -0.95,
+      "up_probability_pct": 27.6,
+      "average_return_pct": -0.43,
+      "median_return_pct": -0.97,
       "best_return_pct": 9.1,
       "worst_return_pct": -5.22
     }
   },
   "fundamental": null,
-  "reasons": [],
+  "reasons": [
+    {
+      "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    }
+  ],
   "kline_file": "../kline/600030.json",
   "disclaimer": "基于历史日线的统计分析，仅用于学习和研究，不构成投资建议或收益保证。"
 }

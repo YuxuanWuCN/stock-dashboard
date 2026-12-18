@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-14 18:26:36+08:00",
-  "trade_date": "2026-12-14",
+  "generated_at": "2026-12-18 14:12:26+08:00",
+  "trade_date": "2026-12-17",
   "code": "300002",
   "name": "神州泰岳",
   "type": "stock",
@@ -17,8 +17,8 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 62.8,
-    "risk": 32.5,
+    "risk_adjusted": 63.5,
+    "risk": 29.6,
     "technical": 74.0,
     "industry": 35.0,
     "leading": 50.0
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-14 18:24:35"
+    "updated_at": "2026-12-18 14:10:38"
   },
   "nale_network": {
     "sector_name": "游戏/软件",
-    "sector_breadth_pct": 100.0,
-    "tier_role": "core_mid",
+    "sector_breadth_pct": 0.0,
+    "tier_role": "neutral",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.3,
-    "spillover_prob_5d_pct": 2.0,
+    "spillover_return_5d_pct": 0.0,
+    "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.26,
+      "peak_spillover_return_pct": 0.0,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,34 +70,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 37.44,
+    "annualized_volatility_20d_pct": 37.38,
     "max_drawdown_60d_pct": -17.31,
-    "atr14_pct": 3.78,
+    "atr14_pct": 3.45,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 29.5,
-        "value": 37.44
+        "score": 28.3,
+        "value": 37.38
       },
       {
         "name": "60日最大回撤",
-        "score": 27.2,
+        "score": 26.6,
         "value": -17.31
       },
       {
         "name": "ATR百分比",
-        "score": 34.7,
-        "value": 3.78
+        "score": 33.5,
+        "value": 3.45
       },
       {
         "name": "量价异常",
-        "score": 94.2,
-        "value": 1.47
+        "score": 74.0,
+        "value": 1.33
       },
       {
         "name": "行业波动",
-        "score": 3.5,
-        "value": 36.58
+        "score": 2.3,
+        "value": 36.47
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.26,
+    "peak_spillover_return_pct": 0.0,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 7.162000000000001,
-    "ma10": 7.317,
-    "ma20": 7.462000000000001,
-    "ma60": 7.8355,
-    "rsi14": 41.6,
-    "macd_dif": -0.20807323141664025,
-    "macd_dea": -0.17785080440929105,
-    "macd_hist": -0.0604448540146984,
-    "atr14_pct": 3.776203455080335,
-    "boll_position": 0.26697307911643037,
-    "return_5d_pct": 0.1386962552011095,
-    "return_20d_pct": -9.637046307884866,
-    "volume_ratio_5d": 1.47
+    "ma5": 7.15,
+    "ma10": 7.1949999999999985,
+    "ma20": 7.359,
+    "ma60": 7.789166666666666,
+    "rsi14": 40.3,
+    "macd_dif": -0.19410656897270862,
+    "macd_dea": -0.18797621969786724,
+    "macd_hist": -0.012260698549682758,
+    "atr14_pct": 3.4457314238765218,
+    "boll_position": 0.26714935193805334,
+    "return_5d_pct": 0.561797752808979,
+    "return_20d_pct": -8.087291399229779,
+    "volume_ratio_5d": 1.33
   },
   "industry": {
     "name": "游戏/软件",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -0.16,
-    "return_20d_pct": -2.59,
-    "return_60d_pct": -21.54,
-    "relative_strength_20d_pct": -9.58
+    "return_5d_pct": 0.17,
+    "return_20d_pct": 2.17,
+    "return_60d_pct": -19.63,
+    "relative_strength_20d_pct": -10.26
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,18 +147,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 40.0,
-      "average_return_pct": -0.11,
-      "median_return_pct": -0.98,
-      "best_return_pct": 12.27,
-      "worst_return_pct": -6.15
+      "up_probability_pct": 33.3,
+      "average_return_pct": -0.38,
+      "median_return_pct": -1.12,
+      "best_return_pct": 10.98,
+      "worst_return_pct": -9.41
     },
     "horizon_5d": {
       "up_probability_pct": 40.0,
-      "average_return_pct": -0.38,
+      "average_return_pct": -0.19,
       "median_return_pct": -0.51,
       "best_return_pct": 10.84,
-      "worst_return_pct": -8.34
+      "worst_return_pct": -12.21
     }
   },
   "fundamental": {

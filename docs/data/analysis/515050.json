@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-14 18:26:36+08:00",
-  "trade_date": "2026-12-14",
+  "generated_at": "2026-12-18 14:12:26+08:00",
+  "trade_date": "2026-12-17",
   "code": "515050",
   "name": "5GETF",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 57.8,
-    "risk": 57.7,
-    "technical": 80.0,
-    "industry": 55.1,
+    "risk_adjusted": 59.8,
+    "risk": 54.2,
+    "technical": 98.0,
+    "industry": 65.0,
     "leading": 50.0
   },
   "leading": {
@@ -46,15 +46,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-14 18:24:57"
+    "updated_at": "2026-12-18 14:10:54"
   },
   "nale_network": {
     "sector_name": "通信与5G",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -64,7 +64,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -74,14 +74,14 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 63.44,
+    "annualized_volatility_20d_pct": 61.87,
     "max_drawdown_60d_pct": -46.3,
-    "atr14_pct": 5.94,
+    "atr14_pct": 5.36,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 56.6,
-        "value": 63.44
+        "score": 57.2,
+        "value": 61.87
       },
       {
         "name": "60日最大回撤",
@@ -90,18 +90,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 66.5,
-        "value": 5.94
+        "score": 63.6,
+        "value": 5.36
       },
       {
         "name": "量价异常",
-        "score": 56.1,
-        "value": 0.78
+        "score": 27.2,
+        "value": 0.89
       },
       {
         "name": "行业波动",
-        "score": 3.5,
-        "value": 36.58
+        "score": 2.3,
+        "value": 36.47
       }
     ]
   },
@@ -116,34 +116,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "downtrend",
-    "ma5": 0.6279999999999999,
-    "ma10": 0.651,
-    "ma20": 0.6329999999999999,
-    "ma60": 0.7681666666666668,
-    "rsi14": 41.9,
-    "macd_dif": -0.021727320185114585,
-    "macd_dea": -0.025395275746968097,
-    "macd_hist": 0.007335911123707024,
-    "atr14_pct": 5.93545362782982,
-    "boll_position": 0.4174765336306642,
-    "return_5d_pct": 0.0,
-    "return_20d_pct": 1.6393442622950838,
-    "volume_ratio_5d": 0.78
+    "trend": "range",
+    "ma5": 0.6359999999999999,
+    "ma10": 0.636,
+    "ma20": 0.6399999999999999,
+    "ma60": 0.7491666666666666,
+    "rsi14": 50.0,
+    "macd_dif": -0.015289478045213079,
+    "macd_dea": -0.021651538741258417,
+    "macd_hist": 0.012724121392090677,
+    "atr14_pct": 5.355954237643255,
+    "boll_position": 0.6345954755145335,
+    "return_5d_pct": 4.761904761904767,
+    "return_20d_pct": 10.000000000000009,
+    "volume_ratio_5d": 0.89
   },
   "industry": {
     "name": "通信与5G",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -0.16,
-    "return_20d_pct": -2.59,
-    "return_60d_pct": -21.54,
-    "relative_strength_20d_pct": 1.7
+    "return_5d_pct": 0.17,
+    "return_20d_pct": 2.17,
+    "return_60d_pct": -19.63,
+    "relative_strength_20d_pct": 7.83
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -152,27 +152,21 @@
     "confidence": "medium",
     "horizon_3d": {
       "up_probability_pct": 33.3,
-      "average_return_pct": -1.13,
-      "median_return_pct": -1.26,
-      "best_return_pct": 15.0,
+      "average_return_pct": -2.14,
+      "median_return_pct": -2.16,
+      "best_return_pct": 12.66,
       "worst_return_pct": -16.98
     },
     "horizon_5d": {
-      "up_probability_pct": 43.3,
-      "average_return_pct": -0.75,
-      "median_return_pct": -1.8,
-      "best_return_pct": 16.67,
-      "worst_return_pct": -15.28
+      "up_probability_pct": 36.7,
+      "average_return_pct": -2.1,
+      "median_return_pct": -2.21,
+      "best_return_pct": 15.97,
+      "worst_return_pct": -14.29
     }
   },
   "fundamental": null,
   "reasons": [
-    {
-      "type": "negative",
-      "title": "趋势偏弱",
-      "detail": "价格低于主要均线，短期承压。",
-      "contribution": -8.0
-    },
     {
       "type": "negative",
       "title": "近期回撤较大",
@@ -188,7 +182,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 63.4%，波动偏高。",
+      "detail": "20日年化波动率 61.9%，波动偏高。",
       "contribution": -5.0
     }
   ],

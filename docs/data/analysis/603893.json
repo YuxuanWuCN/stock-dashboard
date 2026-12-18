@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-14 18:26:36+08:00",
-  "trade_date": "2026-12-14",
+  "generated_at": "2026-12-18 14:12:26+08:00",
+  "trade_date": "2026-12-17",
   "code": "603893",
   "name": "瑞芯微",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 70.6,
-    "risk": 53.9,
-    "technical": 80.0,
-    "industry": 57.0,
+    "risk_adjusted": 70.3,
+    "risk": 54.7,
+    "technical": 93.0,
+    "industry": 65.0,
     "leading": 50.0
   },
   "leading": {
@@ -45,15 +45,20 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-14 18:24:38"
+    "updated_at": "2026-12-18 14:10:40"
   },
   "nale_network": {
     "sector_name": "AIoT芯片",
     "sector_breadth_pct": 100.0,
-    "tier_role": "core_mid",
-    "leader_stock": null,
-    "spillover_return_5d_pct": 0.3,
-    "spillover_prob_5d_pct": 2.0,
+    "tier_role": "leader",
+    "leader_stock": {
+      "code": "603893",
+      "name": "瑞芯微",
+      "change_pct": 6.959051241888571,
+      "is_limit_up": false
+    },
+    "spillover_return_5d_pct": 0.0,
+    "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -63,7 +68,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.26,
+      "peak_spillover_return_pct": 0.0,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -73,14 +78,14 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 88.97,
+    "annualized_volatility_20d_pct": 88.84,
     "max_drawdown_60d_pct": -23.32,
-    "atr14_pct": 7.22,
+    "atr14_pct": 6.45,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 86.1,
-        "value": 88.97
+        "score": 86.7,
+        "value": 88.84
       },
       {
         "name": "60日最大回撤",
@@ -89,18 +94,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 83.2,
-        "value": 7.22
+        "score": 81.5,
+        "value": 6.45
       },
       {
         "name": "量价异常",
-        "score": 5.2,
-        "value": 1.01
+        "score": 16.2,
+        "value": 0.94
       },
       {
         "name": "行业波动",
-        "score": 3.5,
-        "value": 36.58
+        "score": 2.3,
+        "value": 36.47
       }
     ]
   },
@@ -115,34 +120,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.26,
+    "peak_spillover_return_pct": 0.0,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "uptrend",
-    "ma5": 221.08,
-    "ma10": 223.525,
-    "ma20": 212.6395,
-    "ma60": 204.67033333333333,
-    "rsi14": 49.8,
-    "macd_dif": 4.1503776108852435,
-    "macd_dea": 5.147695491846286,
-    "macd_hist": -1.9946357619220851,
-    "atr14_pct": 7.216002357902461,
-    "boll_position": 0.5115984159588699,
-    "return_5d_pct": -3.435010861694421,
-    "return_20d_pct": 2.2866730584851336,
-    "volume_ratio_5d": 1.01
+    "ma5": 221.796,
+    "ma10": 223.544,
+    "ma20": 217.25549999999998,
+    "ma60": 207.137,
+    "rsi14": 59.5,
+    "macd_dif": 5.45254628282521,
+    "macd_dea": 4.928229569575014,
+    "macd_hist": 1.048633426500393,
+    "atr14_pct": 6.4524371085444,
+    "boll_position": 0.8582977422995017,
+    "return_5d_pct": 10.331456005908969,
+    "return_20d_pct": 26.16797761706171,
+    "volume_ratio_5d": 0.94
   },
   "industry": {
     "name": "AIoT芯片",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -0.16,
-    "return_20d_pct": -2.59,
-    "return_60d_pct": -21.54,
-    "relative_strength_20d_pct": 2.35
+    "return_5d_pct": 0.17,
+    "return_20d_pct": 2.17,
+    "return_60d_pct": -19.63,
+    "relative_strength_20d_pct": 23.99
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -150,18 +155,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 56.7,
-      "average_return_pct": 2.31,
-      "median_return_pct": 1.33,
-      "best_return_pct": 20.24,
-      "worst_return_pct": -13.01
+      "up_probability_pct": 40.0,
+      "average_return_pct": -1.38,
+      "median_return_pct": -3.02,
+      "best_return_pct": 20.08,
+      "worst_return_pct": -13.05
     },
     "horizon_5d": {
-      "up_probability_pct": 40.0,
-      "average_return_pct": 1.98,
-      "median_return_pct": -1.31,
-      "best_return_pct": 29.55,
-      "worst_return_pct": -13.75
+      "up_probability_pct": 53.3,
+      "average_return_pct": -0.18,
+      "median_return_pct": 1.37,
+      "best_return_pct": 16.88,
+      "worst_return_pct": -16.46
     }
   },
   "fundamental": {
@@ -313,7 +318,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 89.0%，波动偏高。",
+      "detail": "20日年化波动率 88.8%，波动偏高。",
       "contribution": -5.0
     }
   ],
