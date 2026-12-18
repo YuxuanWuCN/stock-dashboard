@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-18 14:12:26+08:00",
-  "trade_date": "2026-12-17",
+  "generated_at": "2026-12-18 18:36:50+08:00",
+  "trade_date": "2026-12-18",
   "code": "002409",
   "name": "雅克科技",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 59.7,
-    "risk": 68.0,
-    "technical": 90.0,
-    "industry": 55.8,
+    "risk_adjusted": 62.3,
+    "risk": 68.2,
+    "technical": 80.0,
+    "industry": 65.0,
     "leading": 50.0
   },
   "leading": {
@@ -45,7 +45,7 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-18 14:10:39"
+    "updated_at": "2026-12-18 18:35:04"
   },
   "nale_network": {
     "sector_name": "半导体材料",
@@ -73,14 +73,14 @@
   "risk": {
     "level": "high",
     "label": "高风险",
-    "annualized_volatility_20d_pct": 84.89,
+    "annualized_volatility_20d_pct": 78.54,
     "max_drawdown_60d_pct": -48.24,
-    "atr14_pct": 6.78,
+    "atr14_pct": 6.74,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 82.1,
-        "value": 84.89
+        "score": 79.8,
+        "value": 78.54
       },
       {
         "name": "60日最大回撤",
@@ -89,18 +89,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 86.1,
-        "value": 6.78
+        "score": 83.8,
+        "value": 6.74
       },
       {
         "name": "量价异常",
-        "score": 37.0,
-        "value": 0.85
+        "score": 52.6,
+        "value": 0.76
       },
       {
         "name": "行业波动",
-        "score": 2.3,
-        "value": 36.47
+        "score": 0.6,
+        "value": 34.53
       }
     ]
   },
@@ -120,20 +120,20 @@
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 86.16799999999999,
-    "ma10": 86.808,
-    "ma20": 84.47900000000001,
-    "ma60": 95.03983333333332,
-    "rsi14": 48.7,
-    "macd_dif": -0.4895470376347646,
-    "macd_dea": -1.0924139030451339,
-    "macd_hist": 1.2057337308207385,
-    "atr14_pct": 6.778002084792795,
-    "boll_position": 0.5622198681377467,
-    "return_5d_pct": -5.096525096525106,
-    "return_20d_pct": 4.102129719264269,
-    "volume_ratio_5d": 0.85
+    "trend": "downtrend",
+    "ma5": 85.786,
+    "ma10": 86.42699999999999,
+    "ma20": 84.923,
+    "ma60": 94.20349999999999,
+    "rsi14": 46.6,
+    "macd_dif": -0.6365934792226398,
+    "macd_dea": -1.001249819905806,
+    "macd_hist": 0.7293126813663324,
+    "atr14_pct": 6.739246469070903,
+    "boll_position": 0.46748394049774716,
+    "return_5d_pct": -2.2191239688625464,
+    "return_20d_pct": 11.795961742826776,
+    "volume_ratio_5d": 0.76
   },
   "industry": {
     "name": "半导体材料",
@@ -142,7 +142,7 @@
     "return_5d_pct": 0.17,
     "return_20d_pct": 2.17,
     "return_60d_pct": -19.63,
-    "relative_strength_20d_pct": 1.93
+    "relative_strength_20d_pct": 6.37
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -150,16 +150,16 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 40.0,
-      "average_return_pct": -1.54,
-      "median_return_pct": -2.39,
+      "up_probability_pct": 43.3,
+      "average_return_pct": -1.05,
+      "median_return_pct": -1.77,
       "best_return_pct": 19.93,
       "worst_return_pct": -19.65
     },
     "horizon_5d": {
-      "up_probability_pct": 50.0,
-      "average_return_pct": -0.3,
-      "median_return_pct": -0.86,
+      "up_probability_pct": 53.3,
+      "average_return_pct": 0.03,
+      "median_return_pct": 0.6,
       "best_return_pct": 42.8,
       "worst_return_pct": -30.06
     }
@@ -300,6 +300,12 @@
   "reasons": [
     {
       "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    },
+    {
+      "type": "negative",
       "title": "近期回撤较大",
       "detail": "近60日最大回撤 48.2%，风险偏高。",
       "contribution": -7.0
@@ -313,7 +319,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 84.9%，波动偏高。",
+      "detail": "20日年化波动率 78.5%，波动偏高。",
       "contribution": -5.0
     }
   ],

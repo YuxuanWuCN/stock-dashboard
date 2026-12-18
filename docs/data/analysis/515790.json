@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-18 14:12:26+08:00",
-  "trade_date": "2026-12-17",
+  "generated_at": "2026-12-18 18:36:50+08:00",
+  "trade_date": "2026-12-18",
   "code": "515790",
   "name": "光伏ETF",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 53.4,
-    "risk": 29.3,
+    "risk_adjusted": 53.6,
+    "risk": 28.4,
     "technical": 73.0,
-    "industry": 42.6,
+    "industry": 39.1,
     "leading": 80.0
   },
   "leading": {
@@ -864,16 +864,17 @@
       85060.0,
       85160.0,
       89220.0,
-      90840.0
+      90840.0,
+      91500.0
     ],
     "momentum_metrics": {
-      "slope_pct": 0.89,
+      "slope_pct": 1.1,
       "momentum": "accelerating",
       "inflection_flag": "positive_reversal",
-      "latest_value": 90840.0,
+      "latest_value": 91500.0,
       "confidence": "high"
     },
-    "updated_at": "2026-12-18 14:10:54"
+    "updated_at": "2026-12-18 18:35:19"
   },
   "nale_network": {
     "sector_name": "光伏绿电",
@@ -901,14 +902,14 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 38.02,
+    "annualized_volatility_20d_pct": 36.86,
     "max_drawdown_60d_pct": -24.39,
-    "atr14_pct": 3.13,
+    "atr14_pct": 3.06,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 30.6,
-        "value": 38.02
+        "score": 29.5,
+        "value": 36.86
       },
       {
         "name": "60日最大回撤",
@@ -918,17 +919,17 @@
       {
         "name": "ATR百分比",
         "score": 29.5,
-        "value": 3.13
+        "value": 3.06
       },
       {
         "name": "量价异常",
-        "score": 31.8,
-        "value": 0.87
+        "score": 28.9,
+        "value": 0.84
       },
       {
         "name": "行业波动",
-        "score": 2.3,
-        "value": 36.47
+        "score": 0.6,
+        "value": 34.53
       }
     ]
   },
@@ -948,20 +949,20 @@
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 0.652,
-    "ma10": 0.6500000000000001,
-    "ma20": 0.65,
-    "ma60": 0.7056666666666666,
-    "rsi14": 44.6,
-    "macd_dif": -0.011236609771572814,
-    "macd_dea": -0.01457714567233111,
-    "macd_hist": 0.006681071801516593,
-    "atr14_pct": 3.1283314973312515,
-    "boll_position": 0.5,
+    "trend": "downtrend",
+    "ma5": 0.6519999999999999,
+    "ma10": 0.649,
+    "ma20": 0.6500000000000001,
+    "ma60": 0.7031666666666666,
+    "rsi14": 41.7,
+    "macd_dif": -0.011492017505396968,
+    "macd_dea": -0.013960120066964357,
+    "macd_hist": 0.004936205123134779,
+    "atr14_pct": 3.0618751326072946,
+    "boll_position": 0.33145003438500414,
     "return_5d_pct": 0.0,
-    "return_20d_pct": -1.5151515151515138,
-    "volume_ratio_5d": 0.87
+    "return_20d_pct": 0.0,
+    "volume_ratio_5d": 0.84
   },
   "industry": {
     "name": "光伏绿电",
@@ -970,7 +971,7 @@
     "return_5d_pct": 0.17,
     "return_20d_pct": 2.17,
     "return_60d_pct": -19.63,
-    "relative_strength_20d_pct": -3.69
+    "relative_strength_20d_pct": -5.43
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -978,18 +979,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 36.7,
-      "average_return_pct": -1.15,
-      "median_return_pct": -0.44,
+      "up_probability_pct": 33.3,
+      "average_return_pct": -0.9,
+      "median_return_pct": -0.45,
       "best_return_pct": 10.14,
-      "worst_return_pct": -7.69
+      "worst_return_pct": -7.84
     },
     "horizon_5d": {
       "up_probability_pct": 30.0,
-      "average_return_pct": -2.11,
-      "median_return_pct": -2.07,
+      "average_return_pct": -1.76,
+      "median_return_pct": -1.18,
       "best_return_pct": 5.8,
-      "worst_return_pct": -11.71
+      "worst_return_pct": -11.76
     }
   },
   "fundamental": null,
@@ -999,6 +1000,12 @@
       "title": "领先指标",
       "detail": "领先指标触底反转，供需拐点向上",
       "contribution": 60.0
+    },
+    {
+      "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
     },
     {
       "type": "negative",

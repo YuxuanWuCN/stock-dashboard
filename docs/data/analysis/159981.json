@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-18 14:12:26+08:00",
-  "trade_date": "2026-12-17",
+  "generated_at": "2026-12-18 18:36:50+08:00",
+  "trade_date": "2026-12-18",
   "code": "159981",
   "name": "能源化工ETF",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 90.9,
-    "risk": 15.9,
-    "technical": 93.0,
-    "industry": 65.0,
+    "risk_adjusted": 86.1,
+    "risk": 14.9,
+    "technical": 85.0,
+    "industry": 59.7,
     "leading": 50.0
   },
   "leading": {
@@ -42,20 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-18 14:11:46"
+    "updated_at": "2026-12-18 18:36:12"
   },
   "nale_network": {
     "sector_name": "能化商品",
     "sector_breadth_pct": 100.0,
-    "tier_role": "leader",
-    "leader_stock": {
-      "code": "159981",
-      "name": "能源化工ETF",
-      "change_pct": 5.056179775280904,
-      "is_limit_up": false
-    },
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "tier_role": "core_mid",
+    "leader_stock": null,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -65,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -77,11 +72,11 @@
     "label": "低风险",
     "annualized_volatility_20d_pct": 29.37,
     "max_drawdown_60d_pct": -12.37,
-    "atr14_pct": 2.51,
+    "atr14_pct": 2.47,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 16.8,
+        "score": 19.1,
         "value": 29.37
       },
       {
@@ -91,18 +86,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 19.7,
-        "value": 2.51
+        "score": 19.1,
+        "value": 2.47
       },
       {
         "name": "量价异常",
-        "score": 23.7,
-        "value": 0.9
+        "score": 11.0,
+        "value": 0.96
       },
       {
         "name": "行业波动",
-        "score": 2.3,
-        "value": 36.47
+        "score": 0.6,
+        "value": 34.53
       }
     ]
   },
@@ -117,25 +112,25 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "range",
-    "ma5": 1.8,
-    "ma10": 1.81,
-    "ma20": 1.7900000000000003,
-    "ma60": 1.8083333333333333,
-    "rsi14": 59.1,
-    "macd_dif": 0.0066126303375464435,
-    "macd_dea": 0.0032686574048674958,
-    "macd_hist": 0.006687945865357895,
-    "atr14_pct": 2.5136004991095855,
-    "boll_position": 0.9273738431706615,
-    "return_5d_pct": 0.5376344086021501,
-    "return_20d_pct": 8.720930232558155,
-    "volume_ratio_5d": 0.9
+    "ma5": 1.81,
+    "ma10": 1.8169999999999997,
+    "ma20": 1.7974999999999999,
+    "ma60": 1.8101666666666667,
+    "rsi14": 60.2,
+    "macd_dif": 0.012024891573111818,
+    "macd_dea": 0.00501990423851636,
+    "macd_hist": 0.014009974669190916,
+    "atr14_pct": 2.4736180901730247,
+    "boll_position": 0.9246713870316806,
+    "return_5d_pct": 2.7322404371584508,
+    "return_20d_pct": 8.670520231213864,
+    "volume_ratio_5d": 0.96
   },
   "industry": {
     "name": "能化商品",
@@ -144,7 +139,7 @@
     "return_5d_pct": 0.17,
     "return_20d_pct": 2.17,
     "return_60d_pct": -19.63,
-    "relative_strength_20d_pct": 6.55
+    "relative_strength_20d_pct": 3.24
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -152,16 +147,16 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 40.0,
-      "average_return_pct": -0.59,
-      "median_return_pct": -0.31,
+      "up_probability_pct": 36.7,
+      "average_return_pct": -0.81,
+      "median_return_pct": -1.44,
       "best_return_pct": 9.03,
       "worst_return_pct": -10.06
     },
     "horizon_5d": {
-      "up_probability_pct": 60.0,
-      "average_return_pct": -0.08,
-      "median_return_pct": 1.11,
+      "up_probability_pct": 56.7,
+      "average_return_pct": -0.26,
+      "median_return_pct": 0.63,
       "best_return_pct": 7.74,
       "worst_return_pct": -9.5
     }
