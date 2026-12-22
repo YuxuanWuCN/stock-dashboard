@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-18 18:36:50+08:00",
-  "trade_date": "2026-12-18",
+  "generated_at": "2026-12-22 17:49:08+08:00",
+  "trade_date": "2026-12-22",
   "code": "601799",
   "name": "星宇股份",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 64.0,
-    "risk": 37.3,
-    "technical": 100.0,
-    "industry": 60.6,
+    "risk_adjusted": 59.8,
+    "risk": 38.6,
+    "technical": 85.0,
+    "industry": 73.0,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-18 18:35:10"
+    "updated_at": "2026-12-22 17:40:58"
   },
   "nale_network": {
     "sector_name": "汽车车灯",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,34 +70,34 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 40.75,
-    "max_drawdown_60d_pct": -21.04,
-    "atr14_pct": 3.89,
+    "annualized_volatility_20d_pct": 45.11,
+    "max_drawdown_60d_pct": -19.46,
+    "atr14_pct": 4.04,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 35.3,
-        "value": 40.75
+        "score": 40.5,
+        "value": 45.11
       },
       {
         "name": "60日最大回撤",
-        "score": 35.8,
-        "value": -21.04
+        "score": 31.8,
+        "value": -19.46
       },
       {
         "name": "ATR百分比",
-        "score": 40.5,
-        "value": 3.89
+        "score": 43.9,
+        "value": 4.04
       },
       {
         "name": "量价异常",
-        "score": 96.0,
-        "value": 1.49
+        "score": 96.5,
+        "value": 1.51
       },
       {
         "name": "行业波动",
         "score": 0.6,
-        "value": 34.53
+        "value": 34.29
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "range",
-    "ma5": 64.752,
-    "ma10": 62.197,
-    "ma20": 61.182,
-    "ma60": 65.63683333333333,
-    "rsi14": 55.9,
-    "macd_dif": -0.04593778735374343,
-    "macd_dea": -1.0627789550367974,
-    "macd_hist": 2.033682335366108,
-    "atr14_pct": 3.8909774379759274,
-    "boll_position": 0.8940953596162757,
-    "return_5d_pct": 8.452817605868624,
-    "return_20d_pct": 8.979728597755066,
-    "volume_ratio_5d": 1.49
+    "ma5": 67.24199999999999,
+    "ma10": 64.239,
+    "ma20": 62.074,
+    "ma60": 65.54816666666666,
+    "rsi14": 67.6,
+    "macd_dif": 0.9314804422888017,
+    "macd_dea": -0.43161189722308557,
+    "macd_hist": 2.7261846790237745,
+    "atr14_pct": 4.035276119356926,
+    "boll_position": 1.1267964589665247,
+    "return_5d_pct": 8.33587786259542,
+    "return_20d_pct": 16.042518397383464,
+    "volume_ratio_5d": 1.51
   },
   "industry": {
     "name": "汽车车灯",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": 0.17,
-    "return_20d_pct": 2.17,
-    "return_60d_pct": -19.63,
-    "relative_strength_20d_pct": 3.55
+    "return_5d_pct": 0.78,
+    "return_20d_pct": 3.62,
+    "return_60d_pct": -20.58,
+    "relative_strength_20d_pct": 12.11
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,164 +147,44 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 13.3,
-      "average_return_pct": -3.15,
-      "median_return_pct": -3.29,
-      "best_return_pct": 9.42,
-      "worst_return_pct": -12.32
+      "up_probability_pct": 16.7,
+      "average_return_pct": -2.96,
+      "median_return_pct": -2.76,
+      "best_return_pct": 8.32,
+      "worst_return_pct": -9.26
     },
     "horizon_5d": {
-      "up_probability_pct": 33.3,
-      "average_return_pct": -2.45,
-      "median_return_pct": -4.33,
-      "best_return_pct": 11.09,
-      "worst_return_pct": -12.3
+      "up_probability_pct": 30.0,
+      "average_return_pct": -2.92,
+      "median_return_pct": -4.61,
+      "best_return_pct": 11.39,
+      "worst_return_pct": -12.55
     }
   },
-  "fundamental": {
-    "schema_version": "2.0",
-    "report_date": "2026-03-31",
-    "score": 51.2,
-    "dimensions": {
-      "asset_quality": 50.0,
-      "liability_safety": 63.0,
-      "profit_quality": 30.0,
-      "cash_health": 65.0
-    },
-    "weights": {
-      "asset_quality": 0.3,
-      "liability_safety": 0.25,
-      "profit_quality": 0.25,
-      "cash_health": 0.2
-    },
-    "metrics": {
-      "total_assets": 19107069027.67,
-      "total_assets_yoy": 12.4706838624,
-      "inventory": 2317969411.65,
-      "prepayment": 29984948.11,
-      "receivable": 4053489242.63,
-      "inventory_prepay_ratio": 0.122884067480983,
-      "receivable_revenue": 3.2228408372445387,
-      "goodwill_equity": null,
-      "debt_ratio": 0.3943068522513595,
-      "short_debt_ratio": 0.001606798080906961,
-      "roe": 0.030696289045618,
-      "gross_margin": 8.93002773424627,
-      "deduct_ratio": 0.9770494278554526,
-      "netprofit_yoy": 10.2563798594,
-      "ocf_np_ratio": 1.1855481118911098,
-      "financing_debt": -0.01488797817011372,
-      "retained_profit_equity": 0.6280069609141382
-    },
-    "reasons": {
-      "asset_quality": [
-        {
-          "type": "positive",
-          "title": "资产稳步扩张",
-          "detail": "总资产同比 +12.5%，处于健康扩张区间。",
-          "contribution": 10.0
-        },
-        {
-          "type": "positive",
-          "title": "存货结构健康",
-          "detail": "存货+预付占总资产 12.3%，风险可控。",
-          "contribution": 5.0
-        },
-        {
-          "type": "negative",
-          "title": "应收占比偏高",
-          "detail": "应收账款/营收 322.3%，现金回收存在时滞。",
-          "contribution": -15.0
-        }
-      ],
-      "liability_safety": [
-        {
-          "type": "positive",
-          "title": "杠杆适中",
-          "detail": "资产负债率 39.4%，财务结构稳健。",
-          "contribution": 10.0
-        },
-        {
-          "type": "positive",
-          "title": "债务期限合理",
-          "detail": "短期有息负债占总负债 0.2%，期限结构良好。",
-          "contribution": 3.0
-        }
-      ],
-      "profit_quality": [
-        {
-          "type": "negative",
-          "title": "ROE 偏低",
-          "detail": "净资产收益率 3.1%，盈利能力弱。",
-          "contribution": -30.0
-        },
-        {
-          "type": "positive",
-          "title": "利润高增",
-          "detail": "净利润同比 +10.3%，盈利动能强。",
-          "contribution": 10.0
-        },
-        {
-          "type": "positive",
-          "title": "利润含金量高",
-          "detail": "扣非净利润占归母净利润 97.7%，主业盈利扎实。",
-          "contribution": 3.0
-        },
-        {
-          "type": "negative",
-          "title": "毛利率偏低",
-          "detail": "毛利率 8.9%，产品竞争力或成本控制存疑。",
-          "contribution": -8.0
-        },
-        {
-          "type": "positive",
-          "title": "利润留存形成资本垫",
-          "detail": "未分配利润/归母权益 62.8%，内生资本积累较充分。",
-          "contribution": 5.0
-        }
-      ],
-      "cash_health": [
-        {
-          "type": "positive",
-          "title": "现金流强劲",
-          "detail": "经营现金流/净利润 1.19，利润有真金白银支撑。",
-          "contribution": 12.0
-        },
-        {
-          "type": "positive",
-          "title": "融资依赖度低",
-          "detail": "筹资现金流占总负债 -1.5%，扩张主要靠内生。",
-          "contribution": 3.0
-        }
-      ]
-    },
-    "dual_view": {
-      "positive_view": "总资产同比 +12.5%，规模扩张有力；净利润同比 +10.3%；经营现金流/净利润 1.19，利润含金量高",
-      "negative_view": "应收账款/营收 322.3%，现金回收存在时滞",
-      "cycle_phase": "unknown",
-      "industry_return_60d_pct": null,
-      "cycle_observation_days": 0,
-      "cycle_note": "（未取得足够的真实行业周期数据，高库存不计为利好）"
-    },
-    "cached_at": "2026-08-21 10:15:57"
-  },
+  "fundamental": null,
   "reasons": [
     {
       "type": "negative",
       "title": "近期回撤较大",
-      "detail": "近60日最大回撤 21.0%，风险偏高。",
+      "detail": "近60日最大回撤 19.5%，风险偏高。",
       "contribution": -7.0
     },
     {
       "type": "negative",
       "title": "回撤风险",
-      "detail": "近60日最大回撤 21.0%，风险扣分。",
+      "detail": "近60日最大回撤 19.5%，风险扣分。",
       "contribution": -7.0
+    },
+    {
+      "type": "positive",
+      "title": "成交活跃",
+      "detail": "近5日量能为前期1.51倍。",
+      "contribution": 5.0
     },
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 40.8%，波动偏高。",
+      "detail": "20日年化波动率 45.1%，波动偏高。",
       "contribution": -5.0
     }
   ],

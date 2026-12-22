@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-18 18:36:50+08:00",
-  "trade_date": "2026-12-18",
+  "generated_at": "2026-12-22 17:49:08+08:00",
+  "trade_date": "2026-12-22",
   "code": "300033",
   "name": "同花顺",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 64.6,
-    "risk": 28.4,
+    "risk_adjusted": 67.0,
+    "risk": 25.6,
     "technical": 58.0,
-    "industry": 35.1,
+    "industry": 47.6,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-18 18:35:01"
+    "updated_at": "2026-12-22 17:37:04"
   },
   "nale_network": {
     "sector_name": "金融科技/AI",
-    "sector_breadth_pct": 100.0,
-    "tier_role": "core_mid",
+    "sector_breadth_pct": 0.0,
+    "tier_role": "neutral",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.3,
-    "spillover_prob_5d_pct": 2.0,
+    "spillover_return_5d_pct": 0.0,
+    "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 18.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 18,
-      "peak_spillover_return_pct": 0.29,
+      "peak_spillover_return_pct": 0.0,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,34 +70,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 41.09,
+    "annualized_volatility_20d_pct": 40.83,
     "max_drawdown_60d_pct": -10.83,
-    "atr14_pct": 2.94,
+    "atr14_pct": 2.82,
     "factors": [
       {
         "name": "20日波动率",
         "score": 35.8,
-        "value": 41.09
+        "value": 40.83
       },
       {
         "name": "60日最大回撤",
-        "score": 11.0,
+        "score": 10.4,
         "value": -10.83
       },
       {
         "name": "ATR百分比",
-        "score": 28.3,
-        "value": 2.94
+        "score": 27.2,
+        "value": 2.82
       },
       {
         "name": "量价异常",
-        "score": 91.3,
-        "value": 0.57
+        "score": 67.6,
+        "value": 0.7
       },
       {
         "name": "行业波动",
         "score": 0.6,
-        "value": 34.53
+        "value": 34.29
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 18.0,
     "peak_horizon_days": 18,
-    "peak_spillover_return_pct": 0.29,
+    "peak_spillover_return_pct": 0.0,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 196.18,
-    "ma10": 198.046,
-    "ma20": 199.599,
-    "ma60": 200.87016666666665,
-    "rsi14": 44.2,
-    "macd_dif": -1.5389217805563362,
-    "macd_dea": -0.9369750059196136,
-    "macd_hist": -1.2038935492734453,
-    "atr14_pct": 2.938115068881989,
-    "boll_position": 0.24808241693914643,
-    "return_5d_pct": -0.954896383583903,
-    "return_20d_pct": -2.0248203788373664,
-    "volume_ratio_5d": 0.57
+    "ma5": 195.506,
+    "ma10": 197.328,
+    "ma20": 199.2815,
+    "ma60": 200.46166666666667,
+    "rsi14": 44.9,
+    "macd_dif": -1.5306235116642029,
+    "macd_dea": -1.1344838338648253,
+    "macd_hist": -0.7922793555987551,
+    "atr14_pct": 2.815860814576434,
+    "boll_position": 0.27987479797709336,
+    "return_5d_pct": -1.4091620788928783,
+    "return_20d_pct": -1.264542235710675,
+    "volume_ratio_5d": 0.7
   },
   "industry": {
     "name": "金融科技/AI",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": 0.17,
-    "return_20d_pct": 2.17,
-    "return_60d_pct": -19.63,
-    "relative_strength_20d_pct": -7.45
+    "return_5d_pct": 0.78,
+    "return_20d_pct": 3.62,
+    "return_60d_pct": -20.58,
+    "relative_strength_20d_pct": -5.19
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,135 +147,21 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 40.0,
-      "average_return_pct": 0.12,
-      "median_return_pct": -0.63,
+      "up_probability_pct": 43.3,
+      "average_return_pct": -0.06,
+      "median_return_pct": -0.58,
       "best_return_pct": 13.13,
-      "worst_return_pct": -9.16
+      "worst_return_pct": -6.56
     },
     "horizon_5d": {
-      "up_probability_pct": 43.3,
-      "average_return_pct": 0.61,
-      "median_return_pct": -1.08,
-      "best_return_pct": 18.93,
-      "worst_return_pct": -9.6
+      "up_probability_pct": 40.0,
+      "average_return_pct": 0.37,
+      "median_return_pct": -0.34,
+      "best_return_pct": 17.25,
+      "worst_return_pct": -7.84
     }
   },
-  "fundamental": {
-    "schema_version": "2.0",
-    "report_date": "2026-03-31",
-    "score": 41.8,
-    "dimensions": {
-      "asset_quality": 43.0,
-      "liability_safety": 27.9,
-      "profit_quality": 38.0,
-      "cash_health": 62.0
-    },
-    "weights": {
-      "asset_quality": 0.3,
-      "liability_safety": 0.25,
-      "profit_quality": 0.25,
-      "cash_health": 0.2
-    },
-    "metrics": {
-      "total_assets": 17832598598.69,
-      "total_assets_yoy": 93.4136886027,
-      "inventory": null,
-      "prepayment": 141494.38,
-      "receivable": 41154245.36,
-      "inventory_prepay_ratio": 7.934591204805918e-06,
-      "receivable_revenue": 0.07812900109056281,
-      "goodwill_equity": 0.0005573028461996936,
-      "debt_ratio": 0.6080307798032599,
-      "short_debt_ratio": null,
-      "roe": 0.036616994294377744,
-      "gross_margin": 24.923690321939564,
-      "deduct_ratio": 0.978672250829851,
-      "netprofit_yoy": 112.4656367412,
-      "ocf_np_ratio": 3.2774426999363033,
-      "financing_debt": null,
-      "retained_profit_equity": 0.8191285515098318
-    },
-    "reasons": {
-      "asset_quality": [
-        {
-          "type": "warning",
-          "title": "资产扩张过快",
-          "detail": "总资产同比 +93.4%，尚未确认行业扩张时，需警惕激进扩张伴随的减值风险。",
-          "contribution": -15.0
-        },
-        {
-          "type": "positive",
-          "title": "存货结构健康",
-          "detail": "存货+预付占总资产 0.0%，风险可控。",
-          "contribution": 5.0
-        },
-        {
-          "type": "positive",
-          "title": "回款效率良好",
-          "detail": "应收账款/营收 7.8%，回款健康。",
-          "contribution": 3.0
-        }
-      ],
-      "liability_safety": [
-        {
-          "type": "warning",
-          "title": "杠杆中等",
-          "detail": "资产负债率 60.8%，处于中间区间。",
-          "contribution": -12.1
-        },
-        {
-          "type": "negative",
-          "title": "杠杆上升",
-          "detail": "资产负债率同比上升 20.8pp，杠杆快速累积。",
-          "contribution": -10.0
-        }
-      ],
-      "profit_quality": [
-        {
-          "type": "negative",
-          "title": "ROE 偏低",
-          "detail": "净资产收益率 3.7%，盈利能力弱。",
-          "contribution": -30.0
-        },
-        {
-          "type": "positive",
-          "title": "利润高增",
-          "detail": "净利润同比 +112.5%，盈利动能强。",
-          "contribution": 10.0
-        },
-        {
-          "type": "positive",
-          "title": "利润含金量高",
-          "detail": "扣非净利润占归母净利润 97.9%，主业盈利扎实。",
-          "contribution": 3.0
-        },
-        {
-          "type": "positive",
-          "title": "利润留存形成资本垫",
-          "detail": "未分配利润/归母权益 81.9%，内生资本积累较充分。",
-          "contribution": 5.0
-        }
-      ],
-      "cash_health": [
-        {
-          "type": "positive",
-          "title": "现金流强劲",
-          "detail": "经营现金流/净利润 3.28，利润有真金白银支撑。",
-          "contribution": 12.0
-        }
-      ]
-    },
-    "dual_view": {
-      "positive_view": "总资产同比 +93.4%，规模扩张有力；净利润同比 +112.5%；经营现金流/净利润 3.28，利润含金量高",
-      "negative_view": "资产负债率 60.8%，杠杆偏高",
-      "cycle_phase": "unknown",
-      "industry_return_60d_pct": null,
-      "cycle_observation_days": 0,
-      "cycle_note": "（未取得足够的真实行业周期数据，高库存不计为利好）"
-    },
-    "cached_at": "2026-08-21 10:05:12"
-  },
+  "fundamental": null,
   "reasons": [
     {
       "type": "negative",
@@ -286,7 +172,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 41.1%，波动偏高。",
+      "detail": "20日年化波动率 40.8%，波动偏高。",
       "contribution": -5.0
     }
   ],

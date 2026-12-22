@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-18 18:36:50+08:00",
-  "trade_date": "2026-12-18",
+  "generated_at": "2026-12-22 17:49:08+08:00",
+  "trade_date": "2026-12-22",
   "code": "300124",
   "name": "汇川技术",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 83.5,
-    "risk": 18.1,
+    "risk_adjusted": 78.3,
+    "risk": 17.7,
     "technical": 100.0,
-    "industry": 57.9,
+    "industry": 71.9,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-18 18:35:07"
+    "updated_at": "2026-12-22 17:39:44"
   },
   "nale_network": {
     "sector_name": "工业自动化/工控",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,34 +70,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 37.21,
+    "annualized_volatility_20d_pct": 34.48,
     "max_drawdown_60d_pct": -10.64,
-    "atr14_pct": 3.12,
+    "atr14_pct": 2.95,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 30.1,
-        "value": 37.21
+        "score": 26.0,
+        "value": 34.48
       },
       {
         "name": "60日最大回撤",
-        "score": 10.4,
+        "score": 9.8,
         "value": -10.64
       },
       {
         "name": "ATR百分比",
-        "score": 30.6,
-        "value": 3.12
+        "score": 29.5,
+        "value": 2.95
       },
       {
         "name": "量价异常",
-        "score": 2.9,
-        "value": 1.0
+        "score": 14.5,
+        "value": 0.94
       },
       {
         "name": "行业波动",
         "score": 0.6,
-        "value": 34.53
+        "value": 34.29
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "uptrend",
-    "ma5": 57.038,
-    "ma10": 55.733000000000004,
-    "ma20": 54.903,
-    "ma60": 53.5775,
-    "rsi14": 56.5,
-    "macd_dif": 0.7839869375397015,
-    "macd_dea": 0.49532423145547627,
-    "macd_hist": 0.5773254121684505,
-    "atr14_pct": 3.1182935182636555,
-    "boll_position": 0.7679522162008421,
-    "return_5d_pct": 2.7586206896551557,
-    "return_20d_pct": 8.053435114503804,
-    "volume_ratio_5d": 1.0
+    "ma5": 57.348,
+    "ma10": 56.464999999999996,
+    "ma20": 55.280499999999996,
+    "ma60": 53.752500000000005,
+    "rsi14": 60.8,
+    "macd_dif": 0.9262840430152508,
+    "macd_dea": 0.6373954063768041,
+    "macd_hist": 0.5777772732768933,
+    "atr14_pct": 2.9512953439878133,
+    "boll_position": 0.8768485633016821,
+    "return_5d_pct": 2.278346873896142,
+    "return_20d_pct": 8.547328959700074,
+    "volume_ratio_5d": 0.94
   },
   "industry": {
     "name": "工业自动化/工控",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": 0.17,
-    "return_20d_pct": 2.17,
-    "return_60d_pct": -19.63,
-    "relative_strength_20d_pct": 2.62
+    "return_5d_pct": 0.78,
+    "return_20d_pct": 3.62,
+    "return_60d_pct": -20.58,
+    "relative_strength_20d_pct": 4.62
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,141 +147,21 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 36.7,
-      "average_return_pct": -0.88,
-      "median_return_pct": -1.15,
+      "up_probability_pct": 23.3,
+      "average_return_pct": -1.53,
+      "median_return_pct": -1.64,
       "best_return_pct": 5.34,
-      "worst_return_pct": -6.87
+      "worst_return_pct": -12.45
     },
     "horizon_5d": {
-      "up_probability_pct": 50.0,
-      "average_return_pct": -0.81,
-      "median_return_pct": 0.25,
+      "up_probability_pct": 33.3,
+      "average_return_pct": -1.57,
+      "median_return_pct": -1.23,
       "best_return_pct": 15.1,
-      "worst_return_pct": -11.14
+      "worst_return_pct": -12.13
     }
   },
-  "fundamental": {
-    "schema_version": "2.0",
-    "report_date": "2026-03-31",
-    "score": 35.7,
-    "dimensions": {
-      "asset_quality": 50.0,
-      "liability_safety": 49.8,
-      "profit_quality": 16.0,
-      "cash_health": 21.2
-    },
-    "weights": {
-      "asset_quality": 0.3,
-      "liability_safety": 0.25,
-      "profit_quality": 0.25,
-      "cash_health": 0.2
-    },
-    "metrics": {
-      "total_assets": 70109425391.87,
-      "total_assets_yoy": 21.1838407382,
-      "inventory": 9267382665.47,
-      "prepayment": 764808016.29,
-      "receivable": 10912713738.22,
-      "inventory_prepay_ratio": 0.14309332341102524,
-      "receivable_revenue": 2.559673153478572,
-      "goodwill_equity": 0.05745616765631238,
-      "debt_ratio": 0.45551590381716844,
-      "short_debt_ratio": 0.04368559283121753,
-      "roe": 0.02785569978462987,
-      "gross_margin": 10.679017568286724,
-      "deduct_ratio": 1.031808458108457,
-      "netprofit_yoy": -23.8678085925,
-      "ocf_np_ratio": 0.09280291884159526,
-      "financing_debt": -0.0419750786937613,
-      "retained_profit_equity": 0.6334089826793784
-    },
-    "reasons": {
-      "asset_quality": [
-        {
-          "type": "positive",
-          "title": "资产稳步扩张",
-          "detail": "总资产同比 +21.2%，处于健康扩张区间。",
-          "contribution": 10.0
-        },
-        {
-          "type": "positive",
-          "title": "存货结构健康",
-          "detail": "存货+预付占总资产 14.3%，风险可控。",
-          "contribution": 5.0
-        },
-        {
-          "type": "negative",
-          "title": "应收占比偏高",
-          "detail": "应收账款/营收 256.0%，现金回收存在时滞。",
-          "contribution": -15.0
-        }
-      ],
-      "liability_safety": [
-        {
-          "type": "warning",
-          "title": "杠杆中等",
-          "detail": "资产负债率 45.6%，处于中间区间。",
-          "contribution": -3.2
-        },
-        {
-          "type": "positive",
-          "title": "债务期限合理",
-          "detail": "短期有息负债占总负债 4.4%，期限结构良好。",
-          "contribution": 3.0
-        }
-      ],
-      "profit_quality": [
-        {
-          "type": "negative",
-          "title": "ROE 偏低",
-          "detail": "净资产收益率 2.8%，盈利能力弱。",
-          "contribution": -30.0
-        },
-        {
-          "type": "negative",
-          "title": "利润下滑",
-          "detail": "净利润同比 -23.9%，盈利收缩。",
-          "contribution": -12.0
-        },
-        {
-          "type": "positive",
-          "title": "利润含金量高",
-          "detail": "扣非净利润占归母净利润 103.2%，主业盈利扎实。",
-          "contribution": 3.0
-        },
-        {
-          "type": "positive",
-          "title": "利润留存形成资本垫",
-          "detail": "未分配利润/归母权益 63.3%，内生资本积累较充分。",
-          "contribution": 5.0
-        }
-      ],
-      "cash_health": [
-        {
-          "type": "warning",
-          "title": "现金流偏弱",
-          "detail": "经营现金流/净利润 0.09，利润兑现能力一般。",
-          "contribution": -31.8
-        },
-        {
-          "type": "positive",
-          "title": "融资依赖度低",
-          "detail": "筹资现金流占总负债 -4.2%，扩张主要靠内生。",
-          "contribution": 3.0
-        }
-      ]
-    },
-    "dual_view": {
-      "positive_view": "总资产同比 +21.2%，规模扩张有力",
-      "negative_view": "经营现金流/净利润 0.09，利润兑现存疑；应收账款/营收 256.0%，现金回收存在时滞",
-      "cycle_phase": "unknown",
-      "industry_return_60d_pct": null,
-      "cycle_observation_days": 0,
-      "cycle_note": "（未取得足够的真实行业周期数据，高库存不计为利好）"
-    },
-    "cached_at": "2026-08-21 10:10:28"
-  },
+  "fundamental": null,
   "reasons": [
     {
       "type": "positive",
