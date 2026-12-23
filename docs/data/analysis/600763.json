@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-22 17:49:08+08:00",
-  "trade_date": "2026-12-22",
+  "generated_at": "2026-12-23 18:45:19+08:00",
+  "trade_date": "2026-12-23",
   "code": "600763",
   "name": "通策医疗",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 61.1,
-    "risk": 21.6,
-    "technical": 63.0,
-    "industry": 50.0,
+    "risk_adjusted": 61.0,
+    "risk": 23.8,
+    "technical": 58.0,
+    "industry": 38.0,
     "leading": 50.0
   },
   "leading": {
@@ -42,7 +42,7 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-22 17:43:30"
+    "updated_at": "2026-12-23 18:39:53"
   },
   "nale_network": {
     "sector_name": "口腔医疗",
@@ -70,14 +70,14 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 30.51,
+    "annualized_volatility_20d_pct": 30.93,
     "max_drawdown_60d_pct": -12.16,
-    "atr14_pct": 2.69,
+    "atr14_pct": 2.75,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 22.5,
-        "value": 30.51
+        "score": 23.1,
+        "value": 30.93
       },
       {
         "name": "60日最大回撤",
@@ -86,18 +86,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 24.3,
-        "value": 2.69
+        "score": 26.0,
+        "value": 2.75
       },
       {
         "name": "量价异常",
-        "score": 64.2,
-        "value": 0.72
+        "score": 78.6,
+        "value": 0.67
       },
       {
         "name": "行业波动",
-        "score": 0.6,
-        "value": 34.29
+        "score": 2.3,
+        "value": 32.91
       }
     ]
   },
@@ -117,29 +117,29 @@
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 34.263999999999996,
-    "ma10": 34.726,
-    "ma20": 34.149,
-    "ma60": 34.136833333333335,
-    "rsi14": 46.8,
-    "macd_dif": 0.014829667892193754,
-    "macd_dea": 0.04281941728014788,
-    "macd_hist": -0.05597949877590826,
-    "atr14_pct": 2.6907785114066716,
-    "boll_position": 0.45587864625807784,
-    "return_5d_pct": -3.1339031339031376,
-    "return_20d_pct": -0.058788947677845815,
-    "volume_ratio_5d": 0.72
+    "trend": "downtrend",
+    "ma5": 34.01800000000001,
+    "ma10": 34.650999999999996,
+    "ma20": 34.137,
+    "ma60": 34.13816666666666,
+    "rsi14": 42.5,
+    "macd_dif": -0.07007112993528608,
+    "macd_dea": 0.020241307809043242,
+    "macd_hist": -0.18062487548865863,
+    "atr14_pct": 2.7499231323236777,
+    "boll_position": 0.272443458444772,
+    "return_5d_pct": -3.555941023417186,
+    "return_20d_pct": -0.7142857142857229,
+    "volume_ratio_5d": 0.67
   },
   "industry": {
     "name": "口腔医疗",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": 0.78,
-    "return_20d_pct": 3.62,
-    "return_60d_pct": -20.58,
-    "relative_strength_20d_pct": -3.99
+    "return_5d_pct": -1.4,
+    "return_20d_pct": 1.9,
+    "return_60d_pct": -22.64,
+    "relative_strength_20d_pct": -6.02
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,22 +147,29 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 46.7,
-      "average_return_pct": -0.35,
-      "median_return_pct": -0.52,
-      "best_return_pct": 5.38,
+      "up_probability_pct": 53.3,
+      "average_return_pct": 0.27,
+      "median_return_pct": 0.76,
+      "best_return_pct": 8.59,
       "worst_return_pct": -8.77
     },
     "horizon_5d": {
-      "up_probability_pct": 36.7,
-      "average_return_pct": -0.71,
-      "median_return_pct": -1.1,
-      "best_return_pct": 8.29,
+      "up_probability_pct": 50.0,
+      "average_return_pct": -0.0,
+      "median_return_pct": 0.32,
+      "best_return_pct": 10.07,
       "worst_return_pct": -7.54
     }
   },
   "fundamental": null,
-  "reasons": [],
+  "reasons": [
+    {
+      "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    }
+  ],
   "kline_file": "../kline/600763.json",
   "disclaimer": "基于历史日线的统计分析，仅用于学习和研究，不构成投资建议或收益保证。"
 }

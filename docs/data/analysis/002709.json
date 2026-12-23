@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-22 17:49:08+08:00",
-  "trade_date": "2026-12-22",
+  "generated_at": "2026-12-23 18:45:19+08:00",
+  "trade_date": "2026-12-23",
   "code": "002709",
   "name": "天赐材料",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 61.0,
-    "risk": 45.2,
-    "technical": 98.0,
-    "industry": 54.3,
+    "risk_adjusted": 55.1,
+    "risk": 45.5,
+    "technical": 80.0,
+    "industry": 54.5,
     "leading": 50.0
   },
   "leading": {
@@ -42,7 +42,7 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-22 17:40:08"
+    "updated_at": "2026-12-23 18:37:18"
   },
   "nale_network": {
     "sector_name": "电解液",
@@ -70,34 +70,34 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 50.41,
+    "annualized_volatility_20d_pct": 44.83,
     "max_drawdown_60d_pct": -37.67,
-    "atr14_pct": 3.77,
+    "atr14_pct": 3.83,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 47.4,
-        "value": 50.41
+        "score": 42.8,
+        "value": 44.83
       },
       {
         "name": "60日最大回撤",
-        "score": 70.5,
+        "score": 71.7,
         "value": -37.67
       },
       {
         "name": "ATR百分比",
         "score": 41.0,
-        "value": 3.77
+        "value": 3.83
       },
       {
         "name": "量价异常",
-        "score": 50.3,
-        "value": 0.78
+        "score": 61.8,
+        "value": 0.73
       },
       {
         "name": "行业波动",
-        "score": 0.6,
-        "value": 34.29
+        "score": 2.3,
+        "value": 32.91
       }
     ]
   },
@@ -117,29 +117,29 @@
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 24.514,
-    "ma10": 24.285000000000004,
-    "ma20": 24.198,
-    "ma60": 26.976000000000003,
-    "rsi14": 45.9,
-    "macd_dif": -0.4605195303553735,
-    "macd_dea": -0.6732658346246407,
-    "macd_hist": 0.42549260853853443,
-    "atr14_pct": 3.770115511504768,
-    "boll_position": 0.571375439373573,
-    "return_5d_pct": 0.24620434961017956,
-    "return_20d_pct": 2.0894274968658477,
-    "volume_ratio_5d": 0.78
+    "trend": "downtrend",
+    "ma5": 24.354000000000003,
+    "ma10": 24.297,
+    "ma20": 24.274,
+    "ma60": 26.818166666666666,
+    "rsi14": 41.7,
+    "macd_dif": -0.47175419407867025,
+    "macd_dea": -0.6329634998466805,
+    "macd_hist": 0.3224186115360206,
+    "atr14_pct": 3.8331465086521446,
+    "boll_position": 0.344141045011229,
+    "return_5d_pct": -3.2467532467532534,
+    "return_20d_pct": 6.810035842293916,
+    "volume_ratio_5d": 0.73
   },
   "industry": {
     "name": "电解液",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": 0.78,
-    "return_20d_pct": 3.62,
-    "return_60d_pct": -20.58,
-    "relative_strength_20d_pct": -1.84
+    "return_5d_pct": -1.4,
+    "return_20d_pct": 1.9,
+    "return_60d_pct": -22.64,
+    "relative_strength_20d_pct": 1.51
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,15 +147,15 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 40.0,
-      "average_return_pct": -1.78,
-      "median_return_pct": -3.53,
+      "up_probability_pct": 36.7,
+      "average_return_pct": -1.38,
+      "median_return_pct": -2.67,
       "best_return_pct": 12.5,
       "worst_return_pct": -17.52
     },
     "horizon_5d": {
-      "up_probability_pct": 36.7,
-      "average_return_pct": -1.69,
+      "up_probability_pct": 40.0,
+      "average_return_pct": -1.46,
       "median_return_pct": -2.19,
       "best_return_pct": 21.39,
       "worst_return_pct": -25.92
@@ -163,6 +163,12 @@
   },
   "fundamental": null,
   "reasons": [
+    {
+      "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    },
     {
       "type": "negative",
       "title": "近期回撤较大",
@@ -178,7 +184,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 50.4%，波动偏高。",
+      "detail": "20日年化波动率 44.8%，波动偏高。",
       "contribution": -5.0
     }
   ],

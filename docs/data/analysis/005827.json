@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-22 17:49:08+08:00",
-  "trade_date": "2026-12-21",
+  "generated_at": "2026-12-23 18:45:19+08:00",
+  "trade_date": "2026-12-22",
   "code": "005827",
   "name": "易方达蓝筹精选混合",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 69.2,
+    "risk_adjusted": 63.3,
     "risk": 22.4,
-    "technical": 90.0,
-    "industry": 58.0,
+    "technical": 80.0,
+    "industry": 50.0,
     "leading": 50.0
   },
   "leading": {
@@ -42,7 +42,7 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-22 17:48:31"
+    "updated_at": "2026-12-23 18:44:37"
   },
   "nale_network": {
     "sector_name": "公募重仓",
@@ -70,14 +70,14 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 12.09,
+    "annualized_volatility_20d_pct": 12.46,
     "max_drawdown_60d_pct": -11.33,
-    "atr14_pct": 0.46,
+    "atr14_pct": 0.48,
     "factors": [
       {
         "name": "20日波动率",
         "score": 0.0,
-        "value": 12.09
+        "value": 12.46
       },
       {
         "name": "60日最大回撤",
@@ -87,7 +87,7 @@
       {
         "name": "ATR百分比",
         "score": 0.0,
-        "value": 0.46
+        "value": 0.48
       },
       {
         "name": "量价异常",
@@ -97,7 +97,7 @@
       {
         "name": "行业波动",
         "score": 96.5,
-        "value": 34.33
+        "value": 35.11
       }
     ]
   },
@@ -117,29 +117,29 @@
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 1.382,
-    "ma10": 1.3829999999999998,
-    "ma20": 1.3744999999999998,
-    "ma60": 1.3951666666666667,
-    "rsi14": 49.9,
-    "macd_dif": 0.00030801101425281807,
-    "macd_dea": -0.0014207343709755002,
-    "macd_hist": 0.0034574907704566366,
-    "atr14_pct": 0.45683034318624904,
-    "boll_position": 0.5814837170053374,
-    "return_5d_pct": -0.7194244604316502,
-    "return_20d_pct": 2.985074626865658,
+    "trend": "downtrend",
+    "ma5": 1.378,
+    "ma10": 1.3820000000000001,
+    "ma20": 1.376,
+    "ma60": 1.393,
+    "rsi14": 44.5,
+    "macd_dif": -0.000526079678925484,
+    "macd_dea": -0.0012418034023039815,
+    "macd_hist": 0.0014314474467569949,
+    "atr14_pct": 0.47943359123266566,
+    "boll_position": 0.3997770342829831,
+    "return_5d_pct": -1.4388489208632893,
+    "return_20d_pct": 2.238805970149249,
     "volume_ratio_5d": null
   },
   "industry": {
     "name": "公募重仓",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": 0.78,
-    "return_20d_pct": 3.62,
-    "return_60d_pct": -20.58,
-    "relative_strength_20d_pct": -0.64
+    "return_5d_pct": -1.4,
+    "return_20d_pct": 1.9,
+    "return_60d_pct": -22.64,
+    "relative_strength_20d_pct": 0.34
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,22 +147,29 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 23.3,
-      "average_return_pct": -0.96,
-      "median_return_pct": -1.21,
-      "best_return_pct": 2.67,
+      "up_probability_pct": 33.3,
+      "average_return_pct": -0.53,
+      "median_return_pct": -0.68,
+      "best_return_pct": 2.99,
       "worst_return_pct": -4.3
     },
     "horizon_5d": {
-      "up_probability_pct": 20.0,
-      "average_return_pct": -1.02,
-      "median_return_pct": -0.73,
-      "best_return_pct": 2.17,
-      "worst_return_pct": -4.32
+      "up_probability_pct": 26.7,
+      "average_return_pct": -0.85,
+      "median_return_pct": -1.2,
+      "best_return_pct": 2.99,
+      "worst_return_pct": -4.03
     }
   },
   "fundamental": null,
-  "reasons": [],
+  "reasons": [
+    {
+      "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    }
+  ],
   "kline_file": "../kline/005827.json",
   "disclaimer": "基于历史日线的统计分析，仅用于学习和研究，不构成投资建议或收益保证。"
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-22 17:49:08+08:00",
-  "trade_date": "2026-12-22",
+  "generated_at": "2026-12-23 18:45:19+08:00",
+  "trade_date": "2026-12-23",
   "code": "161005",
   "name": "富国天惠成长混合A",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 70.1,
-    "risk": 21.5,
-    "technical": 90.0,
-    "industry": 55.9,
+    "risk_adjusted": 63.4,
+    "risk": 24.6,
+    "technical": 80.0,
+    "industry": 47.8,
     "leading": 50.0
   },
   "leading": {
@@ -42,7 +42,7 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-22 17:48:33"
+    "updated_at": "2026-12-23 18:44:39"
   },
   "nale_network": {
     "sector_name": "公募成长",
@@ -70,34 +70,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 23.52,
-    "max_drawdown_60d_pct": -22.04,
+    "annualized_volatility_20d_pct": 22.4,
+    "max_drawdown_60d_pct": -21.78,
     "atr14_pct": 1.68,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 10.4,
-        "value": 23.52
+        "score": 9.8,
+        "value": 22.4
       },
       {
         "name": "60日最大回撤",
-        "score": 37.6,
-        "value": -22.04
+        "score": 38.2,
+        "value": -21.78
       },
       {
         "name": "ATR百分比",
-        "score": 9.2,
+        "score": 9.8,
         "value": 1.68
       },
       {
         "name": "量价异常",
-        "score": 70.5,
-        "value": 0.7
+        "score": 97.7,
+        "value": 0.45
       },
       {
         "name": "行业波动",
-        "score": 0.6,
-        "value": 34.29
+        "score": 2.3,
+        "value": 32.91
       }
     ]
   },
@@ -117,29 +117,29 @@
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 2.52,
-    "ma10": 2.5170000000000003,
-    "ma20": 2.498,
-    "ma60": 2.6026666666666665,
-    "rsi14": 45.6,
-    "macd_dif": -0.007788918933013811,
-    "macd_dea": -0.01607716128553834,
-    "macd_hist": 0.016576484705049056,
-    "atr14_pct": 1.6769611861163123,
-    "boll_position": 0.5108439716682965,
-    "return_5d_pct": -1.5748031496062964,
-    "return_20d_pct": 2.8806584362139898,
-    "volume_ratio_5d": 0.7
+    "trend": "downtrend",
+    "ma5": 2.508,
+    "ma10": 2.516,
+    "ma20": 2.5029999999999997,
+    "ma60": 2.5933333333333337,
+    "rsi14": 42.1,
+    "macd_dif": -0.00973406036371749,
+    "macd_dea": -0.014808541045134072,
+    "macd_hist": 0.010148961362833164,
+    "atr14_pct": 1.6849435055607094,
+    "boll_position": 0.3474645436402417,
+    "return_5d_pct": -2.3622047244094557,
+    "return_20d_pct": 4.201680672268915,
+    "volume_ratio_5d": 0.45
   },
   "industry": {
     "name": "公募成长",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": 0.78,
-    "return_20d_pct": 3.62,
-    "return_60d_pct": -20.58,
-    "relative_strength_20d_pct": -1.05
+    "return_5d_pct": -1.4,
+    "return_20d_pct": 1.9,
+    "return_60d_pct": -22.64,
+    "relative_strength_20d_pct": -1.1
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,17 +147,17 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 26.7,
-      "average_return_pct": -1.18,
-      "median_return_pct": -1.43,
-      "best_return_pct": 2.29,
+      "up_probability_pct": 30.0,
+      "average_return_pct": -0.86,
+      "median_return_pct": -1.25,
+      "best_return_pct": 6.75,
       "worst_return_pct": -6.67
     },
     "horizon_5d": {
-      "up_probability_pct": 33.3,
-      "average_return_pct": -1.22,
-      "median_return_pct": -1.56,
-      "best_return_pct": 3.38,
+      "up_probability_pct": 36.7,
+      "average_return_pct": -0.86,
+      "median_return_pct": -0.7,
+      "best_return_pct": 6.33,
       "worst_return_pct": -6.97
     }
   },
@@ -165,15 +165,27 @@
   "reasons": [
     {
       "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    },
+    {
+      "type": "negative",
       "title": "近期回撤较大",
-      "detail": "近60日最大回撤 22.0%，风险偏高。",
+      "detail": "近60日最大回撤 21.8%，风险偏高。",
       "contribution": -7.0
     },
     {
       "type": "negative",
       "title": "回撤风险",
-      "detail": "近60日最大回撤 22.0%，风险扣分。",
+      "detail": "近60日最大回撤 21.8%，风险扣分。",
       "contribution": -7.0
+    },
+    {
+      "type": "warning",
+      "title": "成交缩量",
+      "detail": "近5日量能仅为前期0.45倍。",
+      "contribution": -3.0
     }
   ],
   "kline_file": "../kline/161005.json",
