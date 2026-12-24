@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-23 18:45:19+08:00",
-  "trade_date": "2026-12-23",
+  "generated_at": "2026-12-24 17:43:02+08:00",
+  "trade_date": "2026-12-24",
   "code": "300501",
   "name": "海顺新材",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 67.4,
-    "risk": 45.4,
+    "risk_adjusted": 72.3,
+    "risk": 44.3,
     "technical": 65.0,
-    "industry": 54.8,
+    "industry": 73.0,
     "leading": 50.0
   },
   "leading": {
@@ -42,26 +42,31 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-23 18:44:56"
+    "updated_at": "2026-12-24 17:42:46"
   },
   "nale_network": {
     "sector_name": "热点龙头",
-    "sector_breadth_pct": 7.7,
-    "tier_role": "neutral",
-    "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "sector_breadth_pct": 76.9,
+    "tier_role": "core_mid",
+    "leader_stock": {
+      "code": "301190",
+      "name": "善水科技",
+      "change_pct": 8.80195599022005,
+      "is_limit_up": false
+    },
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [
+      {
+        "code": "688356",
+        "name": "键凯科技",
+        "corr": 0.61
+      },
       {
         "code": "300162",
         "name": "雷曼光电",
         "corr": 0.6
-      },
-      {
-        "code": "688356",
-        "name": "键凯科技",
-        "corr": 0.59
       },
       {
         "code": "300214",
@@ -71,7 +76,7 @@
       {
         "code": "688152",
         "name": "麒麟信安",
-        "corr": 0.58
+        "corr": 0.59
       },
       {
         "code": "300004",
@@ -80,13 +85,13 @@
       }
     ],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": null,
+    "leader_corr_with_stock": 0.37,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -96,34 +101,34 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 51.56,
+    "annualized_volatility_20d_pct": 51.61,
     "max_drawdown_60d_pct": -22.03,
-    "atr14_pct": 5.15,
+    "atr14_pct": 4.95,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 50.9,
-        "value": 51.56
+        "score": 51.4,
+        "value": 51.61
       },
       {
         "name": "60日最大回撤",
-        "score": 38.7,
+        "score": 39.9,
         "value": -22.03
       },
       {
         "name": "ATR百分比",
         "score": 59.0,
-        "value": 5.15
+        "value": 4.95
       },
       {
         "name": "量价异常",
-        "score": 82.7,
-        "value": 0.66
+        "score": 69.4,
+        "value": 0.69
       },
       {
         "name": "行业波动",
-        "score": 2.3,
-        "value": 32.91
+        "score": 1.2,
+        "value": 33.64
       }
     ]
   },
@@ -138,52 +143,52 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "range",
-    "ma5": 11.108,
-    "ma10": 11.293,
-    "ma20": 11.136,
-    "ma60": 10.993666666666666,
-    "rsi14": 43.8,
-    "macd_dif": 0.028765694783784213,
-    "macd_dea": 0.07603481328049684,
-    "macd_hist": -0.09453823699342526,
-    "atr14_pct": 5.147634838557668,
-    "boll_position": 0.22693965133792465,
-    "return_5d_pct": -5.809859154929575,
-    "return_20d_pct": 6.893106893106893,
-    "volume_ratio_5d": 0.66
+    "ma5": 11.028,
+    "ma10": 11.252,
+    "ma20": 11.1865,
+    "ma60": 11.018333333333334,
+    "rsi14": 47.3,
+    "macd_dif": 0.008206402203482455,
+    "macd_dea": 0.06246913092499355,
+    "macd_hist": -0.1085254574430222,
+    "atr14_pct": 4.945290460822452,
+    "boll_position": 0.27008461469615874,
+    "return_5d_pct": -3.5335689045936425,
+    "return_20d_pct": 10.191725529767904,
+    "volume_ratio_5d": 0.69
   },
   "industry": {
     "name": "热点龙头",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -1.4,
-    "return_20d_pct": 1.9,
-    "return_60d_pct": -22.64,
-    "relative_strength_20d_pct": 1.59
+    "return_5d_pct": -3.41,
+    "return_20d_pct": 3.48,
+    "return_60d_pct": -23.95,
+    "relative_strength_20d_pct": 6.69
   },
   "similarity": {
     "method": "standardized_knn_v1",
-    "sample_size": 30,
+    "sample_size": 29,
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 63.3,
-      "average_return_pct": 1.37,
-      "median_return_pct": 2.04,
+      "up_probability_pct": 51.7,
+      "average_return_pct": 0.75,
+      "median_return_pct": 0.11,
       "best_return_pct": 9.86,
       "worst_return_pct": -14.69
     },
     "horizon_5d": {
-      "up_probability_pct": 53.3,
-      "average_return_pct": 1.4,
-      "median_return_pct": 0.57,
-      "best_return_pct": 11.08,
+      "up_probability_pct": 48.3,
+      "average_return_pct": 0.84,
+      "median_return_pct": -0.1,
+      "best_return_pct": 20.47,
       "worst_return_pct": -14.6
     }
   },

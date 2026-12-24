@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-23 18:45:19+08:00",
-  "trade_date": "2026-12-23",
+  "generated_at": "2026-12-24 17:43:02+08:00",
+  "trade_date": "2026-12-24",
   "code": "002709",
   "name": "天赐材料",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 55.1,
-    "risk": 45.5,
-    "technical": 80.0,
-    "industry": 54.5,
+    "risk_adjusted": 56.7,
+    "risk": 46.1,
+    "technical": 75.0,
+    "industry": 69.8,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-23 18:37:18"
+    "updated_at": "2026-12-24 17:36:39"
   },
   "nale_network": {
     "sector_name": "电解液",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,34 +70,34 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 44.83,
+    "annualized_volatility_20d_pct": 44.76,
     "max_drawdown_60d_pct": -37.67,
-    "atr14_pct": 3.83,
+    "atr14_pct": 3.72,
     "factors": [
       {
         "name": "20日波动率",
         "score": 42.8,
-        "value": 44.83
+        "value": 44.76
       },
       {
         "name": "60日最大回撤",
-        "score": 71.7,
+        "score": 72.3,
         "value": -37.67
       },
       {
         "name": "ATR百分比",
-        "score": 41.0,
-        "value": 3.83
+        "score": 41.6,
+        "value": 3.72
       },
       {
         "name": "量价异常",
-        "score": 61.8,
-        "value": 0.73
+        "score": 67.1,
+        "value": 0.69
       },
       {
         "name": "行业波动",
-        "score": 2.3,
-        "value": 32.91
+        "score": 1.2,
+        "value": 33.64
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "downtrend",
-    "ma5": 24.354000000000003,
-    "ma10": 24.297,
-    "ma20": 24.274,
-    "ma60": 26.818166666666666,
-    "rsi14": 41.7,
-    "macd_dif": -0.47175419407867025,
-    "macd_dea": -0.6329634998466805,
-    "macd_hist": 0.3224186115360206,
-    "atr14_pct": 3.8331465086521446,
-    "boll_position": 0.344141045011229,
-    "return_5d_pct": -3.2467532467532534,
-    "return_20d_pct": 6.810035842293916,
-    "volume_ratio_5d": 0.73
+    "ma5": 24.228,
+    "ma10": 24.284,
+    "ma20": 24.3565,
+    "ma60": 26.669,
+    "rsi14": 42.2,
+    "macd_dif": -0.4711915675493543,
+    "macd_dea": -0.6006091162172398,
+    "macd_hist": 0.2588350973357709,
+    "atr14_pct": 3.719334952921712,
+    "boll_position": 0.2789363668442564,
+    "return_5d_pct": -2.569331158238164,
+    "return_20d_pct": 7.419064748201443,
+    "volume_ratio_5d": 0.69
   },
   "industry": {
     "name": "电解液",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -1.4,
-    "return_20d_pct": 1.9,
-    "return_60d_pct": -22.64,
-    "relative_strength_20d_pct": 1.51
+    "return_5d_pct": -3.41,
+    "return_20d_pct": 3.48,
+    "return_60d_pct": -23.95,
+    "relative_strength_20d_pct": 3.92
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,16 +147,16 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 36.7,
-      "average_return_pct": -1.38,
-      "median_return_pct": -2.67,
+      "up_probability_pct": 40.0,
+      "average_return_pct": -1.54,
+      "median_return_pct": -2.27,
       "best_return_pct": 12.5,
       "worst_return_pct": -17.52
     },
     "horizon_5d": {
-      "up_probability_pct": 40.0,
-      "average_return_pct": -1.46,
-      "median_return_pct": -2.19,
+      "up_probability_pct": 36.7,
+      "average_return_pct": -1.61,
+      "median_return_pct": -3.04,
       "best_return_pct": 21.39,
       "worst_return_pct": -25.92
     }

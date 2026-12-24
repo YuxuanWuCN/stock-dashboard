@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-23 18:45:19+08:00",
-  "trade_date": "2026-12-23",
+  "generated_at": "2026-12-24 17:43:02+08:00",
+  "trade_date": "2026-12-24",
   "code": "301716",
   "name": "N鸿富诚",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": null
   },
   "scores": {
-    "risk_adjusted": 40.4,
-    "risk": 81.6,
-    "technical": 60.0,
-    "industry": 37.4,
+    "risk_adjusted": 37.4,
+    "risk": 82.9,
+    "technical": 42.0,
+    "industry": 48.0,
     "leading": 50.0
   },
   "leading": {
@@ -42,25 +42,30 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-23 18:45:10"
+    "updated_at": "2026-12-24 17:42:58"
   },
   "nale_network": {
     "sector_name": "热点龙头",
-    "sector_breadth_pct": 7.7,
-    "tier_role": "neutral",
-    "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "sector_breadth_pct": 76.9,
+    "tier_role": "core_mid",
+    "leader_stock": {
+      "code": "301190",
+      "name": "善水科技",
+      "change_pct": 8.80195599022005,
+      "is_limit_up": false
+    },
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
-    "leader_corr_with_stock": null,
+    "leader_corr_with_stock": 0.05,
     "leader_corr_missing": false,
     "temporal_dynamics": {
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,14 +75,14 @@
   "risk": {
     "level": "high",
     "label": "高风险",
-    "annualized_volatility_20d_pct": 108.3,
+    "annualized_volatility_20d_pct": 108.41,
     "max_drawdown_60d_pct": null,
-    "atr14_pct": 10.12,
+    "atr14_pct": 9.92,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 98.3,
-        "value": 108.3
+        "score": 98.8,
+        "value": 108.41
       },
       {
         "name": "60日最大回撤",
@@ -86,18 +91,18 @@
       },
       {
         "name": "ATR百分比",
-        "score": 98.8,
-        "value": 10.12
+        "score": 99.4,
+        "value": 9.92
       },
       {
         "name": "量价异常",
-        "score": 49.7,
-        "value": 0.78
+        "score": 59.5,
+        "value": 0.72
       },
       {
         "name": "行业波动",
         "score": 99.4,
-        "value": 108.3
+        "value": 108.41
       }
     ]
   },
@@ -112,38 +117,38 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "range",
-    "ma5": 321.534,
-    "ma10": 324.706,
-    "ma20": 332.951,
+    "ma5": 310.312,
+    "ma10": 321.056,
+    "ma20": 332.7345,
     "ma60": null,
-    "rsi14": 39.2,
-    "macd_dif": -14.816344311373484,
-    "macd_dea": -15.515128412814533,
-    "macd_hist": 1.3975682028820984,
-    "atr14_pct": 10.118946298229124,
-    "boll_position": 0.10403748895872916,
-    "return_5d_pct": -14.065023936092103,
-    "return_20d_pct": -0.974685257885477,
-    "volume_ratio_5d": 0.78
+    "rsi14": 38.2,
+    "macd_dif": -16.5925389470587,
+    "macd_dea": -15.730610519663367,
+    "macd_hist": -1.7238568547906645,
+    "atr14_pct": 9.920220987855636,
+    "boll_position": 0.057608490240539205,
+    "return_5d_pct": -16.35335606656758,
+    "return_20d_pct": -1.4862870284557017,
+    "volume_ratio_5d": 0.72
   },
   "industry": {
     "name": "热点龙头",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -1.4,
-    "return_20d_pct": 1.9,
+    "return_5d_pct": -3.41,
+    "return_20d_pct": 3.48,
     "return_60d_pct": null,
-    "relative_strength_20d_pct": -6.28
+    "relative_strength_20d_pct": -4.99
   },
   "similarity": {
     "method": "standardized_knn_v1",
-    "sample_size": 2,
+    "sample_size": 3,
     "minimum_sample_size": 15,
     "confidence": "low",
     "horizon_3d": {
@@ -280,7 +285,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 108.3%，波动偏高。",
+      "detail": "20日年化波动率 108.4%，波动偏高。",
       "contribution": -5.0
     }
   ],

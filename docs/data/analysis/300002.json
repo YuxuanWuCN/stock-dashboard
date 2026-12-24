@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-23 18:45:19+08:00",
-  "trade_date": "2026-12-23",
+  "generated_at": "2026-12-24 17:43:02+08:00",
+  "trade_date": "2026-12-24",
   "code": "300002",
   "name": "神州泰岳",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 66.4,
-    "risk": 26.1,
-    "technical": 98.0,
-    "industry": 40.8,
+    "risk_adjusted": 69.3,
+    "risk": 25.8,
+    "technical": 88.0,
+    "industry": 55.2,
     "leading": 50.0
   },
   "leading": {
@@ -42,7 +42,7 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-23 18:35:29"
+    "updated_at": "2026-12-24 17:35:36"
   },
   "nale_network": {
     "sector_name": "游戏/软件",
@@ -70,14 +70,14 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 40.08,
+    "annualized_volatility_20d_pct": 39.55,
     "max_drawdown_60d_pct": -17.31,
-    "atr14_pct": 3.32,
+    "atr14_pct": 3.2,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 36.4,
-        "value": 40.08
+        "score": 35.3,
+        "value": 39.55
       },
       {
         "name": "60日最大回撤",
@@ -87,17 +87,17 @@
       {
         "name": "ATR百分比",
         "score": 31.8,
-        "value": 3.32
+        "value": 3.2
       },
       {
         "name": "量价异常",
-        "score": 18.5,
-        "value": 0.92
+        "score": 20.2,
+        "value": 0.91
       },
       {
         "name": "行业波动",
-        "score": 2.3,
-        "value": 32.91
+        "score": 1.2,
+        "value": 33.64
       }
     ]
   },
@@ -117,29 +117,29 @@
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 7.286,
-    "ma10": 7.213999999999999,
-    "ma20": 7.3255,
-    "ma60": 7.738,
-    "rsi14": 47.6,
-    "macd_dif": -0.12453711715060933,
-    "macd_dea": -0.16548101411045757,
-    "macd_hist": 0.08188779391969647,
-    "atr14_pct": 3.3191984661502074,
-    "boll_position": 0.5293217473269506,
-    "return_5d_pct": 2.367688022284131,
-    "return_20d_pct": 0.6849315068493178,
-    "volume_ratio_5d": 0.92
+    "trend": "downtrend",
+    "ma5": 7.3180000000000005,
+    "ma10": 7.234,
+    "ma20": 7.333,
+    "ma60": 7.725833333333332,
+    "rsi14": 46.7,
+    "macd_dif": -0.11349837659250106,
+    "macd_dea": -0.15508448629864535,
+    "macd_hist": 0.08317221941228858,
+    "atr14_pct": 3.202082484853798,
+    "boll_position": 0.4842112043429016,
+    "return_5d_pct": 2.2346368715083775,
+    "return_20d_pct": 2.092050209205021,
+    "volume_ratio_5d": 0.91
   },
   "industry": {
     "name": "游戏/软件",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -1.4,
-    "return_20d_pct": 1.9,
-    "return_60d_pct": -22.64,
-    "relative_strength_20d_pct": -4.62
+    "return_5d_pct": -3.41,
+    "return_20d_pct": 3.48,
+    "return_60d_pct": -23.95,
+    "relative_strength_20d_pct": -1.41
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,22 +147,28 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 23.3,
-      "average_return_pct": -0.87,
-      "median_return_pct": -1.49,
+      "up_probability_pct": 30.0,
+      "average_return_pct": -0.58,
+      "median_return_pct": -1.29,
       "best_return_pct": 10.98,
       "worst_return_pct": -7.45
     },
     "horizon_5d": {
       "up_probability_pct": 40.0,
-      "average_return_pct": -1.21,
+      "average_return_pct": -1.02,
       "median_return_pct": -1.39,
-      "best_return_pct": 6.97,
+      "best_return_pct": 10.84,
       "worst_return_pct": -12.63
     }
   },
   "fundamental": null,
   "reasons": [
+    {
+      "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    },
     {
       "type": "negative",
       "title": "近期回撤较大",
@@ -174,12 +180,6 @@
       "title": "回撤风险",
       "detail": "近60日最大回撤 17.3%，风险扣分。",
       "contribution": -7.0
-    },
-    {
-      "type": "negative",
-      "title": "波动较大",
-      "detail": "20日年化波动率 40.1%，波动偏高。",
-      "contribution": -5.0
     }
   ],
   "kline_file": "../kline/300002.json",
