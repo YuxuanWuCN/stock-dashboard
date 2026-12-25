@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-24 17:43:02+08:00",
-  "trade_date": "2026-12-24",
+  "generated_at": "2026-12-25 17:43:47+08:00",
+  "trade_date": "2026-12-25",
   "code": "159985",
   "name": "豆粕ETF",
   "type": "etf",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 85.5,
-    "risk": 13.6,
-    "technical": 98.0,
-    "industry": 58.0,
+    "risk_adjusted": 81.0,
+    "risk": 17.7,
+    "technical": 81.0,
+    "industry": 67.3,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-24 17:42:30"
+    "updated_at": "2026-12-25 17:43:09"
   },
   "nale_network": {
     "sector_name": "农产品大宗",
-    "sector_breadth_pct": 100.0,
-    "tier_role": "core_mid",
+    "sector_breadth_pct": 0.0,
+    "tier_role": "neutral",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.3,
-    "spillover_prob_5d_pct": 2.0,
+    "spillover_return_5d_pct": 0.0,
+    "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.26,
+      "peak_spillover_return_pct": 0.0,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,34 +70,34 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 25.11,
-    "max_drawdown_60d_pct": -9.91,
-    "atr14_pct": 1.82,
+    "annualized_volatility_20d_pct": 24.37,
+    "max_drawdown_60d_pct": -9.13,
+    "atr14_pct": 1.84,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 15.0,
-        "value": 25.11
+        "score": 21.4,
+        "value": 24.37
       },
       {
         "name": "60日最大回撤",
         "score": 8.1,
-        "value": -9.91
+        "value": -9.13
       },
       {
         "name": "ATR百分比",
-        "score": 12.7,
-        "value": 1.82
+        "score": 13.9,
+        "value": 1.84
       },
       {
         "name": "量价异常",
-        "score": 43.4,
-        "value": 0.81
+        "score": 61.3,
+        "value": 0.75
       },
       {
         "name": "行业波动",
-        "score": 1.2,
-        "value": 33.64
+        "score": 2.3,
+        "value": 21.68
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.26,
+    "peak_spillover_return_pct": 0.0,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "uptrend",
-    "ma5": 2.214,
-    "ma10": 2.1870000000000003,
-    "ma20": 2.2150000000000003,
-    "ma60": 2.1958333333333333,
-    "rsi14": 53.3,
-    "macd_dif": 0.005025454249916628,
-    "macd_dea": 0.0035592424880337746,
-    "macd_hist": 0.002932423523765706,
-    "atr14_pct": 1.8205975163434358,
-    "boll_position": 0.5287147742212166,
-    "return_5d_pct": 3.2558139534883956,
-    "return_20d_pct": 3.738317757009346,
-    "volume_ratio_5d": 0.81
+    "trend": "range",
+    "ma5": 2.216,
+    "ma10": 2.185,
+    "ma20": 2.215,
+    "ma60": 2.1936666666666667,
+    "rsi14": 49.1,
+    "macd_dif": 0.0037020787978376823,
+    "macd_dea": 0.0035878097499945564,
+    "macd_hist": 0.0002285380956862518,
+    "atr14_pct": 1.8441762685289014,
+    "boll_position": 0.3564261288939147,
+    "return_5d_pct": 0.4587155963302614,
+    "return_20d_pct": 0.0,
+    "volume_ratio_5d": 0.75
   },
   "industry": {
     "name": "农产品大宗",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -3.41,
-    "return_20d_pct": 3.48,
-    "return_60d_pct": -23.95,
-    "relative_strength_20d_pct": 0.24
+    "return_5d_pct": -3.1,
+    "return_20d_pct": 3.91,
+    "return_60d_pct": -23.16,
+    "relative_strength_20d_pct": 3.11
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,29 +147,22 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 36.7,
-      "average_return_pct": -0.4,
-      "median_return_pct": -0.67,
-      "best_return_pct": 6.0,
+      "up_probability_pct": 46.7,
+      "average_return_pct": -0.03,
+      "median_return_pct": 0.0,
+      "best_return_pct": 6.07,
       "worst_return_pct": -7.11
     },
     "horizon_5d": {
-      "up_probability_pct": 43.3,
-      "average_return_pct": -0.28,
-      "median_return_pct": -0.21,
-      "best_return_pct": 9.0,
-      "worst_return_pct": -7.59
+      "up_probability_pct": 50.0,
+      "average_return_pct": -0.02,
+      "median_return_pct": 0.23,
+      "best_return_pct": 7.08,
+      "worst_return_pct": -7.11
     }
   },
   "fundamental": null,
-  "reasons": [
-    {
-      "type": "positive",
-      "title": "中短期趋势向上",
-      "detail": "收盘价位于20日和60日均线上方。",
-      "contribution": 8.0
-    }
-  ],
+  "reasons": [],
   "kline_file": "../kline/159985.json",
   "disclaimer": "基于历史日线的统计分析，仅用于学习和研究，不构成投资建议或收益保证。"
 }

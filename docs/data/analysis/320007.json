@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-24 17:43:02+08:00",
-  "trade_date": "2026-12-23",
+  "generated_at": "2026-12-25 17:43:47+08:00",
+  "trade_date": "2026-12-24",
   "code": "320007",
   "name": "诺安成长混合",
   "type": "etf",
@@ -17,8 +17,8 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 71.0,
-    "risk": 41.4,
+    "risk_adjusted": 66.9,
+    "risk": 44.2,
     "technical": 57.0,
     "industry": 58.0,
     "leading": 50.0
@@ -45,15 +45,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-24 17:42:31"
+    "updated_at": "2026-12-25 17:43:12"
   },
   "nale_network": {
     "sector_name": "公募半导体",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -63,7 +63,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -73,24 +73,24 @@
   "risk": {
     "level": "medium",
     "label": "中等风险",
-    "annualized_volatility_20d_pct": 49.06,
-    "max_drawdown_60d_pct": -14.34,
-    "atr14_pct": 1.79,
+    "annualized_volatility_20d_pct": 49.01,
+    "max_drawdown_60d_pct": -12.96,
+    "atr14_pct": 1.69,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 47.4,
-        "value": 49.06
+        "score": 60.1,
+        "value": 49.01
       },
       {
         "name": "60日最大回撤",
-        "score": 21.4,
-        "value": -14.34
+        "score": 18.5,
+        "value": -12.96
       },
       {
         "name": "ATR百分比",
-        "score": 11.6,
-        "value": 1.79
+        "score": 10.4,
+        "value": 1.69
       },
       {
         "name": "量价异常",
@@ -100,7 +100,7 @@
       {
         "name": "行业波动",
         "score": 96.5,
-        "value": 33.64
+        "value": 33.63
       }
     ]
   },
@@ -115,34 +115,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
     "trend": "range",
-    "ma5": 2.316,
-    "ma10": 2.327,
-    "ma20": 2.3444999999999996,
-    "ma60": 2.323833333333333,
-    "rsi14": 40.0,
-    "macd_dif": -0.004567305280859912,
-    "macd_dea": 0.0059313622004895485,
-    "macd_hist": -0.02099733496269892,
-    "atr14_pct": 1.7932334844915379,
-    "boll_position": 0.07505314844543776,
-    "return_5d_pct": -5.932203389830493,
-    "return_20d_pct": 2.77777777777779,
+    "ma5": 2.288,
+    "ma10": 2.315,
+    "ma20": 2.3485,
+    "ma60": 2.319166666666667,
+    "rsi14": 41.2,
+    "macd_dif": -0.0112875382409241,
+    "macd_dea": 0.0024875821727296144,
+    "macd_hist": -0.027550240827307428,
+    "atr14_pct": 1.6897091120372805,
+    "boll_position": 0.038052944196231585,
+    "return_5d_pct": -5.907172995780597,
+    "return_20d_pct": 3.7209302325581506,
     "volume_ratio_5d": null
   },
   "industry": {
     "name": "公募半导体",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -3.41,
-    "return_20d_pct": 3.48,
-    "return_60d_pct": -23.95,
-    "relative_strength_20d_pct": -0.7
+    "return_5d_pct": -3.1,
+    "return_20d_pct": 3.91,
+    "return_60d_pct": -23.16,
+    "relative_strength_20d_pct": -0.19
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -150,18 +150,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 70.0,
-      "average_return_pct": 2.39,
-      "median_return_pct": 2.26,
+      "up_probability_pct": 53.3,
+      "average_return_pct": 1.49,
+      "median_return_pct": 1.17,
       "best_return_pct": 12.56,
       "worst_return_pct": -7.94
     },
     "horizon_5d": {
-      "up_probability_pct": 56.7,
-      "average_return_pct": 2.34,
-      "median_return_pct": 2.03,
-      "best_return_pct": 13.02,
-      "worst_return_pct": -7.17
+      "up_probability_pct": 53.3,
+      "average_return_pct": 1.85,
+      "median_return_pct": 1.06,
+      "best_return_pct": 16.86,
+      "worst_return_pct": -5.93
     }
   },
   "fundamental": null,
@@ -169,7 +169,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 49.1%，波动偏高。",
+      "detail": "20日年化波动率 49.0%，波动偏高。",
       "contribution": -5.0
     }
   ],

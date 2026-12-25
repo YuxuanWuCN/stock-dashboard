@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-24 17:43:02+08:00",
-  "trade_date": "2026-12-23",
+  "generated_at": "2026-12-25 17:43:47+08:00",
+  "trade_date": "2026-12-24",
   "code": "003095",
   "name": "中欧医疗健康混合A",
   "type": "etf",
@@ -17,9 +17,9 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 74.9,
-    "risk": 31.2,
-    "technical": 80.0,
+    "risk_adjusted": 75.6,
+    "risk": 33.3,
+    "technical": 98.0,
     "industry": 58.0,
     "leading": 50.0
   },
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-24 17:42:31"
+    "updated_at": "2026-12-25 17:43:12"
   },
   "nale_network": {
     "sector_name": "公募医药",
-    "sector_breadth_pct": 0.0,
-    "tier_role": "neutral",
+    "sector_breadth_pct": 100.0,
+    "tier_role": "core_mid",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.0,
-    "spillover_prob_5d_pct": 0.0,
+    "spillover_return_5d_pct": 0.3,
+    "spillover_prob_5d_pct": 2.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.0,
+      "peak_spillover_return_pct": 0.26,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -70,24 +70,24 @@
   "risk": {
     "level": "low",
     "label": "低风险",
-    "annualized_volatility_20d_pct": 26.27,
-    "max_drawdown_60d_pct": -15.2,
-    "atr14_pct": 1.14,
+    "annualized_volatility_20d_pct": 26.29,
+    "max_drawdown_60d_pct": -14.78,
+    "atr14_pct": 1.09,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 17.3,
-        "value": 26.27
+        "score": 24.9,
+        "value": 26.29
       },
       {
         "name": "60日最大回撤",
-        "score": 23.7,
-        "value": -15.2
+        "score": 23.1,
+        "value": -14.78
       },
       {
         "name": "ATR百分比",
         "score": 2.9,
-        "value": 1.14
+        "value": 1.09
       },
       {
         "name": "量价异常",
@@ -97,7 +97,7 @@
       {
         "name": "行业波动",
         "score": 96.5,
-        "value": 33.64
+        "value": 33.63
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.0,
+    "peak_spillover_return_pct": 0.26,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "downtrend",
-    "ma5": 1.842,
-    "ma10": 1.8399999999999999,
-    "ma20": 1.8419999999999999,
-    "ma60": 1.8523333333333334,
-    "rsi14": 50.0,
-    "macd_dif": 0.0008063946125096422,
-    "macd_dea": -0.0011199644927208602,
-    "macd_hist": 0.0038527182104610047,
-    "atr14_pct": 1.13975703673011,
-    "boll_position": 0.47934519038070256,
-    "return_5d_pct": 0.0,
-    "return_20d_pct": 3.9548022598870025,
+    "trend": "range",
+    "ma5": 1.848,
+    "ma10": 1.839,
+    "ma20": 1.846,
+    "ma60": 1.8491666666666666,
+    "rsi14": 51.8,
+    "macd_dif": 0.0014994125163787508,
+    "macd_dea": -0.0005960890757703126,
+    "macd_hist": 0.004191003184298127,
+    "atr14_pct": 1.091235073185443,
+    "boll_position": 0.5564332647983016,
+    "return_5d_pct": 1.6483516483516425,
+    "return_20d_pct": 4.519774011299438,
     "volume_ratio_5d": null
   },
   "industry": {
     "name": "公募医药",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -3.41,
-    "return_20d_pct": 3.48,
-    "return_60d_pct": -23.95,
-    "relative_strength_20d_pct": 0.48
+    "return_5d_pct": -3.1,
+    "return_20d_pct": 3.91,
+    "return_60d_pct": -23.16,
+    "relative_strength_20d_pct": 0.61
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,41 +147,22 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 37.9,
-      "average_return_pct": 0.52,
+      "up_probability_pct": 31.0,
+      "average_return_pct": 0.11,
       "median_return_pct": -0.58,
       "best_return_pct": 13.53,
-      "worst_return_pct": -4.76
+      "worst_return_pct": -6.9
     },
     "horizon_5d": {
-      "up_probability_pct": 41.4,
-      "average_return_pct": 0.24,
+      "up_probability_pct": 37.9,
+      "average_return_pct": -0.03,
       "median_return_pct": -1.5,
       "best_return_pct": 17.06,
       "worst_return_pct": -9.77
     }
   },
   "fundamental": null,
-  "reasons": [
-    {
-      "type": "negative",
-      "title": "趋势偏弱",
-      "detail": "价格低于主要均线，短期承压。",
-      "contribution": -8.0
-    },
-    {
-      "type": "negative",
-      "title": "近期回撤较大",
-      "detail": "近60日最大回撤 15.2%，风险偏高。",
-      "contribution": -7.0
-    },
-    {
-      "type": "negative",
-      "title": "回撤风险",
-      "detail": "近60日最大回撤 15.2%，风险扣分。",
-      "contribution": -7.0
-    }
-  ],
+  "reasons": [],
   "kline_file": "../kline/003095.json",
   "disclaimer": "基于历史日线的统计分析，仅用于学习和研究，不构成投资建议或收益保证。"
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-24 17:43:02+08:00",
-  "trade_date": "2026-12-24",
+  "generated_at": "2026-12-25 17:43:47+08:00",
+  "trade_date": "2026-12-25",
   "code": "002241",
   "name": "歌尔股份",
   "type": "stock",
@@ -17,10 +17,10 @@
     "window_end": "2026-08-28"
   },
   "scores": {
-    "risk_adjusted": 81.8,
-    "risk": 33.3,
-    "technical": 98.0,
-    "industry": 66.5,
+    "risk_adjusted": 73.1,
+    "risk": 35.2,
+    "technical": 73.0,
+    "industry": 54.4,
     "leading": 50.0
   },
   "leading": {
@@ -42,15 +42,15 @@
       "latest_value": 100.0,
       "confidence": "low"
     },
-    "updated_at": "2026-12-24 17:34:59"
+    "updated_at": "2026-12-25 17:35:42"
   },
   "nale_network": {
     "sector_name": "声学/VR",
-    "sector_breadth_pct": 100.0,
-    "tier_role": "core_mid",
+    "sector_breadth_pct": 0.0,
+    "tier_role": "neutral",
     "leader_stock": null,
-    "spillover_return_5d_pct": 0.3,
-    "spillover_prob_5d_pct": 2.0,
+    "spillover_return_5d_pct": 0.0,
+    "spillover_prob_5d_pct": 0.0,
     "has_limit_up_resonance": false,
     "co_movement_peers": [],
     "corr_missing_evidence_count": 0,
@@ -60,7 +60,7 @@
       "physical_lag_tau_days": 14.0,
       "physical_lag_sigma_days": 5.0,
       "peak_horizon_days": 14,
-      "peak_spillover_return_pct": 0.26,
+      "peak_spillover_return_pct": 0.0,
       "optimal_holding_days": 5.0,
       "is_temporal_enhanced": true,
       "dynamic_alpha_sentiment_t0": 0.2,
@@ -68,36 +68,36 @@
     }
   },
   "risk": {
-    "level": "low",
-    "label": "低风险",
-    "annualized_volatility_20d_pct": 47.85,
+    "level": "medium",
+    "label": "中等风险",
+    "annualized_volatility_20d_pct": 43.02,
     "max_drawdown_60d_pct": -18.26,
-    "atr14_pct": 4.15,
+    "atr14_pct": 4.54,
     "factors": [
       {
         "name": "20日波动率",
-        "score": 46.2,
-        "value": 47.85
+        "score": 52.6,
+        "value": 43.02
       },
       {
         "name": "60日最大回撤",
-        "score": 28.3,
+        "score": 30.6,
         "value": -18.26
       },
       {
         "name": "ATR百分比",
-        "score": 45.7,
-        "value": 4.15
+        "score": 49.1,
+        "value": 4.54
       },
       {
         "name": "量价异常",
-        "score": 30.1,
-        "value": 0.87
+        "score": 16.2,
+        "value": 0.92
       },
       {
         "name": "行业波动",
-        "score": 1.2,
-        "value": 33.64
+        "score": 2.3,
+        "value": 21.68
       }
     ]
   },
@@ -112,34 +112,34 @@
     "model": "knn_v1",
     "physical_lag_tau_days": 14.0,
     "peak_horizon_days": 14,
-    "peak_spillover_return_pct": 0.26,
+    "peak_spillover_return_pct": 0.0,
     "optimal_holding_days": 5.0,
     "dynamic_alpha_peak": 0.2
   },
   "technical": {
-    "trend": "range",
-    "ma5": 22.934,
-    "ma10": 22.418,
-    "ma20": 22.326,
-    "ma60": 22.429166666666667,
-    "rsi14": 54.3,
-    "macd_dif": 0.07715582886133276,
-    "macd_dea": -0.09565454748722756,
-    "macd_hist": 0.34562075269712067,
-    "atr14_pct": 4.1548943258362305,
-    "boll_position": 0.6938131810286721,
-    "return_5d_pct": 1.9973368841544659,
-    "return_20d_pct": 6.339657565941703,
-    "volume_ratio_5d": 0.87
+    "trend": "downtrend",
+    "ma5": 22.881999999999998,
+    "ma10": 22.491000000000003,
+    "ma20": 22.269,
+    "ma60": 22.4,
+    "rsi14": 46.8,
+    "macd_dif": 0.03090938209053462,
+    "macd_dea": -0.07034176165573533,
+    "macd_hist": 0.2025022874925399,
+    "atr14_pct": 4.541201489662542,
+    "boll_position": 0.43037057195898565,
+    "return_5d_pct": -1.1659192825112186,
+    "return_20d_pct": -4.918032786885251,
+    "volume_ratio_5d": 0.92
   },
   "industry": {
     "name": "声学/VR",
     "reference_type": "index",
     "benchmark_code": "399001",
-    "return_5d_pct": -3.41,
-    "return_20d_pct": 3.48,
-    "return_60d_pct": -23.95,
-    "relative_strength_20d_pct": 2.84
+    "return_5d_pct": -3.1,
+    "return_20d_pct": 3.91,
+    "return_60d_pct": -23.16,
+    "relative_strength_20d_pct": -1.81
   },
   "similarity": {
     "method": "standardized_knn_v1",
@@ -147,18 +147,18 @@
     "minimum_sample_size": 15,
     "confidence": "medium",
     "horizon_3d": {
-      "up_probability_pct": 50.0,
-      "average_return_pct": -0.6,
-      "median_return_pct": 0.0,
-      "best_return_pct": 11.58,
-      "worst_return_pct": -13.92
+      "up_probability_pct": 60.0,
+      "average_return_pct": 0.85,
+      "median_return_pct": 1.02,
+      "best_return_pct": 10.66,
+      "worst_return_pct": -10.47
     },
     "horizon_5d": {
       "up_probability_pct": 60.0,
-      "average_return_pct": -0.28,
-      "median_return_pct": 0.83,
+      "average_return_pct": 1.01,
+      "median_return_pct": 1.36,
       "best_return_pct": 14.79,
-      "worst_return_pct": -15.19
+      "worst_return_pct": -12.19
     }
   },
   "fundamental": {
@@ -291,6 +291,12 @@
   "reasons": [
     {
       "type": "negative",
+      "title": "趋势偏弱",
+      "detail": "价格低于主要均线，短期承压。",
+      "contribution": -8.0
+    },
+    {
+      "type": "negative",
       "title": "近期回撤较大",
       "detail": "近60日最大回撤 18.3%，风险偏高。",
       "contribution": -7.0
@@ -304,7 +310,7 @@
     {
       "type": "negative",
       "title": "波动较大",
-      "detail": "20日年化波动率 47.9%，波动偏高。",
+      "detail": "20日年化波动率 43.0%，波动偏高。",
       "contribution": -5.0
     }
   ],
